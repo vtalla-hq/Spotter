@@ -1,0 +1,4030 @@
+[
+  {
+    "substanceId": "andarine",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "sourceHash": "83f6c070643f74e0ee4b390111f4f0df8b415deb49df728c54a67b6ce54dc7c3",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "SARM class review (Andarine not studied): Discussion notes HDL reductions regardless of individual SARM."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "SARM class review (Andarine not studied): SARM exposure commonly elevated ALT in trials and DILI."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "SARM class review (Andarine not studied): SARM cholestatic DILI cases showed elevated ALP."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "SARM class review (Andarine not studied): SARM DILI cases presented with marked hyperbilirubinemia."
+      }
+    ]
+  },
+  {
+    "substanceId": "andarine",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "sourceHash": "2722252b7bf7521b732df10a2c39371e61f10af7a4428ec352fe9f34dbeb155c",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "SARM class review (Andarine not named): SARMs suppress gonadotropins so testosterone levels fall."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "SARM class review (Andarine not named): non-aromatizable SARMs suppress gonadotropins so estradiol falls."
+      }
+    ]
+  },
+  {
+    "substanceId": "aromatase-inhibitor",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de",
+    "sourceHash": "a128589267c4550fd5702d83ebd739c41ca4e3576fe3298aef3c0430cf56abb8",
+    "markers": [
+      {
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "Sec 12.1/12.2: significantly lowers serum estradiol by 70-80% in postmenopausal women."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 6.1 Trials 0004/0005: increases in LDL cholesterol contributed to higher total cholesterol."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 6.1/6.2: Gamma GT increased in clinical trials and post-marketing reports."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 6.1/6.2/8.4: SGOT (AST) increased in trials, pediatric study, and post-marketing."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 6.1/6.2/8.4: SGPT (ALT) increased in trials, pediatric study, and post-marketing."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 6.1/6.2: alkaline phosphatase increased in clinical trials and post-marketing."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 6.2 Post-Marketing: hepatobiliary events including increases in bilirubin."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "Sec 6.2 Post-Marketing: hypercalcemia reported in post-approval use."
+      },
+      {
+        "markerId": "pth",
+        "direction": "up",
+        "basis": "Sec 6.2 Post-Marketing: hypercalcemia with or without an increase in parathyroid hormone."
+      }
+    ]
+  },
+  {
+    "substanceId": "aromatase-inhibitor",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870856/",
+    "sourceHash": "cb7a095b5161ba243c2798240dc1a41f751c04f17f80b47357db2226ccbe8d43",
+    "markers": [
+      {
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "Abstract & Table 3: anastrozole caused 41.3% decline in plasma estradiol (P < .001)."
+      },
+      {
+        "markerId": "testo",
+        "direction": "up",
+        "basis": "Abstract & Table 3: anastrozole increased plasma total testosterone by 20.5% (P = .003)."
+      },
+      {
+        "markerId": "lh",
+        "direction": "up",
+        "basis": "Table 3 & Results: compensatory 31.4% rise in plasma LH (P < .001)."
+      }
+    ]
+  },
+  {
+    "substanceId": "ashwagandha",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+    "sourceHash": "8a349e6b58b84541ac10f75f65669763784a56f59466bba82b6aae47ad7d864b",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "up",
+        "basis": "Sec 3.2/3.5: multiple male RCTs showed modest significant serum testosterone increase (up to 15%)."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "Sec 3.4: placebo-controlled study in peri-menopausal women showed significant increase in serum estradiol."
+      },
+      {
+        "markerId": "ck",
+        "direction": "down",
+        "basis": "Sec 3.2: significant decline in exercise-induced muscle damage measured by serum creatine kinase."
+      },
+      {
+        "markerId": "tsh",
+        "direction": "down",
+        "basis": "Sec 3.8: lowered TSH in mild hypothyroidism RCT and rare thyrotoxicosis case reports."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "up",
+        "basis": "Sec 3.8: increased T4 in hypothyroidism RCT and rare hyperthyroidism case reports."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.9: rare herb-induced liver injury case reports showed elevated ALT normalizing after withdrawal."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.9: rare herb-induced liver injury case reports showed elevated AST normalizing after withdrawal."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.9: rare liver injury case reports showed jaundice and elevated bilirubin."
+      }
+    ]
+  },
+  {
+    "substanceId": "atorvastatin",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+    "sourceHash": "35a4b9ac0e817e7dab10c2242af24876a8d51c13434609defa4de290cda0a75a",
+    "markers": [
+      {
+        "markerId": "ldl",
+        "direction": "down",
+        "basis": "Sec 1 & 14 Table 8: reduces LDL-C by 39% to 60%."
+      },
+      {
+        "markerId": "apob",
+        "direction": "down",
+        "basis": "Sec 14 Tables 8 & 12: reduces apolipoprotein B by 32% to 50%."
+      },
+      {
+        "markerId": "tg",
+        "direction": "down",
+        "basis": "Sec 14 Tables 8 & 12: reduces serum triglycerides by 19% to 37%."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "up",
+        "basis": "Sec 14 Tables 8 & 12: increases HDL-C by 5% to 9%."
+      },
+      {
+        "markerId": "ck",
+        "direction": "up",
+        "basis": "Sec 5.1 & 6.1: myopathy with elevated CK; CPK increase and CK >=10x ULN reported."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 5.3 & 6.1: ALT increase and persistent serum transaminase elevations (>3x ULN)."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 5.3 & 6.1: persistent increases in serum transaminases reported in clinical trials."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 6.1 Adverse Reactions: blood alkaline phosphatase increase reported in trials."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "up",
+        "basis": "Sec 5.4 Warnings: increases in HbA1c reported with statins including LIPITOR."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Sec 5.4 & 6.1: increases in fasting serum glucose and hyperglycemia reported."
+      }
+    ]
+  },
+  {
+    "substanceId": "biotin",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304644/",
+    "sourceHash": "c9d28d5bd78230e5c34acf9d2088d3ea34536cb6c43a11707a1eebc99d97391f",
+    "markers": [
+      {
+        "markerId": "ft4",
+        "direction": "up",
+        "basis": "Case Table 1 & Discussion: falsely high free T4 in competitive biotin-streptavidin immunoassays."
+      },
+      {
+        "markerId": "ft3",
+        "direction": "up",
+        "basis": "Case Table 1 & Discussion: falsely high free T3 in competitive biotin-streptavidin immunoassays."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "up",
+        "basis": "Discussion: biotin causes falsely high total T4 in competitive immunoassays."
+      },
+      {
+        "markerId": "tsh",
+        "direction": "down",
+        "basis": "Case Table 1 & Discussion: falsely low TSH in sandwich biotin-streptavidin immunoassays."
+      },
+      {
+        "markerId": "pth",
+        "direction": "down",
+        "basis": "Discussion: biotin causes falsely low PTH in sandwich immunoassays."
+      },
+      {
+        "markerId": "ferritin",
+        "direction": "down",
+        "basis": "Discussion: biotin causes falsely low ferritin in sandwich immunoassays."
+      },
+      {
+        "markerId": "nt-probnp",
+        "direction": "down",
+        "basis": "Discussion: biotin causes falsely low pro-B-type natriuretic peptide in sandwich immunoassays."
+      },
+      {
+        "markerId": "psa",
+        "direction": "down",
+        "basis": "Discussion: biotin causes falsely low prostate-specific antigen in sandwich immunoassays."
+      }
+    ]
+  },
+  {
+    "substanceId": "biotin",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12378364/",
+    "sourceHash": "2b5d3132ca4de557532a3e0141b0cb3699bf72fc48afd70b16d2278a3f10c392",
+    "markers": [
+      {
+        "markerId": "ft3",
+        "direction": "up",
+        "basis": "Discussion: cites high-dose biotin causing false high FT3 in competitive immunoassays."
+      },
+      {
+        "markerId": "ft4",
+        "direction": "up",
+        "basis": "Discussion: cites high-dose biotin causing false high FT4 in competitive immunoassays."
+      },
+      {
+        "markerId": "tsh",
+        "direction": "down",
+        "basis": "Discussion: cites high-dose biotin causing false low TSH in sandwich immunoassays."
+      },
+      {
+        "markerId": "nt-probnp",
+        "direction": "down",
+        "basis": "Discussion: cites high-dose biotin causing false low NT-proBNP in sandwich immunoassays."
+      },
+      {
+        "markerId": "troponin",
+        "direction": "down",
+        "basis": "Discussion: cites false low/negative high-sensitivity troponin T results in sandwich immunoassays."
+      }
+    ]
+  },
+  {
+    "substanceId": "biotin",
+    "sourceUrl": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
+    "sourceHash": "38103f0e2de6810e76c5ef887b07e41018154c29fd9e7f6f53186a43201ea7b0",
+    "markers": [
+      {
+        "markerId": "troponin",
+        "direction": "down",
+        "basis": "FDA safety notice: adverse event reports show biotin interference caused falsely low troponin results."
+      }
+    ]
+  },
+  {
+    "substanceId": "boldenone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "sourceHash": "e76920952d641cff28734fb24d01a494e4644ce3ce6a96ccd4159f8fc24a84c9",
+    "markers": [
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS platelet review: long-term supraphysiological AAS enhance thrombopoiesis and elevate platelet count."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS platelet review: high-dose exogenous androgens increase LDL cholesterol."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "AAS platelet review: high-dose exogenous androgens increase triglycerides."
+      },
+      {
+        "markerId": "apob",
+        "direction": "up",
+        "basis": "AAS platelet review: high-dose exogenous androgens increase apolipoprotein-B."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS platelet review: high-dose exogenous androgens decrease HDL cholesterol."
+      }
+    ]
+  },
+  {
+    "substanceId": "boldenone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "sourceHash": "3c55ff24bae50fe89756562c64fba12af28245d8123d8d390f840522b36afd7c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS class review (Table 1 lists drug): AAS markedly decrease HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS class review (Table 1 lists drug): AAS increase LDL-C."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS class review: chronic AAS suppress HPT axis, lowering endogenous testosterone."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "AAS class review: estradiol significantly higher in AAS users vs controls."
+      }
+    ]
+  },
+  {
+    "substanceId": "boldenone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases hematocrit (HAARLEM +3 percentage points)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: HAARLEM observed small platelet increase, correlated with oral AAS."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause GGT elevations."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: rare AAS hepatotoxicity manifests with jaundice and elevated bilirubin."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS review Sec 3.7: AAS reduce HDL-C (HAARLEM -0.4 mmol/L; ubiquitous with orals)."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS review Sec 3.7: oral AAS consistently increase LDL-C (HAARLEM +0.45 mmol/L)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: small serum creatinine rise during AAS cycles and FSGS cases."
+      },
+      {
+        "markerId": "cystatin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: cystatin C significantly higher in current AAS users vs nonusers."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: nearly all HAARLEM subjects had undetectable LH during AAS use."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: exogenous AAS suppress testicular testosterone production via HPG feedback."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: AAS use causes prolonged suppression of circulating SHBG."
+      }
+    ]
+  },
+  {
+    "substanceId": "cardarine",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834327/",
+    "sourceHash": "55a6a2735be750ba36875659bdb6143913596de01f51f185443969998cd2c81f",
+    "markers": [
+      {
+        "markerId": "tg",
+        "direction": "down",
+        "basis": "Sec 6.2 & Table: GW501516 significantly lowered fasting plasma triglycerides in healthy and dyslipidemic subjects."
+      },
+      {
+        "markerId": "apob",
+        "direction": "down",
+        "basis": "Lipid section & Table: GW501516 significantly lowered ApoB / APOB-100 and APOB-48."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "down",
+        "basis": "Lipid/Obesity sections & Table: GW501516 reduced LDL-cholesterol in healthy and obese/dyslipidemic subjects."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "up",
+        "basis": "Sec 6.2 & Table: GW501516 increased HDL-cholesterol in dyslipidemic and obese men."
+      }
+    ]
+  },
+  {
+    "substanceId": "ceftriaxone",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "sourceHash": "b2debd1340d69c0812c5cdcc726e00966c4447d8a731bab8b8983682625b1d28",
+    "markers": [
+      {
+        "markerId": "urine-glucose",
+        "direction": "up",
+        "basis": "Diagnostic Tests & Adverse Reactions: false-positive nonenzymatic urine glucose and rare glycosuria."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Influence on Diagnostic Tests: ceftriaxone may falsely lower blood glucose on some monitoring systems."
+      },
+      {
+        "markerId": "plt",
+        "direction": "variable",
+        "basis": "Adverse Reactions (Hematologic): thrombocytosis (5.1%) and thrombocytopenia (<1%) both reported."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Adverse Reactions (Hepatic): elevations of aspartate aminotransferase (AST) in 3.1%."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Adverse Reactions (Hepatic): elevations of alanine aminotransferase (ALT) in 3.3%."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Adverse Reactions (Hepatic): elevations of alkaline phosphatase (<1%)."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Adverse Reactions (Hepatic): elevations of bilirubin (<1%)."
+      },
+      {
+        "markerId": "urea",
+        "direction": "up",
+        "basis": "Adverse Reactions (Renal): elevations of BUN (1.2%)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Adverse Reactions (Renal/Investigations): elevations of serum creatinine (<1%; blood creatinine increased 0.6%)."
+      }
+    ]
+  },
+  {
+    "substanceId": "clenbuterol",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12200009/",
+    "sourceHash": "7d7bcb86247e5e25c20a7d6e86cd5245d2fbf2273db4fd90d23487b54b71c9d1",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Text & Table 1: sympathomimetic side effects include hypokalemia."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Anabolic/Lipolysis section: increases plasma glucose concentrations by 25%."
+      },
+      {
+        "markerId": "troponin",
+        "direction": "up",
+        "basis": "Table 1 & case reports: elevated serum troponin reported in clenbuterol cardiac toxicity."
+      }
+    ]
+  },
+  {
+    "substanceId": "clenbuterol",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965169/",
+    "sourceHash": "94f39048331fdc9daa6dedf8f1af6ca6800bbded969433e77c3a1db05e2d068f",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Case (K 2.6 mmol/L) & Discussion: intracellular potassium shift causes hypokalemia."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Case (glucose 261 mg/dL) & Discussion: clenbuterol toxicity causes hyperglycemia."
+      },
+      {
+        "markerId": "magnesium",
+        "direction": "down",
+        "basis": "Discussion: laboratory workup of clenbuterol toxicity may show hypomagnesemia."
+      }
+    ]
+  },
+  {
+    "substanceId": "combined-oral-contraceptives",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
+    "sourceHash": "e3e4d27bb68f44fe69ea03515ec8f9d82c35bcafb6cc49f150ab462ef3da1c54",
+    "markers": [
+      {
+        "markerId": "tbg",
+        "direction": "up",
+        "basis": "Precautions Lab Tests (b): increased thyroid-binding globulin (TBG)."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "up",
+        "basis": "Precautions Lab Tests (b): elevated TBG increases circulating total thyroid hormone (T4); free T4 unaltered."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "up",
+        "basis": "Precautions Lab Tests (d): sex-binding globulins are increased."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Warnings 9 & Lab Tests (e): triglycerides may increase; persistent hypertriglyceridemia in some users."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "variable",
+        "basis": "Warnings 1d: progestogens decrease HDL while estrogens increase HDL; net effect depends on balance."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Precautions: some progestogens may elevate LDL levels."
+      }
+    ]
+  },
+  {
+    "substanceId": "combined-oral-contraceptives",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7ea6a60-5a56-4f81-b206-9b27b7e58875",
+    "sourceHash": "50e01ab0cf48728247698d4de4141b50232aa1791b81b8261a0de8babf4f7a54",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "up",
+        "basis": "Sec 5.2 & 6.2: drospirenone anti-mineralocorticoid activity causes potential hyperkalemia (reported postmarketing)."
+      },
+      {
+        "markerId": "tbg",
+        "direction": "up",
+        "basis": "Sec 5.12 & 7.2: serum thyroid-binding globulin concentrations increase with COC use."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "up",
+        "basis": "Sec 12.3 Distribution: ethinyl estradiol induces an increase in serum SHBG concentrations."
+      }
+    ]
+  },
+  {
+    "substanceId": "combined-oral-contraceptives",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7663738/",
+    "sourceHash": "a96d23c28768cd4f3e4053357fd3b6a7024f13f552e5fef01ea087826cd71996",
+    "markers": [
+      {
+        "markerId": "shbg",
+        "direction": "up",
+        "basis": "Sec 5: COC (EE/drospirenone) significantly increased plasma SHBG from 37.31 to 179.01 nmol/L (p=0.002)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Sec 5: COC use has been associated with impaired fasting glucose."
+      }
+    ]
+  },
+  {
+    "substanceId": "creatine",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13768353/",
+    "sourceHash": "07f39654ddbcffa4fe33f8262c28b32a98d4b3e755e046854a320bdadfe09665",
+    "markers": [
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Abstract & Results: significant serum creatinine increase (MD +0.14 mg/dL, P=0.002) across 26 RCTs."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Abstract & Results: significant reduction in creatinine-based eGFR (MD -10.75 mL/min, P=0.002)."
+      }
+    ]
+  },
+  {
+    "substanceId": "dehydrated",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733275/",
+    "sourceHash": "26f374019ddf3d240bc5dccec6c1d9d9adc96ee5b87827fb2a97e9c622c41ef9",
+    "markers": [
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Table 2 & Discussion: dry-season dehydration elevated serum creatinine (90.51 vs 69.78 umol/L, p<0.0001)."
+      },
+      {
+        "markerId": "urea",
+        "direction": "up",
+        "basis": "Table 2 & Discussion: dry-season dehydration elevated serum urea (4.00 vs 3.56 mmol/L, p=0.0126)."
+      },
+      {
+        "markerId": "potassium",
+        "direction": "up",
+        "basis": "Table 2 & Discussion: dry-season dehydration elevated serum potassium (3.85 vs 3.79 mmol/L, p=0.0479)."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Table 2 & Discussion: dry-season dehydration reduced GFR (105.67 vs 132.94, p<0.0001)."
+      }
+    ]
+  },
+  {
+    "substanceId": "dehydrated",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790625/",
+    "sourceHash": "989de2d51d9a62f03d228693750de2b76364394fd639cec0a0a35a2081eefb23",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Background/Discussion of avian study: dehydration causes plasma volume reduction (hemoconcentration) increasing hematocrit."
+      }
+    ]
+  },
+  {
+    "substanceId": "drostanolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "sourceHash": "e76920952d641cff28734fb24d01a494e4644ce3ce6a96ccd4159f8fc24a84c9",
+    "markers": [
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS platelet review: long-term supraphysiological AAS enhance thrombopoiesis and elevate platelet count."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS platelet review: high-dose exogenous androgens increase LDL cholesterol."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "AAS platelet review: high-dose exogenous androgens increase triglycerides."
+      },
+      {
+        "markerId": "apob",
+        "direction": "up",
+        "basis": "AAS platelet review: high-dose exogenous androgens increase apolipoprotein-B."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS platelet review: high-dose exogenous androgens decrease HDL cholesterol."
+      }
+    ]
+  },
+  {
+    "substanceId": "drostanolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "sourceHash": "3c55ff24bae50fe89756562c64fba12af28245d8123d8d390f840522b36afd7c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS class review (Table 1 lists drug): AAS markedly decrease HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS class review (Table 1 lists drug): AAS increase LDL-C."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS class review: chronic AAS suppress HPT axis, lowering endogenous testosterone."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "AAS class review: estradiol significantly higher in AAS users vs controls."
+      }
+    ]
+  },
+  {
+    "substanceId": "drostanolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases hematocrit (HAARLEM +3 percentage points)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: HAARLEM observed small platelet increase, correlated with oral AAS."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause GGT elevations."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: rare AAS hepatotoxicity manifests with jaundice and elevated bilirubin."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS review Sec 3.7: AAS reduce HDL-C (HAARLEM -0.4 mmol/L; ubiquitous with orals)."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS review Sec 3.7: oral AAS consistently increase LDL-C (HAARLEM +0.45 mmol/L)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: small serum creatinine rise during AAS cycles and FSGS cases."
+      },
+      {
+        "markerId": "cystatin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: cystatin C significantly higher in current AAS users vs nonusers."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: nearly all HAARLEM subjects had undetectable LH during AAS use."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: exogenous AAS suppress testicular testosterone production via HPG feedback."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: AAS use causes prolonged suppression of circulating SHBG."
+      }
+    ]
+  },
+  {
+    "substanceId": "empagliflozin",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
+    "sourceHash": "15d7e6892302589838f3ceb5bff8a3dea6fb92a4dff49c8932018a3879b6f4ea",
+    "markers": [
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 6.1 Lab Abnormalities: initiation causes acute increase in serum creatinine."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 6.1 Lab Abnormalities: initiation causes acute decrease in eGFR within weeks."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 6.1 Lab Abnormalities: dose-related increases in LDL-C (+4.6% 10mg, +6.5% 25mg vs +2.3% placebo)."
+      },
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 6.1 Lab Abnormalities: median hematocrit increased 2.8% vs -1.3% placebo."
+      },
+      {
+        "markerId": "urine-glucose",
+        "direction": "up",
+        "basis": "Sec 7 Table 4: increases urinary glucose excretion leading to positive urine glucose tests."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Sec 14.1: significantly reduced HbA1c compared to placebo (p<0.0001)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 14.1: statistically significant reductions in fasting plasma glucose vs placebo."
+      }
+    ]
+  },
+  {
+    "substanceId": "erythropoietin",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945785/",
+    "sourceHash": "fc42e5303b8a334aa43a087dfd65b437b727487e49d18389742344b1ec158aa4",
+    "markers": [
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Abstract & Results: rHuEPO increased hemoglobin concentration by 8.3% to 16.2% across trials."
+      },
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Abstract & Results: rHuEPO increased hematocrit by 2.6% to 18.8% relative to baseline."
+      }
+    ]
+  },
+  {
+    "substanceId": "finasteride-dutasteride",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b",
+    "sourceHash": "cb2cb12af88ccd5062f125e468a1718935edb21e5ce815cc34e186c067c59804",
+    "markers": [
+      {
+        "markerId": "psa",
+        "direction": "down",
+        "basis": "Sec 5.1 Warnings: PROSCAR reduces serum PSA levels by approximately 50%."
+      },
+      {
+        "markerId": "testo",
+        "direction": "up",
+        "basis": "Sec 12.2 Pharmacodynamics: circulating testosterone increased ~10-20% (5mg) and ~15% (1mg)."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "Sec 12.2 Pharmacodynamics: mean circulating estradiol increased ~15% from baseline."
+      },
+      {
+        "markerId": "lh",
+        "direction": "up",
+        "basis": "Sec 12.2 Pharmacodynamics: ~10% increases observed in luteinizing hormone on PROSCAR 5 mg/day."
+      }
+    ]
+  },
+  {
+    "substanceId": "fluoxymesterone",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09bafc2d-1893-4618-86dc-e9403407cd41",
+    "sourceHash": "97195ac86dda986b52cf0bba1f0edb8be5e9b5779f35c6af9309394b3710374b",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Clinical Pharmacology: exogenous androgens inhibit endogenous testosterone release via LH feedback."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Clinical Pharmacology: feedback inhibition of pituitary luteinizing hormone (LH)."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "Warnings: hypercalcemia may occur in immobilized or breast cancer patients."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Drug Interactions: metabolic effects of androgens may decrease blood glucose in diabetics."
+      },
+      {
+        "markerId": "tbg",
+        "direction": "down",
+        "basis": "Drug/Lab Interferences: androgens may decrease thyroxine-binding globulin levels."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "down",
+        "basis": "Drug/Lab Interferences: decreased TBG results in decreased total T4 (free thyroid hormones unchanged)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Lab Tests & Adverse Reactions: polycythemia; monitor hemoglobin periodically during long-term therapy."
+      },
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Lab Tests & Adverse Reactions: polycythemia; monitor hematocrit periodically during long-term therapy."
+      }
+    ]
+  },
+  {
+    "substanceId": "fluoxymesterone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases hematocrit (HAARLEM +3 percentage points)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: HAARLEM observed small platelet increase, correlated with oral AAS."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause GGT elevations."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: rare AAS hepatotoxicity manifests with jaundice and elevated bilirubin."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS review Sec 3.7: AAS reduce HDL-C (HAARLEM -0.4 mmol/L; ubiquitous with orals)."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS review Sec 3.7: oral AAS consistently increase LDL-C (HAARLEM +0.45 mmol/L)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: small serum creatinine rise during AAS cycles and FSGS cases."
+      },
+      {
+        "markerId": "cystatin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: cystatin C significantly higher in current AAS users vs nonusers."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: nearly all HAARLEM subjects had undetectable LH during AAS use."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: exogenous AAS suppress testicular testosterone production via HPG feedback."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: AAS use causes prolonged suppression of circulating SHBG."
+      }
+    ]
+  },
+  {
+    "substanceId": "furosemide",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
+    "sourceHash": "6f47bbd0e50f6b0f7dedad05fd909e4d41bb3247de027ea163838f320379ff98",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Precautions: hypokalemia may develop with LASIX diuresis."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "down",
+        "basis": "Precautions: fluid/electrolyte imbalance includes hyponatremia."
+      },
+      {
+        "markerId": "magnesium",
+        "direction": "down",
+        "basis": "Precautions & Lab Tests: hypomagnesemia; LASIX may lower serum magnesium."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "down",
+        "basis": "Precautions & Lab Tests: hypocalcemia; LASIX may lower serum calcium."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Precautions & Adverse Reactions: increases in blood glucose and hyperglycemia observed."
+      },
+      {
+        "markerId": "urine-glucose",
+        "direction": "up",
+        "basis": "Patient Info & Adverse Reactions: may affect urine glucose tests; glycosuria listed."
+      },
+      {
+        "markerId": "urea",
+        "direction": "up",
+        "basis": "Lab Tests: reversible elevations of BUN may occur with dehydration."
+      },
+      {
+        "markerId": "uric-acid",
+        "direction": "up",
+        "basis": "Precautions & Adverse Reactions: asymptomatic hyperuricemia / LASIX-induced hyperuricemia."
+      },
+      {
+        "markerId": "plt",
+        "direction": "down",
+        "basis": "Adverse Reactions (Hematologic): thrombocytopenia listed."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Adverse Reactions (Cardiovascular): increase in cholesterol and triglyceride serum levels."
+      },
+      {
+        "markerId": "ft4",
+        "direction": "up",
+        "basis": "Drug Interactions: high doses (>80mg) transiently increase free thyroid hormones by displacing binding."
+      },
+      {
+        "markerId": "ft3",
+        "direction": "up",
+        "basis": "Drug Interactions: high doses (>80mg) transiently increase free thyroid hormones by displacing binding."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "down",
+        "basis": "Drug Interactions: high doses (>80mg) cause overall decrease in total thyroid hormone levels."
+      }
+    ]
+  },
+  {
+    "substanceId": "hard-training-48h",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11772678/",
+    "sourceHash": "0721e0ad211819b20b6dffc86fd24455c139880a04f664eecf9018a302f1fdb4",
+    "markers": [
+      {
+        "markerId": "ck",
+        "direction": "up",
+        "basis": "Table 1: Creatine kinase increased post-marathon."
+      },
+      {
+        "markerId": "troponin",
+        "direction": "up",
+        "basis": "Table 1 & CV section: cardiac troponins (hs-cTnI/hs-cTnT) increased post-marathon."
+      },
+      {
+        "markerId": "nt-probnp",
+        "direction": "up",
+        "basis": "Table 1 & CV section: NT-proBNP increased post-marathon."
+      },
+      {
+        "markerId": "alp",
+        "direction": "variable",
+        "basis": "Table 1: Alkaline phosphatase reported as decreased, unchanged, or increased post-marathon."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Table 1: Gamma glutamyltransferase increased post-marathon."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Table 1 & Liver section: ALT increased, peaking at 48 h post-race."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Table 1 & Liver section: AST increased, peaking at 48 h post-race."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Table 1 & Liver section: total bilirubin increased post-marathon."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Table 1 & Renal section: serum creatinine increased post-marathon."
+      },
+      {
+        "markerId": "cystatin",
+        "direction": "up",
+        "basis": "Table 1 & Renal section: cystatin C increased post-marathon."
+      },
+      {
+        "markerId": "urea",
+        "direction": "up",
+        "basis": "Table 1: blood urea nitrogen increased post-marathon."
+      },
+      {
+        "markerId": "uric-acid",
+        "direction": "up",
+        "basis": "Table 1: uric acid increased post-marathon."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Renal section: post-race decline in GFR reported (up to 50% reduction)."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "variable",
+        "basis": "Table 1: Sodium reported as decreased, unchanged, or increased post-marathon."
+      },
+      {
+        "markerId": "potassium",
+        "direction": "variable",
+        "basis": "Table 1: Potassium reported as decreased, unchanged, or increased post-marathon."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "Table 1: Calcium reported as increased or unchanged post-marathon."
+      },
+      {
+        "markerId": "magnesium",
+        "direction": "down",
+        "basis": "Table 1: Magnesium decreased post-marathon."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Table 1: Thrombocytes (platelets) increased post-marathon."
+      },
+      {
+        "markerId": "ferritin",
+        "direction": "up",
+        "basis": "Table 1: Ferritin increased post-marathon."
+      },
+      {
+        "markerId": "hematocrit",
+        "direction": "variable",
+        "basis": "Hematology section: post-race hematocrit decreased in some studies and increased in others."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Table 1: Testosterone decreased during/after marathon."
+      },
+      {
+        "markerId": "tsh",
+        "direction": "up",
+        "basis": "Table 1: Thyroid-stimulating hormone reported as increased or unchanged post-marathon."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "up",
+        "basis": "Table 1: Thyroxine reported as increased or unchanged post-marathon."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Table 1: Glucose increased during marathon."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "down",
+        "basis": "Table 1: Low-density lipoprotein decreased."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "up",
+        "basis": "Table 1: High-density lipoprotein increased."
+      }
+    ]
+  },
+  {
+    "substanceId": "hard-training-48h",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685495/",
+    "sourceHash": "7cfdd680088cf46ace85374497ba619f5e697cd94a06178398579e8f993324ce",
+    "markers": [
+      {
+        "markerId": "ck",
+        "direction": "up",
+        "basis": "Cases 1 & 2 (CK 2255 & 1749 U/L): heavy weightlifting causes marked CK elevation."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Cases 1 & 2 (AST 121 & 589 U/L): exertional muscle injury disproportionately elevates AST."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Cases 1 & 2 (ALT 111 & 354 U/L): exertional muscle injury elevates ALT."
+      }
+    ]
+  },
+  {
+    "substanceId": "hcg",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6844348/",
+    "sourceHash": "4ac701b149ea97300b255f2cafaef06cc1e455bd06ffb2c8ef1d9dade294f5ff",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "up",
+        "basis": "Abstract & Results: hCG monotherapy increased mean serum testosterone from 361.8 to 519.8 ng/dL (p=0.006)."
+      }
+    ]
+  },
+  {
+    "substanceId": "hydrochlorothiazide",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "sourceHash": "47452ab093d9a21a7caa35675f00b6ab90dc287fea5a79dadd3609cffdefd333",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Precautions: electrolyte disturbances include hypokalemia."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "down",
+        "basis": "Precautions: electrolyte disturbances include hyponatremia / dilutional hyponatremia."
+      },
+      {
+        "markerId": "magnesium",
+        "direction": "down",
+        "basis": "Precautions: electrolyte disturbances include hypomagnesemia."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "Precautions (Parathyroid Disease): decreases calcium excretion; hypercalcemia observed on prolonged therapy."
+      },
+      {
+        "markerId": "uric-acid",
+        "direction": "up",
+        "basis": "Precautions & Adverse Reactions: hyperuricemia may be precipitated."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Adverse Reactions (Metabolic): hyperglycemia reported."
+      },
+      {
+        "markerId": "urine-glucose",
+        "direction": "up",
+        "basis": "Adverse Reactions (Metabolic): glycosuria reported."
+      },
+      {
+        "markerId": "plt",
+        "direction": "down",
+        "basis": "Adverse Reactions (Hematologic): thrombocytopenia reported."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Clinical Pharmacology: hydrochlorothiazide may reduce glomerular filtration rate."
+      }
+    ]
+  },
+  {
+    "substanceId": "hydrochlorothiazide",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8207690/",
+    "sourceHash": "1655f7237c1e7be4dcba606cf616c737f384e5bbd4ea28da4c2875ff59e6ef37",
+    "markers": [
+      {
+        "markerId": "magnesium",
+        "direction": "down",
+        "basis": "Intro & Results: thiazides cause hypomagnesemia; mean serum magnesium lower in users (1.85 vs 1.90, P=0.0006)."
+      }
+    ]
+  },
+  {
+    "substanceId": "igf-1-lr3",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5b2b0e1-c523-468d-9a0b-4ae4e4a8dbce",
+    "sourceHash": "379431c2b2fe372ef8aed86781d4290fb7d064bcc31c135ec327164f93a1feae",
+    "markers": [
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "INCRELEX (rhIGF-1) label Sec 5.1/6.1: insulin-like hypoglycemic effects; hypoglycemia in 42% of subjects."
+      },
+      {
+        "markerId": "igf1",
+        "direction": "up",
+        "basis": "INCRELEX (rhIGF-1) label Sec 12.3 Figure 1: subcutaneous dosing raises serum total IGF-1 concentrations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "INCRELEX (rhIGF-1) label Sec 6.1: ALT elevations were occasionally noted during treatment."
+      }
+    ]
+  },
+  {
+    "substanceId": "insulin",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a",
+    "sourceHash": "529150f698af304232271b53ad58ede9c89fafa750065dc64b50e3437c3e0ed6",
+    "markers": [
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 12.1 & 5.3: lowers blood glucose; hypoglycemia is most common adverse reaction."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Sec 14.1-14.3: reduces glycated hemoglobin (HbA1c) in type 1 and type 2 diabetes."
+      },
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Sec 5.6 Warnings: shifts potassium intracellularly, possibly leading to life-threatening hypokalemia."
+      },
+      {
+        "markerId": "urine-glucose",
+        "direction": "down",
+        "basis": "Sec 6.1 Weight Gain: insulin therapy causes decrease in glucosuria."
+      }
+    ]
+  },
+  {
+    "substanceId": "isotretinoin",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "sourceHash": "5c74a729259f9c9881e1a8f4029ee65541f7039c0f64d431b09ebab3ef09b1e6",
+    "markers": [
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Warnings (Lipids) & Adverse Reactions: marked serum triglyceride elevations in ~25% (>800 mg/dL reported)."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Warnings (Lipids) & Adverse Reactions: ~15% developed decreased HDL levels."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Adverse Reactions (Laboratory): increased alkaline phosphatase."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Adverse Reactions (Laboratory): increased SGOT (AST)."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Adverse Reactions (Laboratory): increased SGPT (ALT)."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Adverse Reactions (Laboratory): increased GGTP."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Adverse Reactions (Laboratory): elevation of fasting blood sugar."
+      },
+      {
+        "markerId": "ck",
+        "direction": "up",
+        "basis": "Precautions & Adverse Reactions: elevated CPK levels (12% transient elevations in pediatric trial)."
+      },
+      {
+        "markerId": "uric-acid",
+        "direction": "up",
+        "basis": "Adverse Reactions (Laboratory): hyperuricemia."
+      },
+      {
+        "markerId": "plt",
+        "direction": "variable",
+        "basis": "Adverse Reactions (Laboratory): elevated platelet counts and thrombocytopenia both reported."
+      }
+    ]
+  },
+  {
+    "substanceId": "isotretinoin",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015224/",
+    "sourceHash": "d345a779c08bee7b00b814da5688c3adc95494f6ea03634f109ef8c19e805e66",
+    "markers": [
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Abstract & Table 1: hypertriglyceridemia in up to 44% of patients."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Table 1 & Clinical Data: raises LDL levels and LDL receptor expression."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Table 1 & Clinical Data: reduces HDL cholesterol levels."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Text & Table 1: up to 11% develop transient elevations in liver transaminases."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Text & Table 1: up to 11% develop transient elevations in liver transaminases."
+      },
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Table 1 & Karapinar study: hypokalemia; potassium decreased after 3 months of isotretinoin."
+      },
+      {
+        "markerId": "magnesium",
+        "direction": "up",
+        "basis": "Table 1 & Karapinar study: magnesium levels increased after 3 months of isotretinoin."
+      }
+    ]
+  },
+  {
+    "substanceId": "lgd-4033",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "sourceHash": "83f6c070643f74e0ee4b390111f4f0df8b415deb49df728c54a67b6ce54dc7c3",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.2.4 & Table 2 (Basaria): LGD-4033 caused dose-dependent reductions in HDL."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.2.4: decreased total testosterone observed in male patients taking LGD-4033."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 3.2.4: hormonal studies showed reduced SHBG alongside reduced total testosterone."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: LGD-4033 most common SARM in DILI cases (elevated ALT) and Cardaci trial."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: cholestatic DILI cases (predominantly LGD-4033) showed elevated ALP."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: cholestatic DILI cases (predominantly LGD-4033) showed marked hyperbilirubinemia."
+      }
+    ]
+  },
+  {
+    "substanceId": "lgd-4033",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "sourceHash": "2722252b7bf7521b732df10a2c39371e61f10af7a4428ec352fe9f34dbeb155c",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "SARM class statement (ligandrol included): SARMs suppress gonadotropins so testosterone levels fall."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "SARM class statement (ligandrol included): non-aromatizable SARMs suppress gonadotropins so estradiol falls."
+      }
+    ]
+  },
+  {
+    "substanceId": "liraglutide",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a9ef4ea-c76a-4d34-a604-27c5b505f5a4",
+    "sourceHash": "081af52f75d895bfdc004e7ff594a7249a843253c30b7f81c6ea40397f12d118",
+    "markers": [
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Sec 14 Table 3: statistically significant HbA1c reductions (-0.8% to -1.1%)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 14 Table 3 & 5.4: lowers fasting plasma glucose (-15 to -26 mg/dL); pediatric hypoglycemia."
+      },
+      {
+        "markerId": "lipase",
+        "direction": "up",
+        "basis": "Sec 6.1 Lab Tests: mean 33% lipase increase vs -3% placebo; LEADER 7.9% >=3x ULN."
+      },
+      {
+        "markerId": "amylase",
+        "direction": "up",
+        "basis": "Sec 6.1 Lab Tests: mean 15% amylase increase vs +1% placebo; LEADER 1% >=3x ULN."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 6.1 & 6.2: mildly elevated bilirubin (4% vs 2.1% placebo) and postmarketing hyperbilirubinemia."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 6.2 Postmarketing: increased serum creatinine reported."
+      }
+    ]
+  },
+  {
+    "substanceId": "liraglutide",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7449611/",
+    "sourceHash": "26db82a52b08454c1e092e2843a22b11027c0c4eda5548136a7419ff758b4541",
+    "markers": [
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Abstract & Tables 2/4: mean HbA1c decreased by 1.76% (monotherapy -1.79%, p<0.001)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Tables 2 & 4: fasting plasma glucose decreased 89.17 mg/dL (monotherapy -71.5 mg/dL, p<0.001)."
+      }
+    ]
+  },
+  {
+    "substanceId": "lithium",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
+    "sourceHash": "0d23ffb2423d0e39e35e75a13c17b68ee7f6822df4d11747428edbaf584b8b15",
+    "markers": [
+      {
+        "markerId": "total-t4",
+        "direction": "down",
+        "basis": "Adverse Reactions (Thyroid): hypothyroidism accompanied by lower T3 and T4."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "Adverse Reactions (Miscellaneous): hypercalcemia listed."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Adverse Reactions (Miscellaneous): transient hyperglycemia listed."
+      },
+      {
+        "markerId": "urine-glucose",
+        "direction": "up",
+        "basis": "Adverse Reactions (Genitourinary): glycosuria listed."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "down",
+        "basis": "Precautions: lithium decreases renal tubular sodium reabsorption, which can lead to sodium depletion."
+      }
+    ]
+  },
+  {
+    "substanceId": "lithium",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369994/",
+    "sourceHash": "1969e0b133a466d73072e6e46102721827203619433aee688a217142ddda8136",
+    "markers": [
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "Abstract, Intro & Case: hypercalcemia in 3-30% of lithium patients; normalized after withdrawal."
+      },
+      {
+        "markerId": "pth",
+        "direction": "up",
+        "basis": "Intro, Table 1 & Discussion: stimulates PTH release; elevated PTH in 15-47% (case 274 pg/mL)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Outcome: patient developed lithium-associated nephropathy/CKD with mildly elevated serum creatinine (1.3 mg/dL)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Intro: endocrine side effects of lithium therapy include hyperglycemia."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "up",
+        "basis": "Discussion: lithium-induced nephrogenic diabetes insipidus can cause hypernatremia with inadequate fluid intake."
+      }
+    ]
+  },
+  {
+    "substanceId": "mesterolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases hematocrit (HAARLEM +3 percentage points)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: HAARLEM observed small platelet increase, correlated with oral AAS."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause GGT elevations."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: rare AAS hepatotoxicity manifests with jaundice and elevated bilirubin."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS review Sec 3.7: AAS reduce HDL-C (HAARLEM -0.4 mmol/L; ubiquitous with orals)."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS review Sec 3.7: oral AAS consistently increase LDL-C (HAARLEM +0.45 mmol/L)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: small serum creatinine rise during AAS cycles and FSGS cases."
+      },
+      {
+        "markerId": "cystatin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: cystatin C significantly higher in current AAS users vs nonusers."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: nearly all HAARLEM subjects had undetectable LH during AAS use."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: exogenous AAS suppress testicular testosterone production via HPG feedback."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: AAS use causes prolonged suppression of circulating SHBG."
+      }
+    ]
+  },
+  {
+    "substanceId": "metformin",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995175/",
+    "sourceHash": "afcff0597afa01727fac05b08b1c66b3734de54177226daaff5b46e67c48ddfa",
+    "markers": [
+      {
+        "markerId": "b12",
+        "direction": "down",
+        "basis": "Abstract & Results: metformin group had significantly lower vitamin B12 (443.56 vs 541.33, p=0.003)."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Results & Discussion: metformin group had significantly lower HbA1c (8.6% vs 9.8%, p=0.004)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Intro: metformin reduces blood glucose by inhibiting hepatic gluconeogenesis and enhancing uptake."
+      }
+    ]
+  },
+  {
+    "substanceId": "methandrostenolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases hematocrit (HAARLEM +3 percentage points)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: HAARLEM observed small platelet increase, correlated with oral AAS."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause GGT elevations."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: rare AAS hepatotoxicity manifests with jaundice and elevated bilirubin."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS review Sec 3.7: AAS reduce HDL-C (HAARLEM -0.4 mmol/L; ubiquitous with orals)."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS review Sec 3.7: oral AAS consistently increase LDL-C (HAARLEM +0.45 mmol/L)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: small serum creatinine rise during AAS cycles and FSGS cases."
+      },
+      {
+        "markerId": "cystatin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: cystatin C significantly higher in current AAS users vs nonusers."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: nearly all HAARLEM subjects had undetectable LH during AAS use."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: exogenous AAS suppress testicular testosterone production via HPG feedback."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: AAS use causes prolonged suppression of circulating SHBG."
+      }
+    ]
+  },
+  {
+    "substanceId": "methasterone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678230/",
+    "sourceHash": "37a2fdbb72ed3a34058e3ba8973585d2648f6e76f9f947ec557beb59acde9d92",
+    "markers": [
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Cases 1-2 & Review (methyldrostanolone most common): marked cholestatic hyperbilirubinemia (median peak 705 umol/L)."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Cases 1-2 (peak 257 & 460 IU/L) & Review: elevated ALT (median peak 125 IU/L)."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Case 1 (peak 143 IU/L) & Review: elevated AST (median peak 71 IU/L)."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Cases 1-2 & Review: elevated ALP (median peak 262 IU/L)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Cases 1-2 (peak 126 & 166 umol/L) & Review: AKI in 43% (median peak Cr 225 umol/L)."
+      }
+    ]
+  },
+  {
+    "substanceId": "methasterone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases hematocrit (HAARLEM +3 percentage points)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.1: HAARLEM observed small platelet increase, correlated with oral AAS."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: AAS, especially 17a-alkylated, cause GGT elevations."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "AAS review Sec 3.6: rare AAS hepatotoxicity manifests with jaundice and elevated bilirubin."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS review Sec 3.7: AAS reduce HDL-C (HAARLEM -0.4 mmol/L; ubiquitous with orals)."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS review Sec 3.7: oral AAS consistently increase LDL-C (HAARLEM +0.45 mmol/L)."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: small serum creatinine rise during AAS cycles and FSGS cases."
+      },
+      {
+        "markerId": "cystatin",
+        "direction": "up",
+        "basis": "AAS review Sec 3.8: cystatin C significantly higher in current AAS users vs nonusers."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: nearly all HAARLEM subjects had undetectable LH during AAS use."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: exogenous AAS suppress testicular testosterone production via HPG feedback."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "AAS review Sec 3.9: AAS use causes prolonged suppression of circulating SHBG."
+      }
+    ]
+  },
+  {
+    "substanceId": "methenolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "sourceHash": "e76920952d641cff28734fb24d01a494e4644ce3ce6a96ccd4159f8fc24a84c9",
+    "markers": [
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Abstract, Sec 4.2.2, Table 3, Conclusions: supraphysiological exogenous androgens/AAS stimulate thrombopoiesis and elevate platelet count."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase LDL cholesterol."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase serum triglycerides."
+      },
+      {
+        "markerId": "apob",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase apolipoprotein-B."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens decrease HDL cholesterol."
+      }
+    ]
+  },
+  {
+    "substanceId": "methenolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "sourceHash": "3c55ff24bae50fe89756562c64fba12af28245d8123d8d390f840522b36afd7c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "AAS class review (Table 1 lists drug): AAS markedly decrease HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "AAS class review (Table 1 lists drug): AAS increase LDL-C."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "AAS class review: chronic AAS suppress HPT axis, lowering endogenous testosterone."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "AAS class review: estradiol significantly higher in AAS users vs controls."
+      }
+    ]
+  },
+  {
+    "substanceId": "methenolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed a small platelet count increase (+46.3x10^9/L)."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: injectable AAS cause small-to-moderate decreases in HDL-C (-0.4 mmol/L in HAARLEM)."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity causes elevated GGT, sensitive for cholestatic liver injury."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "mk-677",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812417/",
+    "sourceHash": "2fad110969187028570feb9c4937ed241930678ec9fa5f50459ac03e0b72165a",
+    "markers": [
+      {
+        "markerId": "igf1",
+        "direction": "up",
+        "basis": "MK-677 section & Table: sustained IGF-1 elevation across RCTs (+40-94% Chapman, +84% Bach, +51.4 ng/mL Adunsky)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "MK-677 Safety & Table: fasting glucose increased up to 26% (Chapman) and glucose intolerance developed (Murphy)."
+      }
+    ]
+  },
+  {
+    "substanceId": "mk-677",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824577/",
+    "sourceHash": "c89d1a2d396f221dcb2afe291f7d72ff509e0dc3d2c348609126bf3944d1d994",
+    "markers": [
+      {
+        "markerId": "igf1",
+        "direction": "up",
+        "basis": "Table 1 & Ibutamoren section: daily ibutamoren significantly increased serum IGF-1 (+84% in Bach; restored in Nass)."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Ibutamoren section: companion analysis of 8-week obese men trial found total testosterone decreased."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Ibutamoren section: 2-year RCT showed increased fasting glucose; 8-week trial showed impaired OGTT glucose homeostasis."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "up",
+        "basis": "Table 1 & Ibutamoren section: 2-year RCT (Nass et al.) reported increased HbA1c."
+      }
+    ]
+  },
+  {
+    "substanceId": "nandrolone",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a586b484-1b46-40b9-9508-fd28002ad383",
+    "sourceHash": "4745c1827dafa931f322be195c8a70e0b8c4b9ca22006b5752302daaa36235f7",
+    "markers": [
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "INDICATIONS AND USAGE: nandrolone decanoate increases hemoglobin and red cell mass; monitor for polycythemia."
+      },
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "PRECAUTIONS Laboratory tests: check hemoglobin and hematocrit periodically for polycythemia with high-dose anabolic steroids."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "CLINICAL PHARMACOLOGY, WARNINGS, ADVERSE REACTIONS: anabolic steroids increase serum low-density lipoproteins."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "CLINICAL PHARMACOLOGY, WARNINGS, ADVERSE REACTIONS: anabolic steroids decrease high-density lipoproteins."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "WARNINGS: hypercalcemia may develop in women with disseminated breast carcinoma; ADVERSE REACTIONS: calcium retention."
+      },
+      {
+        "markerId": "tbg",
+        "direction": "down",
+        "basis": "PRECAUTIONS Drug/laboratory test interactions: anabolic steroids may decrease thyroxine-binding globulin."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "down",
+        "basis": "PRECAUTIONS Drug/laboratory test interactions: decreased TBG results in decreased serum total T4 levels."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Metabolic/Endocrine: decreased glucose tolerance reported."
+      },
+      {
+        "markerId": "ck",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Metabolic/Endocrine: increased serum levels of creatine phosphokinase (CPK)."
+      }
+    ]
+  },
+  {
+    "substanceId": "nandrolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "sourceHash": "e76920952d641cff28734fb24d01a494e4644ce3ce6a96ccd4159f8fc24a84c9",
+    "markers": [
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Abstract, Sec 4.2.2, Table 3, Conclusions: supraphysiological exogenous androgens/AAS stimulate thrombopoiesis and elevate platelet count."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase LDL cholesterol."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase serum triglycerides."
+      },
+      {
+        "markerId": "apob",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase apolipoprotein-B."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens decrease HDL cholesterol."
+      }
+    ]
+  },
+  {
+    "substanceId": "nandrolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "sourceHash": "3c55ff24bae50fe89756562c64fba12af28245d8123d8d390f840522b36afd7c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Lipid metabolism section: nandrolone decreased HDL-C in bodybuilders, hemodialysis men, and postmenopausal women."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Glucose metabolism & Reducing CVD risk: chronic AAS use suppresses HPT axis, reducing endogenous testosterone."
+      }
+    ]
+  },
+  {
+    "substanceId": "nandrolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed a small platelet count increase (+46.3x10^9/L)."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity causes elevated GGT, sensitive for cholestatic liver injury."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "non-fasting",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256425/",
+    "sourceHash": "3ad6327b212da0efd0ad428614e30448df12541b8f35367f92a109f56c15e4ff",
+    "markers": [
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Sec 2.1: postprandial plasma glucose rises after meals, peaking at 0.5-1 h before returning to baseline by 4 h."
+      }
+    ]
+  },
+  {
+    "substanceId": "non-fasting",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453457/",
+    "sourceHash": "e687b6fa92a30242244024592118734b6068b1c974ab3042eb317d5efde55b56",
+    "markers": [
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Intro & triglyceride kinetics: triglycerides rise postprandially, peaking 3-5 h after meals and staying above fasting most of the day."
+      }
+    ]
+  },
+  {
+    "substanceId": "omeprazole",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
+    "sourceHash": "759f694fbf098751178a09ce6b78931b54ade77afa92d67c3d82cf9acb474610",
+    "markers": [
+      {
+        "markerId": "b12",
+        "direction": "down",
+        "basis": "Sec 5.8: long-term daily acid suppression (>3 years) may cause cyanocobalamin (vitamin B12) malabsorption or deficiency."
+      },
+      {
+        "markerId": "magnesium",
+        "direction": "down",
+        "basis": "Sec 5.9 & 6.3: hypomagnesemia reported rarely with prolonged PPI therapy (at least 3 months to >1 year)."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "down",
+        "basis": "Sec 5.9 & 6.3: PPI-induced hypomagnesemia may lead to hypocalcemia; hypocalcemia listed in postmarketing reactions."
+      },
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Sec 5.9 & 6.3: PPI-induced hypomagnesemia may lead to hypokalemia; hypokalemia listed in postmarketing reactions."
+      },
+      {
+        "markerId": "chromogranin-a",
+        "direction": "up",
+        "basis": "Sec 5.11, 7, 12.2: serum chromogranin A increases secondary to reduced gastric acidity, causing false-positive NET results."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 6.3 Postmarketing Hepatic: elevations of liver function tests including ALT."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 6.3 Postmarketing Hepatic: elevations of liver function tests including AST."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 6.3 Postmarketing Hepatic: elevations of liver function tests including GGT."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 6.3 Postmarketing Hepatic: elevations of liver function tests including alkaline phosphatase."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 6.3 Postmarketing Hepatic: elevations of liver function tests including bilirubin."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "down",
+        "basis": "Sec 6.3 Postmarketing Metabolism: hyponatremia reported."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 6.3 Postmarketing Metabolism: hypoglycemia reported."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 6.3 Postmarketing Urogenital: elevated serum creatinine reported."
+      },
+      {
+        "markerId": "urine-glucose",
+        "direction": "up",
+        "basis": "Sec 6.3 Postmarketing Urogenital: glycosuria reported."
+      },
+      {
+        "markerId": "plt",
+        "direction": "down",
+        "basis": "Sec 6.3 Postmarketing Hematologic: thrombocytopenia reported."
+      }
+    ]
+  },
+  {
+    "substanceId": "ostarine",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "sourceHash": "83f6c070643f74e0ee4b390111f4f0df8b415deb49df728c54a67b6ce54dc7c3",
+    "markers": [
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.1, 3.2.3 & Table 2: enobosarm caused dose-dependent ALT elevations in trials and DILI case reports."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 3.1 & 3.2.3: elevated ALP in enobosarm cholestatic DILI cases and 1 subject in GTx-024 trial NCT03241342."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: enobosarm DILI case reports presented with marked hyperbilirubinemia (mean peak 28.5 mg/dL)."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Table 2 (Dalton 2011) & Sec 4: enobosarm caused dose-dependent HDL reduction."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.2.4: decreased total testosterone observed in male patients using MK-2866."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 3.2.4: reduced SHBG levels reported alongside reduced total testosterone in hormonal-data SARM studies."
+      }
+    ]
+  },
+  {
+    "substanceId": "ostarine",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "sourceHash": "2722252b7bf7521b732df10a2c39371e61f10af7a4428ec352fe9f34dbeb155c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Clinical trials section: 12-week enobosarm trial reported decreased HDL cholesterol."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Clinical trials section: 12-week enobosarm trial reported decreased SHBG."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Clinical trials & Lack of estrogenic activity: enobosarm decreased testosterone in men; SARMs suppress gonadotropins lowering testosterone."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Clinical trials section: one subject on highest-dose enobosarm discontinued due to elevated ALT."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "Lack of estrogenic activity: non-aromatizable SARMs suppress gonadotropin release, causing estradiol levels to fall."
+      }
+    ]
+  },
+  {
+    "substanceId": "oxandrolone",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b",
+    "sourceHash": "bfb47a02d3ef2fcb6ad228166114e8ad3c94eb233a3823338800d2fe72dee403",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "BOXED WARNING, CLINICAL PHARMACOLOGY, Laboratory Tests: anabolic steroids decrease high-density lipoproteins."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "BOXED WARNING, CLINICAL PHARMACOLOGY, Laboratory Tests: anabolic steroids increase low-density lipoproteins."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "CLINICAL PHARMACOLOGY: exogenous anabolic androgens inhibit pituitary luteinizing hormone (LH)."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "CLINICAL PHARMACOLOGY: endogenous testosterone release is inhibited via LH suppression."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "WARNINGS: may cause hypercalcemia by stimulating osteolysis in breast cancer patients; ADVERSE REACTIONS: calcium retention."
+      },
+      {
+        "markerId": "tbg",
+        "direction": "down",
+        "basis": "PRECAUTIONS Drug/Laboratory test interactions: anabolic steroids may decrease thyroxine-binding globulin."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "down",
+        "basis": "PRECAUTIONS Drug/Laboratory test interactions: decreased TBG causes decreased total T4 serum levels."
+      },
+      {
+        "markerId": "alp",
+        "direction": "variable",
+        "basis": "ADVERSE REACTIONS Hepatic: reversible changes in alkaline phosphatase reported."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Hepatic: increases in serum bilirubin reported."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Hepatic: increases in AST (SGOT) reported; Geriatric use notes transaminase elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Hepatic: increases in ALT (SGPT) reported; Geriatric use notes transaminase elevations."
+      },
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "PRECAUTIONS Laboratory Tests: monitor hemoglobin and hematocrit periodically for polycythemia with high-dose anabolic steroids."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "PRECAUTIONS Laboratory Tests: monitor hemoglobin and hematocrit periodically for polycythemia with high-dose anabolic steroids."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Metabolic/Endocrine: decreased glucose tolerance reported."
+      },
+      {
+        "markerId": "ck",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Metabolic/Endocrine: increased serum levels of creatine phosphokinase (CPK)."
+      }
+    ]
+  },
+  {
+    "substanceId": "oxandrolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed platelet count increase (+46.3x10^9/L) correlating positively with oral AAS."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: 17-alpha-methylated oral AAS ubiquitously cause moderate-to-large decreases in HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 3.7 & Table 1: 17-alpha-alkylated oral AAS consistently cause moderate-to-large increases in LDL-C."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood AST."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood ALT."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood GGT."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "oxymetholone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13563310/",
+    "sourceHash": "c2d69b9a029ca69c7a94755a4baa0166ef8bf33adbaac3358a98c57d5f2714d1",
+    "markers": [
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 2.3 & Table 1: peak total bilirubin 24.6 mg/dL (20.5x ULN) with oxymetholone cholestatic DILI, falling after withdrawal."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 2.3 & Table 1: peak ALT 312 U/L (5.6x ULN), normalizing to 38 U/L after withdrawal."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Table 1: peak AST 274 U/L (ref 10-40), normalizing to 32 U/L after withdrawal."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 2.3 & Table 1: peak ALP 428 U/L (2.9x ULN), normalizing to 118 U/L after withdrawal."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 2.3 & Table 1: peak GGT 512 U/L (10.7x ULN), falling to 72 U/L after withdrawal."
+      }
+    ]
+  },
+  {
+    "substanceId": "oxymetholone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed platelet count increase (+46.3x10^9/L) correlating positively with oral AAS."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: 17-alpha-methylated oral AAS ubiquitously cause moderate-to-large decreases in HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 3.7 & Table 1: 17-alpha-alkylated oral AAS consistently cause moderate-to-large increases in LDL-C."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS (including oxymetholone) hepatotoxicity elevates blood AST."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS (including oxymetholone) hepatotoxicity elevates blood ALT."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS (including oxymetholone) hepatotoxicity elevates blood GGT."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare hepatotoxicity with jaundice (noted in oxymetholone trial) is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "prohormone-supplement",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678230/",
+    "sourceHash": "37a2fdbb72ed3a34058e3ba8973585d2648f6e76f9f947ec557beb59acde9d92",
+    "markers": [
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Cases 1-2 (methyldrostanolone) peaked at 633-768 umol/L; 52-case review median peak bilirubin 705 umol/L."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Cases 1-2 peaked at 257-460 IU/L; 52-case review median peak ALT 125 U/L."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Case 1 peak AST 143 IU/L; 52-case review median peak AST 71 U/L."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Case 2 ALP 219 IU/L; 52-case review median peak ALP 262 U/L."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Cases 1-2 Cr rose to 126-166 umol/L; 43% of 52-case review developed AKI (median peak Cr 225 umol/L)."
+      }
+    ]
+  },
+  {
+    "substanceId": "prohormone-supplement",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed platelet count increase (+46.3x10^9/L) correlating positively with oral AAS."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: oral AAS/prohormones ubiquitously cause moderate-to-large decreases in HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 3.7 & Table 1: oral AAS (citing 1-androsterone prohormone trial ref 38) consistently increase LDL-C."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly oral 17-alpha-alkylated) elevates blood AST."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly oral 17-alpha-alkylated) elevates blood ALT."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly oral 17-alpha-alkylated) elevates blood GGT."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: oral prohormone 1-androsterone RCT significantly raised serum creatinine from 97.3 to 115.0 umol/L."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: elevated creatinine from AAS/prohormone muscle gain causes creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "rad-140",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "sourceHash": "83f6c070643f74e0ee4b390111f4f0df8b415deb49df728c54a67b6ce54dc7c3",
+    "markers": [
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: six RAD-140 DILI case reports (4 single-agent) showed elevated ALT (mean peak 226.3 IU/L)."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: RAD-140 cholestatic DILI case reports showed elevated ALP (mean peak 283.1 IU/L)."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: RAD-140 DILI case reports presented with jaundice and marked hyperbilirubinemia (mean peak 28.5 mg/dL)."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.2.4: decreased total testosterone observed in male patients using RAD-140."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 3.2.4: reduced SHBG levels reported alongside reduced total testosterone in hormonal-data SARM studies."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 4: dose-dependent reversible HDL reductions observed across SARM trials regardless of individual SARM."
+      }
+    ]
+  },
+  {
+    "substanceId": "rad-140",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "sourceHash": "2722252b7bf7521b732df10a2c39371e61f10af7a4428ec352fe9f34dbeb155c",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Lack of estrogenic activity: SARMs suppress gonadotropin release, causing testosterone levels to fall."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "Lack of estrogenic activity: non-aromatizable SARMs suppress gonadotropin release, causing estradiol levels to fall."
+      }
+    ]
+  },
+  {
+    "substanceId": "semaglutide",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+    "sourceHash": "2296846b97f16da97214ec075b65ed0279c70949668775d9d68bea8a2d48f0d9",
+    "markers": [
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Sec 14.1: clinically relevant, statistically significant HbA1c reductions (-1.4% to -1.6% vs -0.1% placebo)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 12.2 & 14.1: lowers fasting (-29 to -44 mg/dL) and postprandial (-74 mg/dL) glucose; Sec 6.1 hypoglycemia."
+      },
+      {
+        "markerId": "amylase",
+        "direction": "up",
+        "basis": "Sec 6.1: mean increase from baseline in amylase of 13% in placebo-controlled trials."
+      },
+      {
+        "markerId": "lipase",
+        "direction": "up",
+        "basis": "Sec 6.1: mean increase from baseline in lipase of 22% in placebo-controlled trials."
+      }
+    ]
+  },
+  {
+    "substanceId": "semaglutide",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250273/",
+    "sourceHash": "101d77d48cfc13972f63d665611c584690b529907dda2282d962f9b956dee4d6",
+    "markers": [
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 2.2 & Table 2: fasting glucose decreased significantly from 8.1 to 7.5 (wk 26) and 7.7 mmol/L (wk 52)."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Sec 2.2 & Table 2: HbA1c decreased significantly from 8.08% to 6.57% at week 52 (p < 0.05)."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "down",
+        "basis": "Sec 2.2 & Table 2: LDL cholesterol decreased significantly from 3.13 to 2.72 mmol/L at week 52 (p < 0.05)."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "up",
+        "basis": "Sec 2.2 & Table 2: HDL cholesterol increased significantly from 1.27 to 1.43 mmol/L at week 52 (p < 0.05)."
+      }
+    ]
+  },
+  {
+    "substanceId": "semaglutide",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863099/",
+    "sourceHash": "21a1ebc787f41b97c40f1c3508add4efabb1e94f1363410204f67b75be4f8632",
+    "markers": [
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Results & Table 2: mean HbA1c decreased from 8.02% to 7.5% (-6.7%, P < 0.001) after 6 months."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "down",
+        "basis": "Results & Table 2: mean LDL-C decreased from 128.3 to 113.6 mg/dL (-11.6%, P < 0.001)."
+      },
+      {
+        "markerId": "tg",
+        "direction": "down",
+        "basis": "Results & Table 2: mean triglycerides decreased from 168.9 to 153.8 mg/dL (-6.7%, P < 0.001)."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "up",
+        "basis": "Results & Table 2: mean HDL-C increased from 43.8 to 46.5 mg/dL (+9%, P = 0.002)."
+      },
+      {
+        "markerId": "tsh",
+        "direction": "variable",
+        "basis": "Results & Discussion: mean TSH decreased (4.2 to 2.9 uIU/mL) and cited studies fell, but case reports noted subclinical hypothyroidism."
+      }
+    ]
+  },
+  {
+    "substanceId": "serm",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510335/",
+    "sourceHash": "ad4452aad10edd5ae77beb9c51c376b0c55e97596b071a82c8f716227d723693",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "up",
+        "basis": "Results & Table S4: SERM therapy significantly increased total testosterone vs placebo (MD +273.76 ng/dL, p < 0.01)."
+      },
+      {
+        "markerId": "lh",
+        "direction": "up",
+        "basis": "Results & Table S4: SERM therapy significantly increased LH vs placebo (MD +4.66 IU/L, p < 0.01)."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "Secondary endpoints: SERM therapy significantly increased estradiol vs placebo (MD +33.99 pg/mL, p < 0.01)."
+      }
+    ]
+  },
+  {
+    "substanceId": "somatropin",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ffebf88b-d257-4542-9808-74d9b7167765",
+    "sourceHash": "8d62ce66c53d44e793afee82bbf4c5a7502a14ad373256cf8d75e5e83cf56d8e",
+    "markers": [
+      {
+        "markerId": "igf1",
+        "direction": "up",
+        "basis": "Sec 5.14, 6.1, 12.1-12.2: serum IGF-I increases/normalizes during somatropin therapy (30-38% >+2 SD in ISS trials)."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 5.14 & 12.2: serum alkaline phosphatase concentrations may increase during somatropin therapy."
+      },
+      {
+        "markerId": "pth",
+        "direction": "up",
+        "basis": "Sec 5.14: serum parathyroid hormone (PTH) may increase during somatropin therapy."
+      },
+      {
+        "markerId": "urea",
+        "direction": "down",
+        "basis": "Sec 12.2 Protein Metabolism: decreased serum urea nitrogen follows initiation of GENOTROPIN therapy."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Sec 5.4, 6.1, 12.2: may cause impaired glucose tolerance, mild hyperglycemia, or diabetes; improves hypopituitary fasting hypoglycemia."
+      }
+    ]
+  },
+  {
+    "substanceId": "somatropin",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6878334/",
+    "sourceHash": "79ee4f6a8c3637e5dca7318556080a9916eedb02796d2cdb4d167d4f4e443eac",
+    "markers": [
+      {
+        "markerId": "igf1",
+        "direction": "up",
+        "basis": "Results (Growth): significant and consistent increase in IGF-1 over 3 years of rhGH therapy (p < 0.0001)."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "up",
+        "basis": "Results: HbA1c increased significantly after 1 year (25.5 to 30.9 mmol/mol, p = 0.0042) and stayed elevated."
+      }
+    ]
+  },
+  {
+    "substanceId": "spironolactone",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+    "sourceHash": "66422e2620137abd0a698b5a08e747e0960d3284f77cfd2bb33afa5ba840823d",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "up",
+        "basis": "Sec 1.3, 5.1, 6: increases serum potassium and can cause hyperkalemia."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "down",
+        "basis": "Sec 5.3 & 6: ALDACTONE can cause hyponatremia."
+      },
+      {
+        "markerId": "magnesium",
+        "direction": "down",
+        "basis": "Sec 5.3: ALDACTONE can cause hypomagnesemia."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "down",
+        "basis": "Sec 5.3: ALDACTONE can cause hypocalcemia."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Sec 5.3: ALDACTONE can cause hyperglycemia; monitor blood glucose periodically."
+      },
+      {
+        "markerId": "uric-acid",
+        "direction": "up",
+        "basis": "Sec 5.3: asymptomatic hyperuricemia can occur and rarely precipitate gout; monitor uric acid periodically."
+      },
+      {
+        "markerId": "plt",
+        "direction": "down",
+        "basis": "Sec 6 Adverse Reactions Hematologic: thrombocytopenia reported."
+      }
+    ]
+  },
+  {
+    "substanceId": "stanozolol",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed platelet count increase (+46.3x10^9/L) correlating positively with oral AAS."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: stanozolol 6 mg/day for 2 weeks reduced HDL-C by 20-49%; 17-alpha-alkylated AAS lower HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 3.7 & Table 1: 17-alpha-alkylated oral AAS consistently cause moderate-to-large increases in LDL-C."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood AST."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood ALT."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood GGT."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "tesamorelin",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+    "sourceHash": "5480b41b7ae7e40362176574c9e6c6b1eb5bc8466e4e1f27b4f5550c96ed8333",
+    "markers": [
+      {
+        "markerId": "igf1",
+        "direction": "up",
+        "basis": "Sec 5.2, 12.2, 14 (Table 3): tesamorelin increases serum IGF-1 (+107 to +108 ng/mL; 47% >2 SDS at 26 weeks)."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "up",
+        "basis": "Sec 5.4 & 6.1: elevated HbA1c (>=6.5%) occurred in 5% vs 1% placebo at Week 26 (HR 3.3)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Sec 5.4 & 6.1: causes glucose intolerance, diabetes mellitus, and hyperglycemia."
+      },
+      {
+        "markerId": "ck",
+        "direction": "up",
+        "basis": "Sec 6.1 Table 1: blood creatine phosphokinase increased reported in 1% EGRIFTA vs 0% placebo."
+      }
+    ]
+  },
+  {
+    "substanceId": "tesamorelin",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4601733/",
+    "sourceHash": "9a064e26e24950170fd3df0157f1358ab265ffc69e59cf6fee6cbb840260f5f5",
+    "markers": [
+      {
+        "markerId": "tg",
+        "direction": "down",
+        "basis": "Discussion: tesamorelin improves lipid profile by reducing triglyceride levels (especially in VAT responders)."
+      },
+      {
+        "markerId": "a1c",
+        "direction": "up",
+        "basis": "Discussion: statistically significant difference in HbA1c elevation between tesamorelin and placebo arms."
+      }
+    ]
+  },
+  {
+    "substanceId": "testosterone",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "sourceHash": "1f49d2465ed2a26dfab11086bbb3924ffe8e1586bba0850394315c7325c2289c",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "up",
+        "basis": "Sec 12.3 & 14.1: raises serum total testosterone (mean 220 to 440 ng/dL); Sec 6.2 elevated testosterone."
+      },
+      {
+        "markerId": "psa",
+        "direction": "up",
+        "basis": "Sec 6.1 Table 4 & 6.2: increased PSA in 11.1% vs 0% placebo (most common adverse reaction)."
+      },
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 5.2, 6.1 Table 4, 6.2: polycythemia and increased hematocrit/hemoglobin (2.1% vs 0% placebo)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 6.1 Table 4 & 6.2: increased hemoglobin/hematocrit (2.1% vs 0% placebo)."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "Sec 14.1: mean estradiol concentration profile paralleled the increase observed in testosterone."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 14.1: levels of LH and FSH decreased with testosterone treatment."
+      },
+      {
+        "markerId": "calcium",
+        "direction": "up",
+        "basis": "Sec 5.14: caution for hypercalcemia in cancer patients; monitor serum calcium concentrations."
+      },
+      {
+        "markerId": "tbg",
+        "direction": "down",
+        "basis": "Sec 5.15: androgens including AndroGel may decrease thyroxine-binding globulin concentrations."
+      },
+      {
+        "markerId": "total-t4",
+        "direction": "down",
+        "basis": "Sec 5.15: decreased TBG results in decreased serum total T4 (free thyroid hormones unchanged)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "variable",
+        "basis": "Sec 6.2 Table 5 reports impaired glucose tolerance; Sec 7.1 states androgens may decrease blood glucose in diabetics."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 6.2 Table 5 Postmarketing: elevated AST listed under abnormal lab tests."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 6.2 Table 5 Postmarketing: elevated ALT listed under abnormal lab tests."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Sec 6.1 (1 discontinuation) & Sec 6.2 Table 5 Postmarketing: elevated triglycerides."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 6.2 Table 5 Postmarketing: elevated serum creatinine listed under abnormal lab tests."
+      },
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Sec 6.2 Table 5 Postmarketing: electrolyte changes including hypokalemia reported."
+      }
+    ]
+  },
+  {
+    "substanceId": "testosterone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "sourceHash": "e76920952d641cff28734fb24d01a494e4644ce3ce6a96ccd4159f8fc24a84c9",
+    "markers": [
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Abstract, Sec 4.1-4.2.2, Table 2-3, Conclusions: supraphysiological testosterone/AAS stimulates thrombopoiesis and elevates platelet count."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase LDL cholesterol."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase serum triglycerides."
+      },
+      {
+        "markerId": "apob",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase apolipoprotein-B."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens decrease HDL cholesterol."
+      }
+    ]
+  },
+  {
+    "substanceId": "testosterone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "sourceHash": "3c55ff24bae50fe89756562c64fba12af28245d8123d8d390f840522b36afd7c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Lipid metabolism section: increasing doses of testosterone have a large negative impact reducing HDL-C."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "Glucose metabolism & Reducing CVD risk: aromatization of testosterone increases serum estradiol."
+      },
+      {
+        "markerId": "testo",
+        "direction": "variable",
+        "basis": "Exogenous administration raises circulating testosterone (e.g., cream 0.9 to 4.3 nmol/L); chronic AAS suppresses endogenous testosterone."
+      }
+    ]
+  },
+  {
+    "substanceId": "testosterone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: testosterone increases hematocrit (~4% points at 600 mg/wk) and commonly causes erythrocytosis."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: testosterone enanthate 600 mg/wk increases hemoglobin by 1.4 g/dL (young) to 2.9 g/dL (older men)."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed a small platelet count increase (+46.3x10^9/L)."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2: supraphysiological dosages of testosterone strongly decrease circulating SHBG levels."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.10: 200 mg/wk testosterone enanthate suppresses LH (-66.7%); HAARLEM AAS cycles made LH undetectable."
+      },
+      {
+        "markerId": "testo",
+        "direction": "variable",
+        "basis": "Sec 2 & 3.9: exogenous dosing produces supraphysiological circulating testosterone on-cycle and post-cycle endogenous hypogonadism."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "up",
+        "basis": "Sec 2 & 3.12: testosterone aromatizes to 17-beta-estradiol, increasing estradiol dose-dependently."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: TRT and supraphysiological testosterone enanthate (200-600 mg/wk) reduce circulating HDL-C."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity causes elevated GGT."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "thyroid-hormone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10370872/",
+    "sourceHash": "74d0b878e5dce8d0b49b1ae304b447747167e2e1ef2edfd94b1d2d38be03b5c2",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "down",
+        "basis": "Abstract, Case, Discussion: excess liothyronine (T3) caused severe hypokalemia (2.2 mmol/L) via intracellular potassium shift."
+      },
+      {
+        "markerId": "tsh",
+        "direction": "down",
+        "basis": "Abstract & Case: excess liothyronine suppressed TSH from 1.9 to undetectable (<0.005 uIU/mL)."
+      }
+    ]
+  },
+  {
+    "substanceId": "tirzepatide",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+    "sourceHash": "69649375b3be497f0803951eca8c7982d717ab03762ed8d828076531d68cd95e",
+    "markers": [
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Sec 12.2 & 14.1: statistically significant HbA1c reductions (~1.8% predicted at 2.5 mg; confirmed across SURPASS trials)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 12.2: lowers fasting (~43 mg/dL) and postprandial glucose; Sec 6.1 Table 2-3 reports hypoglycemia (<54 mg/dL)."
+      },
+      {
+        "markerId": "amylase",
+        "direction": "up",
+        "basis": "Sec 6.1 Laboratory Abnormalities: mean serum pancreatic amylase increased 33-38% (29% in CVOT)."
+      },
+      {
+        "markerId": "lipase",
+        "direction": "up",
+        "basis": "Sec 6.1 Laboratory Abnormalities: mean serum lipase increased 31-42% (28% in CVOT)."
+      }
+    ]
+  },
+  {
+    "substanceId": "tirzepatide",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12733150/",
+    "sourceHash": "a0ce3138922730a2218168083ac001bb681855a178d94f7605a6ae9db31ff410",
+    "markers": [
+      {
+        "markerId": "a1c",
+        "direction": "down",
+        "basis": "Sec 6 & Table 1: SURPASS trials show large HbA1c reductions (-2.43% to -2.58% in SURPASS-4)."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Sec 2 & Table 1: reduces fasting and postprandial glucose levels; hypoglycemia listed as adverse reaction."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "down",
+        "basis": "Abstract, Sec 3.2, Sec 6: decreases LDL cholesterol (-15.5% with 15 mg in SURPASS-5)."
+      },
+      {
+        "markerId": "tg",
+        "direction": "down",
+        "basis": "Abstract, Sec 3.2, Sec 6, Table 1: decreases triglycerides (-24.9% with 15 mg in SURPASS-5)."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "up",
+        "basis": "Abstract, Sec 3.2, Sec 6: increases HDL cholesterol (+0.9% with 15 mg in SURPASS-5)."
+      },
+      {
+        "markerId": "apob",
+        "direction": "down",
+        "basis": "Sec 5.2: tirzepatide decreases lipoprotein biomarkers including apolipoprotein B."
+      },
+      {
+        "markerId": "alt",
+        "direction": "down",
+        "basis": "Sec 5.2: tirzepatide has been shown to decrease serum alanine aminotransferase."
+      }
+    ]
+  },
+  {
+    "substanceId": "trenbolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "sourceHash": "e76920952d641cff28734fb24d01a494e4644ce3ce6a96ccd4159f8fc24a84c9",
+    "markers": [
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Abstract, Sec 4.2.2, Table 3, Conclusions: supraphysiological exogenous androgens/AAS stimulate thrombopoiesis and elevate platelet count."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase LDL cholesterol."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase serum triglycerides."
+      },
+      {
+        "markerId": "apob",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase apolipoprotein-B."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens decrease HDL cholesterol."
+      }
+    ]
+  },
+  {
+    "substanceId": "trenbolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "sourceHash": "3c55ff24bae50fe89756562c64fba12af28245d8123d8d390f840522b36afd7c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Abstract & Lipid metabolism: chronic AAS use markedly decreases HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Abstract & Lipid metabolism: chronic AAS use increases LDL-C."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Abstract & Glucose metabolism: chronic AAS use causes impaired glucose tolerance (2-fold higher post-glucose glycemia)."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Glucose metabolism & Reducing CVD risk: chronic AAS use suppresses HPT axis, reducing endogenous testosterone."
+      }
+    ]
+  },
+  {
+    "substanceId": "trenbolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed a small platelet count increase (+46.3x10^9/L)."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: injectable AAS cause small-to-moderate decreases in HDL-C (-0.4 mmol/L in HAARLEM)."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity causes elevated GGT, sensitive for cholestatic liver injury."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "trestolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "sourceHash": "e76920952d641cff28734fb24d01a494e4644ce3ce6a96ccd4159f8fc24a84c9",
+    "markers": [
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Abstract, Sec 4.2.2, Table 3, Conclusions: supraphysiological exogenous androgens/AAS stimulate thrombopoiesis and elevate platelet count."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase LDL cholesterol."
+      },
+      {
+        "markerId": "tg",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase serum triglycerides."
+      },
+      {
+        "markerId": "apob",
+        "direction": "up",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens increase apolipoprotein-B."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 2: high-dose or prolonged exogenous androgens decrease HDL cholesterol."
+      }
+    ]
+  },
+  {
+    "substanceId": "trestolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "sourceHash": "3c55ff24bae50fe89756562c64fba12af28245d8123d8d390f840522b36afd7c",
+    "markers": [
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Abstract & Lipid metabolism: chronic AAS use markedly decreases HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Abstract & Lipid metabolism: chronic AAS use increases LDL-C."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Abstract & Glucose metabolism: chronic AAS use causes impaired glucose tolerance (2-fold higher post-glucose glycemia)."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Glucose metabolism & Reducing CVD risk: chronic AAS use suppresses HPT axis, reducing endogenous testosterone."
+      }
+    ]
+  },
+  {
+    "substanceId": "trestolone",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed a small platelet count increase (+46.3x10^9/L)."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: injectable AAS cause small-to-moderate decreases in HDL-C (-0.4 mmol/L in HAARLEM)."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood AST elevations."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity (particularly 17-alpha-alkylated) causes blood ALT elevations."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: AAS-induced hepatotoxicity causes elevated GGT, sensitive for cholestatic liver injury."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "trimethoprim-sulfamethoxazole",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62",
+    "sourceHash": "711558588eff9addb6bb241cff8899e8a01bce27d2e5f106ac87f4eb664d43c3",
+    "markers": [
+      {
+        "markerId": "potassium",
+        "direction": "up",
+        "basis": "PRECAUTIONS Electrolyte Abnormalities & ADVERSE REACTIONS: trimethoprim induces reversible increases in serum potassium and hyperkalemia."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "down",
+        "basis": "PRECAUTIONS Electrolyte Abnormalities & ADVERSE REACTIONS: severe and symptomatic hyponatremia can occur."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "PRECAUTIONS Drug/Lab Interactions (~10% Jaffe assay overestimation) and ADVERSE REACTIONS (serum creatinine elevation)."
+      },
+      {
+        "markerId": "urea",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Genitourinary: BUN elevation reported."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "PRECAUTIONS Hypoglycemia & ADVERSE REACTIONS Endocrine: hypoglycemia occurs rarely even in non-diabetic patients."
+      },
+      {
+        "markerId": "plt",
+        "direction": "down",
+        "basis": "WARNINGS & ADVERSE REACTIONS: immune-mediated thrombocytopenia (severe/fatal cases) and decreased platelets reported."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "ADVERSE REACTIONS Gastrointestinal: elevation of serum bilirubin reported."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "PRECAUTIONS & ADVERSE REACTIONS: elevated serum aminotransferase (transaminase) values reported."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "PRECAUTIONS & ADVERSE REACTIONS: elevated serum aminotransferase (transaminase) values reported."
+      }
+    ]
+  },
+  {
+    "substanceId": "trimethoprim-sulfamethoxazole",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12786158/",
+    "sourceHash": "09419839a4ad3d611608695ee2780ecc2dfbafe897196293b31a171b377a31dd",
+    "markers": [
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 2.2, 2.3, 3.2: trimethoprim inhibits tubular creatinine secretion, acutely elevating serum creatinine."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 2.3 & 3.2: trimethoprim-elevated creatinine causes underestimation of GFR by creatinine-based eGFR equations."
+      }
+    ]
+  },
+  {
+    "substanceId": "turinabol",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "sourceHash": "dec51acbbf7d43936ecf85e2a2d836d83d1fa8794c2731b99fe4e5bee405f007",
+    "markers": [
+      {
+        "markerId": "hematocrit",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS use commonly causes erythrocytosis with elevated hematocrit (+3 percentage points in HAARLEM)."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Sec 3.1: AAS-induced erythrocytosis increases blood hemoglobin levels."
+      },
+      {
+        "markerId": "plt",
+        "direction": "up",
+        "basis": "Sec 3.1: HAARLEM AAS cohort showed platelet count increase (+46.3x10^9/L) correlating positively with oral AAS."
+      },
+      {
+        "markerId": "shbg",
+        "direction": "down",
+        "basis": "Sec 2 & 3.9: supraphysiological AAS strongly decrease and cause prolonged suppression of SHBG."
+      },
+      {
+        "markerId": "lh",
+        "direction": "down",
+        "basis": "Sec 3.9-3.10: exogenous AAS exert negative HPGA feedback, suppressing LH to nearly undetectable levels."
+      },
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Sec 3.9: exogenous AAS suppress testicular testosterone production via HPGA negative feedback."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 3.7 & Table 1: 17-alpha-methylated oral AAS ubiquitously cause moderate-to-large decreases in HDL-C."
+      },
+      {
+        "markerId": "ldl",
+        "direction": "up",
+        "basis": "Sec 3.7 & Table 1: 17-alpha-alkylated oral AAS consistently cause moderate-to-large increases in LDL-C."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood AST."
+      },
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood ALT."
+      },
+      {
+        "markerId": "ggt",
+        "direction": "up",
+        "basis": "Sec 3.6: 17-alpha-alkylated AAS hepatotoxicity elevates blood GGT."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.6: rare AAS-induced hepatotoxicity with jaundice/pruritus is accompanied by elevated bilirubin."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Sec 3.8: AAS use transiently increased serum creatinine in HAARLEM and in FSGS case series."
+      },
+      {
+        "markerId": "egfr",
+        "direction": "down",
+        "basis": "Sec 3.8: increased muscle mass and creatinine cause creatinine-based eGFR to underestimate true GFR."
+      }
+    ]
+  },
+  {
+    "substanceId": "turmeric",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13312837/",
+    "sourceHash": "71661aa5ffec5c0a5f510b86602b0326a3366a2bc55cddb643ad8306e2a37f40",
+    "markers": [
+      {
+        "markerId": "alt",
+        "direction": "variable",
+        "basis": "RCT meta-analyses report slight ALT reduction (-4.09 U/L); rare DILI cases show marked elevation (>1000 U/L)."
+      },
+      {
+        "markerId": "ast",
+        "direction": "variable",
+        "basis": "RCT meta-analyses report slight AST reduction (-3.81 U/L); rare DILI cases show marked elevation (>1000 U/L)."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "DILI case summaries report mild elevation in alkaline phosphatase alongside markedly elevated aminotransferases."
+      }
+    ]
+  },
+  {
+    "substanceId": "vitamin-c",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406413/",
+    "sourceHash": "cdcc8e99447e94592ad22b1ce29d903bd4395a4f3eb2c3b4dce548e4218eb758",
+    "markers": [
+      {
+        "markerId": "uric-acid",
+        "direction": "down",
+        "basis": "Sec 1 & 2.1: vitamin C reduces H2O2 in uricase assay causing falsely low uric acid; noted as UA-lowering."
+      }
+    ]
+  },
+  {
+    "substanceId": "vitamin-c",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8282517/",
+    "sourceHash": "c2eaa673016e7fde6b15b6d09f31a4beb939c6365df5a750ee993279c849c23b",
+    "markers": [
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Case & Discussion: high-dose IV vitamin C interferes with GDH-PQQ POC glucometers, causing falsely elevated glucose (pseudohyperglycemia)."
+      }
+    ]
+  },
+  {
+    "substanceId": "yk-11",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "sourceHash": "83f6c070643f74e0ee4b390111f4f0df8b415deb49df728c54a67b6ce54dc7c3",
+    "markers": [
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: YK-11 multi-SARM DILI case (Lee et al.) and SARM review show elevated ALT."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: YK-11 cholestatic DILI case (Lee et al., R=0.8) and DILI summary show elevated ALP."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Sec 3.1 & Table 1: YK-11 cholestatic DILI case (jaundice) and DILI summary show marked hyperbilirubinemia."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Sec 4: dose-dependent reversible HDL reductions noted across SARM trials regardless of individual SARM."
+      }
+    ]
+  },
+  {
+    "substanceId": "yk-11",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "sourceHash": "2722252b7bf7521b732df10a2c39371e61f10af7a4428ec352fe9f34dbeb155c",
+    "markers": [
+      {
+        "markerId": "testo",
+        "direction": "down",
+        "basis": "Lack of estrogenic activity: SARM class suppresses gonadotropin release, causing testosterone levels to fall."
+      },
+      {
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "Lack of estrogenic activity: non-aromatizable SARMs suppress gonadotropin release, causing estradiol levels to fall."
+      }
+    ]
+  }
+]
