@@ -1,5 +1,85 @@
 [
   {
+    "id": "amiloride:potassium",
+    "substanceId": "amiloride",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "large",
+    "typicalRangeText": "Hyperkalemia occurs in roughly 10% of people using amiloride as a single agent, per the label.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking sodium channels in the collecting duct reduces potassium excretion.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-amiloride"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if potassium is above the lab range.",
+    "caveats": "Risk is higher with kidney impairment and with ACE inhibitors or ARBs.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68",
+    "evidenceQuote": "Like other potassium-conserving agents, amiloride may cause hyperkalemia (serum potassium levels greater than 5.5 mEq per liter)",
+    "reviewed": false
+  },
+  {
+    "id": "amitriptyline:sodium",
+    "substanceId": "amitriptyline",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-amitriptyline"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=541ba74a-babb-4731-a5ef-fe7c18992c0b",
+    "evidenceQuote": "Hyponatremia has occurred as a result of treatment with amitriptyline hydrochloride tablets.",
+    "reviewed": false
+  },
+  {
+    "id": "amlodipine:bili",
+    "substanceId": "amlodipine",
+    "markerId": "bili",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Jaundice and liver enzyme elevations have rarely been reported after marketing.",
+    "mechanism": "physiological",
+    "mechanismText": "Rare cholestatic or hepatitis-type liver injury is described.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-amlodipine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if liver tests are elevated.",
+    "caveats": "Rare; most users never see a liver test change.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f74ed2b-4712-4026-ac2c-9239a211dde3",
+    "evidenceQuote": "jaundice and hepatic enzyme elevations (mostly consistent with cholestasis or hepatitis)",
+    "reviewed": false
+  },
+  {
     "id": "andarine:alt",
     "substanceId": "andarine",
     "markerId": "alt",
@@ -166,6 +246,32 @@
     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "autoVerified": false,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "aripiprazole:glucose",
+    "substanceId": "aripiprazole",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Higher blood glucose is a known effect of atypical antipsychotics, ranging from small shifts to diabetes in some people.",
+    "mechanism": "physiological",
+    "mechanismText": "Atypical antipsychotics can promote insulin resistance and weight gain, which may raise glucose.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-aripiprazole"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if fasting glucose trends upward on this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c040bd1d-45b7-49f2-93ea-aed7220b30ac",
+    "evidenceQuote": "There have been reports of hyperglycemia in patients treated with ABILIFY",
     "reviewed": false
   },
   {
@@ -343,6 +449,59 @@
     "evidenceQuote": "an increase in serum testosterone and a decline in body fat percentage",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "atenolol:glucose",
+    "substanceId": "atenolol",
+    "markerId": "glucose",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Atenolol carries a labeled risk of low blood sugar, particularly when fasting or vomiting.",
+    "mechanism": "physiological",
+    "mechanismText": "Beta-blockade blunts glucose-raising counter-regulation and can mask low-glucose warning signs.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-atenolol"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if you notice unexplained low glucose readings.",
+    "caveats": "Mostly relevant when fasting or alongside insulin or sulfonylureas.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61966fc8-05cb-1cee-e063-6394a90a67ee",
+    "evidenceQuote": "Hypoglycemia Inform patients or caregivers that there is a risk of hypoglycemia when atenolol is given",
+    "reviewed": false
+  },
+  {
+    "id": "atomoxetine:bili",
+    "substanceId": "atomoxetine",
+    "markerId": "bili",
+    "direction": "up",
+    "magnitude": "large",
+    "typicalRangeText": "Rare liver injury with raised bilirubin and jaundice has been reported after starting this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "Uncommon drug-induced liver injury can impair bilirubin handling.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 120
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "C",
+    "citationIds": [
+      "dailymed-atomoxetine"
+    ],
+    "askDoctorIf": "Worth discussing promptly with your clinician if bilirubin is high or the skin or eyes look yellow.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309de576-c318-404a-bc15-660c2b1876fb",
+    "evidenceQuote": "jaundice with significantly elevated bilirubin levels (>2 times ULN)",
     "reviewed": false
   },
   {
@@ -655,6 +814,157 @@
     "reviewed": false
   },
   {
+    "id": "bisoprolol:creatinine",
+    "substanceId": "bisoprolol",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Small creatinine rises were among the reported laboratory changes in clinical trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Small shifts in renal markers are described with beta-blockers.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bisoprolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e309f3-82c3-4629-b790-fb8538b87369",
+    "evidenceQuote": "Other laboratory changes included small increases in uric acid, creatinine, BUN, serum potassium, glucose, and phosphorus and decreases in WBC and platelets.",
+    "reviewed": false
+  },
+  {
+    "id": "bisoprolol:plt",
+    "substanceId": "bisoprolol",
+    "markerId": "plt",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Small platelet decreases were among the reported laboratory changes.",
+    "mechanism": "physiological",
+    "mechanismText": "Small blood count shifts are described in label trials.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bisoprolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e309f3-82c3-4629-b790-fb8538b87369",
+    "evidenceQuote": "Other laboratory changes included small increases in uric acid, creatinine, BUN, serum potassium, glucose, and phosphorus and decreases in WBC and platelets.",
+    "reviewed": false
+  },
+  {
+    "id": "bisoprolol:potassium",
+    "substanceId": "bisoprolol",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Small potassium rises were among the reported laboratory changes in clinical trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Beta-blockade can impair cellular potassium uptake.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bisoprolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e309f3-82c3-4629-b790-fb8538b87369",
+    "evidenceQuote": "Other laboratory changes included small increases in uric acid, creatinine, BUN, serum potassium, glucose, and phosphorus and decreases in WBC and platelets.",
+    "reviewed": false
+  },
+  {
+    "id": "bisoprolol:tg",
+    "substanceId": "bisoprolol",
+    "markerId": "tg",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Triglyceride rises were the most frequently reported laboratory change, though not consistent.",
+    "mechanism": "physiological",
+    "mechanismText": "Beta-blockers can modestly shift lipid handling.",
+    "onset": {
+      "minDays": 28,
+      "maxDays": 84
+    },
+    "offset": {
+      "minDays": 28,
+      "maxDays": 84
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bisoprolol"
+    ],
+    "caveats": "Not a consistent finding.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e309f3-82c3-4629-b790-fb8538b87369",
+    "evidenceQuote": "the most frequently reported laboratory change was an increase in serum triglycerides",
+    "reviewed": false
+  },
+  {
+    "id": "bisoprolol:uric-acid",
+    "substanceId": "bisoprolol",
+    "markerId": "uric-acid",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Small uric acid rises were among the reported laboratory changes in clinical trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Small metabolic shifts are described with beta-blockers.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bisoprolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e309f3-82c3-4629-b790-fb8538b87369",
+    "evidenceQuote": "Other laboratory changes included small increases in uric acid, creatinine, BUN, serum potassium, glucose, and phosphorus and decreases in WBC and platelets.",
+    "reviewed": false
+  },
+  {
+    "id": "bisoprolol:wbc",
+    "substanceId": "bisoprolol",
+    "markerId": "wbc",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Small white blood cell count decreases were among the reported laboratory changes.",
+    "mechanism": "physiological",
+    "mechanismText": "Small blood count shifts are described in label trials.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bisoprolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e309f3-82c3-4629-b790-fb8538b87369",
+    "evidenceQuote": "Other laboratory changes included small increases in uric acid, creatinine, BUN, serum potassium, glucose, and phosphorus and decreases in WBC and platelets.",
+    "reviewed": false
+  },
+  {
     "id": "boldenone:apob",
     "substanceId": "boldenone",
     "markerId": "apob",
@@ -888,6 +1198,210 @@
     "reviewed": false
   },
   {
+    "id": "bumetanide:creatinine",
+    "substanceId": "bumetanide",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Reversible creatinine and BUN rises can occur, especially with dehydration.",
+    "mechanism": "physiological",
+    "mechanismText": "Volume loss lowers kidney filtration.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bumetanide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8914d8bf-61b7-4cd2-a8ef-7e1c5df37828",
+    "evidenceQuote": "Reversible elevations of the BUN and creatinine may also occur",
+    "reviewed": false
+  },
+  {
+    "id": "bumetanide:potassium",
+    "substanceId": "bumetanide",
+    "markerId": "potassium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Hypokalemia was reported in about 15% of patients tested in label data.",
+    "mechanism": "physiological",
+    "mechanismText": "Loop diuretics raise urinary loss of potassium, sodium, magnesium and calcium.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bumetanide"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if potassium is below the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8914d8bf-61b7-4cd2-a8ef-7e1c5df37828",
+    "evidenceQuote": "Laboratory abnormalities reported have included hyperuricemia (in 18.4% of patients tested), hypochloremia (14.9%), hypokalemia (14.7%), azotemia (10.6%), hyponatremia (9.2%)",
+    "reviewed": false
+  },
+  {
+    "id": "bumetanide:sodium",
+    "substanceId": "bumetanide",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Hyponatremia was reported in about 9% of patients tested in label data.",
+    "mechanism": "physiological",
+    "mechanismText": "Loop diuretics raise urinary loss of potassium, sodium, magnesium and calcium.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bumetanide"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if sodium is below the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8914d8bf-61b7-4cd2-a8ef-7e1c5df37828",
+    "evidenceQuote": "Laboratory abnormalities reported have included hyperuricemia (in 18.4% of patients tested), hypochloremia (14.9%), hypokalemia (14.7%), azotemia (10.6%), hyponatremia (9.2%)",
+    "reviewed": false
+  },
+  {
+    "id": "bumetanide:urea",
+    "substanceId": "bumetanide",
+    "markerId": "urea",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Reversible BUN rises can occur, especially with dehydration.",
+    "mechanism": "physiological",
+    "mechanismText": "Volume loss raises urea concentration.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bumetanide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8914d8bf-61b7-4cd2-a8ef-7e1c5df37828",
+    "evidenceQuote": "Reversible elevations of the BUN and creatinine may also occur",
+    "reviewed": false
+  },
+  {
+    "id": "bumetanide:uric-acid",
+    "substanceId": "bumetanide",
+    "markerId": "uric-acid",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Hyperuricemia was reported in about 18% of patients tested in label data.",
+    "mechanism": "physiological",
+    "mechanismText": "Diuretics compete with uric acid for kidney excretion, so serum uric acid rises.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-bumetanide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8914d8bf-61b7-4cd2-a8ef-7e1c5df37828",
+    "evidenceQuote": "Laboratory abnormalities reported have included hyperuricemia (in 18.4% of patients tested), hypochloremia (14.9%), hypokalemia (14.7%), azotemia (10.6%), hyponatremia (9.2%)",
+    "reviewed": false
+  },
+  {
+    "id": "candesartan:creatinine",
+    "substanceId": "candesartan",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "In a heart failure program, abnormal renal function with creatinine rise occurred in 12.5% on candesartan versus 6.3% on placebo.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II at the kidney can lower filtration pressure, so creatinine and urea may rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-candesartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9da86c48-5911-4512-8c71-eca4a6418cf6",
+    "evidenceQuote": "the incidence of abnormal renal function (e.g., creatinine increase) was 12.5% in patients treated with candesartan cilexetil",
+    "reviewed": false
+  },
+  {
+    "id": "candesartan:potassium",
+    "substanceId": "candesartan",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "In a heart failure program, hyperkalemia occurred in 6.3% on candesartan versus 2.1% on placebo.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking the angiotensin II receptor lowers aldosterone signalling, so less potassium is excreted.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-candesartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9da86c48-5911-4512-8c71-eca4a6418cf6",
+    "evidenceQuote": "the incidence of hyperkalemia was 6.3% in patients treated with candesartan cilexetil versus 2.1% in patients treated with placebo",
+    "reviewed": false
+  },
+  {
+    "id": "candesartan:sodium",
+    "substanceId": "candesartan",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium is listed among reported metabolic effects of candesartan.",
+    "mechanism": "physiological",
+    "mechanismText": "Angiotensin system blockade can alter sodium and water handling, especially alongside diuretics.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-candesartan"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9da86c48-5911-4512-8c71-eca4a6418cf6",
+    "evidenceQuote": "Metabolic and Nutritional Disorders Hyperkalemia, hyponatremia.",
+    "reviewed": false
+  },
+  {
     "id": "cardarine:apob",
     "substanceId": "cardarine",
     "markerId": "apob",
@@ -969,6 +1483,85 @@
     "evidenceQuote": "In healthy subjects, GW501516 significantly lowered fasting plasma triglycerides, ApoB, LDL-cholesterol, and even hepatic fat content",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "carvedilol:alt",
+    "substanceId": "carvedilol",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Reversible serum transaminase elevations have been observed during carvedilol treatment.",
+    "mechanism": "physiological",
+    "mechanismText": "Uncommon liver enzyme changes are described with carvedilol.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-carvedilol"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if liver tests stay elevated.",
+    "caveats": "Rates in trials were similar to placebo.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=454054f1-0730-41b3-844a-c7b65f1b47c5",
+    "evidenceQuote": "Reversible elevations in serum transaminases (ALT or AST) have been observed during treatment with Carvedilol Tablet.",
+    "reviewed": false
+  },
+  {
+    "id": "carvedilol:ast",
+    "substanceId": "carvedilol",
+    "markerId": "ast",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Reversible serum transaminase elevations have been observed during carvedilol treatment.",
+    "mechanism": "physiological",
+    "mechanismText": "Uncommon liver enzyme changes are described with carvedilol.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-carvedilol"
+    ],
+    "caveats": "Rates in trials were similar to placebo.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=454054f1-0730-41b3-844a-c7b65f1b47c5",
+    "evidenceQuote": "Reversible elevations in serum transaminases (ALT or AST) have been observed during treatment with Carvedilol Tablet.",
+    "reviewed": false
+  },
+  {
+    "id": "carvedilol:glucose",
+    "substanceId": "carvedilol",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "In people with heart failure and diabetes, carvedilol may be associated with worsening hyperglycemia.",
+    "mechanism": "physiological",
+    "mechanismText": "Beta-blockade can alter insulin sensitivity and glucose handling.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-carvedilol"
+    ],
+    "caveats": "No clinically relevant fasting glucose change was seen in people with hypertension alone.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=454054f1-0730-41b3-844a-c7b65f1b47c5",
+    "evidenceQuote": "In patients with heart failure and diabetes, carvedilol therapy may lead to worsening hyperglycemia",
     "reviewed": false
   },
   {
@@ -1088,6 +1681,188 @@
     "reviewed": false
   },
   {
+    "id": "chlorpromazine:prolactin",
+    "substanceId": "chlorpromazine",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-chlorpromazine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0dc38655-01b1-413e-9139-2466014cb4d0",
+    "evidenceQuote": "Antipsychotic drugs elevate prolactin levels",
+    "reviewed": false
+  },
+  {
+    "id": "chlorthalidone:calcium",
+    "substanceId": "chlorthalidone",
+    "markerId": "calcium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Thiazide-type diuretics lower urinary calcium excretion and can raise serum calcium.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced calcium excretion by the kidney tubule.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-chlorthalidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if calcium is above the lab range.",
+    "caveats": "Seen in a few people on prolonged thiazide therapy.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645734ab-d6aa-4368-9a5a-b550e2717770",
+    "evidenceQuote": "Pathological changes in the parathyroid gland with hypercalcemia and hypophosphatemia have been observed in few patients on thiazide therapy.",
+    "reviewed": false
+  },
+  {
+    "id": "chlorthalidone:glucose",
+    "substanceId": "chlorthalidone",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Hyperglycemia is listed among adverse reactions.",
+    "mechanism": "physiological",
+    "mechanismText": "Thiazide-type diuretics can modestly impair glucose tolerance.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-chlorthalidone"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645734ab-d6aa-4368-9a5a-b550e2717770",
+    "evidenceQuote": "Other Adverse Reactions: hyperglycemia, glycosuria, hyperuricemia",
+    "reviewed": false
+  },
+  {
+    "id": "chlorthalidone:potassium",
+    "substanceId": "chlorthalidone",
+    "markerId": "potassium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Low potassium is a recognized effect of chlorthalidone.",
+    "mechanism": "physiological",
+    "mechanismText": "Thiazide-type diuretics raise urinary potassium and sodium loss.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-chlorthalidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if potassium is below the lab range.",
+    "caveats": "Effect is dose-related.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645734ab-d6aa-4368-9a5a-b550e2717770",
+    "evidenceQuote": "All patients receiving chlorthalidone should be observed for clinical signs of fluid or electrolyte imbalance: namely, hyponatremia, hypochloremic alkalosis, and hypokalemia.",
+    "reviewed": false
+  },
+  {
+    "id": "chlorthalidone:sodium",
+    "substanceId": "chlorthalidone",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Low sodium is a recognized effect of chlorthalidone.",
+    "mechanism": "physiological",
+    "mechanismText": "Thiazide-type diuretics raise urinary potassium and sodium loss.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-chlorthalidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if sodium is below the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645734ab-d6aa-4368-9a5a-b550e2717770",
+    "evidenceQuote": "All patients receiving chlorthalidone should be observed for clinical signs of fluid or electrolyte imbalance: namely, hyponatremia, hypochloremic alkalosis, and hypokalemia.",
+    "reviewed": false
+  },
+  {
+    "id": "chlorthalidone:uric-acid",
+    "substanceId": "chlorthalidone",
+    "markerId": "uric-acid",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Hyperuricemia may occur and gout can be precipitated in some people.",
+    "mechanism": "physiological",
+    "mechanismText": "Diuretics compete with uric acid for kidney excretion, so serum uric acid rises.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-chlorthalidone"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645734ab-d6aa-4368-9a5a-b550e2717770",
+    "evidenceQuote": "Hyperuricemia may occur or frank gout may be precipitated in certain patients receiving chlorthalidone.",
+    "reviewed": false
+  },
+  {
+    "id": "citalopram:sodium",
+    "substanceId": "citalopram",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-citalopram"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with SSRIs, including CELEXA.",
+    "reviewed": false
+  },
+  {
     "id": "clenbuterol:ck",
     "substanceId": "clenbuterol",
     "markerId": "ck",
@@ -1173,6 +1948,108 @@
     "evidenceQuote": "High levels of clenbuterol can cause prolonged tachycardia, hypokalemia, and hypophosphatemia.",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "clomipramine:sodium",
+    "substanceId": "clomipramine",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-clomipramine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059",
+    "evidenceQuote": "Hyponatremia has occurred as a result of treatment with clomipramine.",
+    "reviewed": false
+  },
+  {
+    "id": "clonidine:ck",
+    "substanceId": "clonidine",
+    "markerId": "ck",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Transient elevation of serum creatine phosphokinase has been reported with clonidine.",
+    "mechanism": "physiological",
+    "mechanismText": "The mechanism is not well defined.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-clonidine"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd",
+    "evidenceQuote": "Transient elevation of blood glucose or serum creatine phosphokinase",
+    "reviewed": false
+  },
+  {
+    "id": "clonidine:glucose",
+    "substanceId": "clonidine",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Transient elevation of blood glucose has been reported with clonidine.",
+    "mechanism": "physiological",
+    "mechanismText": "Alpha-2 agonism can transiently affect insulin release.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-clonidine"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd",
+    "evidenceQuote": "Transient elevation of blood glucose or serum creatine phosphokinase",
+    "reviewed": false
+  },
+  {
+    "id": "clozapine:eosinophils",
+    "substanceId": "clozapine",
+    "markerId": "eosinophils",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "A raised eosinophil count, usually early in treatment, is a known effect of this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "An immune-mediated drug reaction can raise circulating eosinophils.",
+    "onset": {
+      "minDays": 3,
+      "maxDays": 35
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-clozapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if eosinophils are high alongside rash, fever, or chest symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90876802-0e3a-44c9-9ff7-1754dfbe736a",
+    "evidenceQuote": "If the total eosinophil count continues to increase over several weeks in the absence of systemic disease",
     "reviewed": false
   },
   {
@@ -1452,6 +2329,212 @@
     "reviewed": false
   },
   {
+    "id": "desvenlafaxine:ldl",
+    "substanceId": "desvenlafaxine",
+    "markerId": "ldl",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Higher LDL cholesterol is commonly associated with this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "The medication is associated with changes in lipid metabolism that can raise LDL.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-desvenlafaxine"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce",
+    "evidenceQuote": "Elevations in fasting serum total cholesterol, LDL (low density lipoproteins) cholesterol, and triglycerides occurred in the controlled studies.",
+    "reviewed": false
+  },
+  {
+    "id": "desvenlafaxine:sodium",
+    "substanceId": "desvenlafaxine",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-desvenlafaxine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with SSRIs and SNRIs, including PRISTIQ.",
+    "reviewed": false
+  },
+  {
+    "id": "desvenlafaxine:tg",
+    "substanceId": "desvenlafaxine",
+    "markerId": "tg",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Higher triglycerides are commonly associated with this medication in trials and routine labs.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise triglycerides.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-desvenlafaxine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if triglycerides rise noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce",
+    "evidenceQuote": "Elevations in fasting serum total cholesterol, LDL (low density lipoproteins) cholesterol, and triglycerides occurred in the controlled studies.",
+    "reviewed": false
+  },
+  {
+    "id": "desvenlafaxine:total-cholesterol",
+    "substanceId": "desvenlafaxine",
+    "markerId": "total-cholesterol",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Modestly higher total cholesterol is commonly associated with this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise cholesterol.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-desvenlafaxine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if cholesterol rises noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce",
+    "evidenceQuote": "Elevations in fasting serum total cholesterol, LDL (low density lipoproteins) cholesterol, and triglycerides occurred in the controlled studies.",
+    "reviewed": false
+  },
+  {
+    "id": "diltiazem:alt",
+    "substanceId": "diltiazem",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Mild transaminase elevations have been observed in clinical studies.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild, usually transient liver enzyme changes are described with diltiazem.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-diltiazem"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if liver tests stay elevated.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f276d9fe-a685-4d99-ad82-d4452ef4ba98",
+    "evidenceQuote": "Mild elevations of transaminases with and without concomitant elevation in alkaline phosphatase and bilirubin have been observed in clinical studies.",
+    "reviewed": false
+  },
+  {
+    "id": "diltiazem:ast",
+    "substanceId": "diltiazem",
+    "markerId": "ast",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Mild transaminase elevations have been observed in clinical studies.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild, usually transient liver enzyme changes are described with diltiazem.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-diltiazem"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f276d9fe-a685-4d99-ad82-d4452ef4ba98",
+    "evidenceQuote": "Mild elevations of transaminases with and without concomitant elevation in alkaline phosphatase and bilirubin have been observed in clinical studies.",
+    "reviewed": false
+  },
+  {
+    "id": "doxazosin:neutrophils",
+    "substanceId": "doxazosin",
+    "markerId": "neutrophils",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Mean neutrophil counts fell slightly in controlled trials, returning to baseline afterwards.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild, reversible leukocyte shifts are described with doxazosin.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-doxazosin"
+    ],
+    "caveats": "No participants became symptomatic from the change.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e524986-7903-416f-b2b8-d27295103e75",
+    "evidenceQuote": "Decreases in mean white blood cell (WBC) and mean neutrophil count were observed in controlled clinical trials",
+    "reviewed": false
+  },
+  {
+    "id": "doxazosin:wbc",
+    "substanceId": "doxazosin",
+    "markerId": "wbc",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Mean white blood cell counts fell slightly in controlled trials, returning to baseline afterwards.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild, reversible leukocyte shifts are described with doxazosin.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-doxazosin"
+    ],
+    "caveats": "No participants became symptomatic from the change.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e524986-7903-416f-b2b8-d27295103e75",
+    "evidenceQuote": "Decreases in mean white blood cell (WBC) and mean neutrophil count were observed in controlled clinical trials",
+    "reviewed": false
+  },
+  {
     "id": "drostanolone:apob",
     "substanceId": "drostanolone",
     "markerId": "apob",
@@ -1685,6 +2768,110 @@
     "reviewed": false
   },
   {
+    "id": "duloxetine:alt",
+    "substanceId": "duloxetine",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised ALT is a recognised effect of this medication, usually modest and sometimes settling over time.",
+    "mechanism": "physiological",
+    "mechanismText": "The drug can cause mild liver cell irritation that releases ALT into the blood.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-duloxetine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if ALT is persistently above the usual range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6",
+    "evidenceQuote": "CYMBALTA increased the risk of elevation of serum transaminase levels in development program clinical trials.",
+    "reviewed": false
+  },
+  {
+    "id": "duloxetine:ast",
+    "substanceId": "duloxetine",
+    "markerId": "ast",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised AST is a recognised effect of this medication, usually modest.",
+    "mechanism": "physiological",
+    "mechanismText": "The drug can cause mild liver cell irritation that releases AST into the blood.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-duloxetine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if AST is persistently above the usual range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6",
+    "evidenceQuote": "CYMBALTA increased the risk of elevation of serum transaminase levels in development program clinical trials.",
+    "reviewed": false
+  },
+  {
+    "id": "duloxetine:glucose",
+    "substanceId": "duloxetine",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "A small rise in fasting glucose was seen with this medication in trials in people with diabetic neuropathy.",
+    "mechanism": "physiological",
+    "mechanismText": "The medication may modestly affect glucose handling in people who already have impaired glucose regulation.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "B",
+    "citationIds": [
+      "dailymed-duloxetine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if fasting glucose trends upward on this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6",
+    "evidenceQuote": "CYMBALTA was associated with a small increase in mean fasting blood glucose as compared to placebo.",
+    "reviewed": false
+  },
+  {
+    "id": "duloxetine:sodium",
+    "substanceId": "duloxetine",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-duloxetine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with SSRIs and SNRIs, including CYMBALTA.",
+    "reviewed": false
+  },
+  {
     "id": "empagliflozin:15-ag",
     "substanceId": "empagliflozin",
     "markerId": "15-ag",
@@ -1738,6 +2925,187 @@
     "evidenceQuote": "JARDIANCE increases urinary glucose excretion",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "enalapril:creatinine",
+    "substanceId": "enalapril",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Usually minor, transient creatinine and urea rises are reported, mainly alongside a diuretic.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced angiotensin II tone at the kidney lowers filtration pressure, so serum creatinine and urea can rise modestly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-enalapril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
+    "evidenceQuote": "increases in blood urea and serum creatinine, usually minor and transient",
+    "reviewed": false
+  },
+  {
+    "id": "enalapril:hematocrit",
+    "substanceId": "enalapril",
+    "markerId": "hematocrit",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Mean hematocrit was about 1.0 volume percent lower in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "A small drop in red cell indices is a recognized class effect of ACE inhibitors, probably through lower erythropoietin drive.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-enalapril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
+    "evidenceQuote": "Small decreases in hemoglobin and hematocrit",
+    "reviewed": false
+  },
+  {
+    "id": "enalapril:hemoglobin",
+    "substanceId": "enalapril",
+    "markerId": "hemoglobin",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Mean hemoglobin was about 0.3 g/dL lower in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "A small drop in red cell indices is a recognized class effect of ACE inhibitors, probably through lower erythropoietin drive.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-enalapril"
+    ],
+    "caveats": "Rarely clinically important unless another cause of anemia is present.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
+    "evidenceQuote": "Small decreases in hemoglobin and hematocrit",
+    "reviewed": false
+  },
+  {
+    "id": "enalapril:potassium",
+    "substanceId": "enalapril",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Serum potassium above 5.7 mEq/L occurred in about 1% of people with hypertension in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II lowers aldosterone, so less potassium is excreted by the kidney.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-enalapril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "caveats": "Risk is higher with kidney impairment, diabetes, potassium supplements or potassium-sparing diuretics.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
+    "evidenceQuote": "Elevated serum potassium (greater than 5.7 mEq/L) was observed in approximately one percent of hypertensive patients",
+    "reviewed": false
+  },
+  {
+    "id": "enalapril:sodium",
+    "substanceId": "enalapril",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium is listed among laboratory findings with enalapril.",
+    "mechanism": "physiological",
+    "mechanismText": "ACE inhibition can alter sodium and water handling, especially alongside diuretics or in heart failure.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-enalapril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
+    "evidenceQuote": "Serum Electrolytes Hyperkalemia (see PRECAUTIONS, Hyperkalemia), hyponatremia.",
+    "reviewed": false
+  },
+  {
+    "id": "enalapril:urea",
+    "substanceId": "enalapril",
+    "markerId": "urea",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Usually minor, transient urea rises are reported, mainly alongside a diuretic.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced angiotensin II tone at the kidney lowers filtration pressure, so serum creatinine and urea can rise modestly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-enalapril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
+    "evidenceQuote": "increases in blood urea and serum creatinine, usually minor and transient",
+    "reviewed": false
+  },
+  {
+    "id": "eplerenone:potassium",
+    "substanceId": "eplerenone",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Mean serum potassium rose dose-dependently by about 0.1 mEq/L in hypertension studies.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking aldosterone receptors reduces potassium excretion.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-eplerenone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "caveats": "Risk is higher with kidney impairment, diabetes, ARBs and NSAIDs.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a3047f2-0155-4a07-955f-839a312cf879",
+    "evidenceQuote": "In placebo-controlled fixed-dose studies, the mean increases in serum potassium were dose-related",
     "reviewed": false
   },
   {
@@ -1799,6 +3167,32 @@
     "reviewed": false
   },
   {
+    "id": "escitalopram:sodium",
+    "substanceId": "escitalopram",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-escitalopram"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13bb8267-1cab-43e5-acae-55a4d957630a",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with SSRIs, including Lexapro.",
+    "reviewed": false
+  },
+  {
     "id": "finasteride-dutasteride:psa",
     "substanceId": "finasteride-dutasteride",
     "markerId": "psa",
@@ -1825,6 +3219,32 @@
     "evidenceQuote": "PROSCAR reduces serum prostate specific antigen (PSA) levels by approximately 50%.",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "fluoxetine:sodium",
+    "substanceId": "fluoxetine",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-fluoxetine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299",
+    "evidenceQuote": "Hyponatremia has been reported during treatment with SNRIs and SSRIs, including PROZAC.",
     "reviewed": false
   },
   {
@@ -2228,6 +3648,32 @@
     "reviewed": false
   },
   {
+    "id": "haloperidol:prolactin",
+    "substanceId": "haloperidol",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-haloperidol"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afb3ac3e-7459-42d3-b5ca-e0d6d27ced73",
+    "evidenceQuote": "Antipsychotic drugs elevate prolactin levels",
+    "reviewed": false
+  },
+  {
     "id": "hard-training-48h:alt",
     "substanceId": "hard-training-48h",
     "markerId": "alt",
@@ -2371,6 +3817,33 @@
     "evidenceQuote": "We observed significant increases in testosterone over an average therapy duration of 6 months.",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "hydralazine:hemoglobin",
+    "substanceId": "hydralazine",
+    "markerId": "hemoglobin",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Blood dyscrasias including lower hemoglobin and red cell count have been reported.",
+    "mechanism": "physiological",
+    "mechanismText": "Rare hematologic reactions are described with hydralazine.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-hydralazine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if hemoglobin is below the lab range.",
+    "caveats": "Rare.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7f9bd0-6c0a-4521-b77a-3582faa96874",
+    "evidenceQuote": "consisting of reduction in hemoglobin and red cell count",
     "reviewed": false
   },
   {
@@ -2573,6 +4046,85 @@
     "reviewed": false
   },
   {
+    "id": "indapamide:potassium",
+    "substanceId": "indapamide",
+    "markerId": "potassium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Mean serum potassium fell by roughly 0.3 to 0.8 mEq/L in dose-ranging trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Thiazide-type diuretics raise urinary potassium and sodium loss.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-indapamide"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if potassium is below the lab range.",
+    "caveats": "Effect is dose-related.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59cd3331-7afe-432a-8b50-39533fd5f392",
+    "evidenceQuote": "a mean decrease of serum potassium of 0.5 and 0.6 mEq/Liter, respectively, was observed and uric acid increased by about 1 mg/100 mL.",
+    "reviewed": false
+  },
+  {
+    "id": "indapamide:sodium",
+    "substanceId": "indapamide",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Severe hyponatremia with hypokalemia has been reported, primarily in elderly females.",
+    "mechanism": "physiological",
+    "mechanismText": "Thiazide-type diuretics raise urinary potassium and sodium loss.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-indapamide"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if sodium is below the lab range.",
+    "caveats": "Reported mainly in older women.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59cd3331-7afe-432a-8b50-39533fd5f392",
+    "evidenceQuote": "Severe cases of hyponatremia, accompanied by hypokalemia have been reported with recommended doses of indapamide.",
+    "reviewed": false
+  },
+  {
+    "id": "indapamide:uric-acid",
+    "substanceId": "indapamide",
+    "markerId": "uric-acid",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Uric acid rose by about 0.7 to 1 mg/dL in dose-ranging trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Diuretics compete with uric acid for kidney excretion, so serum uric acid rises.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-indapamide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59cd3331-7afe-432a-8b50-39533fd5f392",
+    "evidenceQuote": "a mean decrease of serum potassium of 0.5 and 0.6 mEq/Liter, respectively, was observed and uric acid increased by about 1 mg/100 mL.",
+    "reviewed": false
+  },
+  {
     "id": "insulin:glucose",
     "substanceId": "insulin",
     "markerId": "glucose",
@@ -2599,6 +4151,33 @@
     "evidenceQuote": "Insulin and its analogs lower blood glucose by stimulating peripheral glucose uptake",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "irbesartan:potassium",
+    "substanceId": "irbesartan",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Discontinuations for hyperkalemia were 2.1% on irbesartan versus 0.4% on placebo in a diabetic nephropathy trial.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking the angiotensin II receptor lowers aldosterone signalling, so less potassium is excreted.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-irbesartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "caveats": "Risk is greater with diabetic kidney disease and other potassium-raising drugs.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc07bbf5-b1c6-4854-b6af-e06520c20728",
+    "evidenceQuote": "Discontinuations due to hyperkalemia in the irbesartan tablets group were 2.1% versus 0.4% in the placebo group.",
     "reviewed": false
   },
   {
@@ -3000,6 +4579,136 @@
     "reviewed": false
   },
   {
+    "id": "lisinopril:creatinine",
+    "substanceId": "lisinopril",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Minor creatinine and BUN rises occurred in about 2% of people on lisinopril alone and more often with a diuretic.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced angiotensin II tone at the kidney lowers filtration pressure, so serum creatinine and urea can rise modestly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-lisinopril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "caveats": "A small, stable rise is a known pattern with ACE inhibitors; larger rises have other explanations.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3bcfcae-a9ab-4a57-876d-8749ab6c2cff",
+    "evidenceQuote": "Minor increases in blood urea nitrogen and serum creatinine",
+    "reviewed": false
+  },
+  {
+    "id": "lisinopril:hematocrit",
+    "substanceId": "lisinopril",
+    "markerId": "hematocrit",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Hematocrit averaged about 1.3 volume percent lower in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "A small drop in red cell indices is a recognized class effect of ACE inhibitors, probably through lower erythropoietin drive.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-lisinopril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3bcfcae-a9ab-4a57-876d-8749ab6c2cff",
+    "evidenceQuote": "Small decreases in hemoglobin and hematocrit",
+    "reviewed": false
+  },
+  {
+    "id": "lisinopril:hemoglobin",
+    "substanceId": "lisinopril",
+    "markerId": "hemoglobin",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Hemoglobin averaged about 0.4 g/dL lower in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "A small drop in red cell indices is a recognized class effect of ACE inhibitors, probably through lower erythropoietin drive.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-lisinopril"
+    ],
+    "caveats": "Rarely clinically important unless another cause of anemia is present.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3bcfcae-a9ab-4a57-876d-8749ab6c2cff",
+    "evidenceQuote": "Small decreases in hemoglobin and hematocrit",
+    "reviewed": false
+  },
+  {
+    "id": "lisinopril:potassium",
+    "substanceId": "lisinopril",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Serum potassium averaged about 0.1 mEq/L higher on lisinopril alone in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II lowers aldosterone, so less potassium is excreted by the kidney.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-lisinopril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "caveats": "The effect is larger with kidney impairment, diabetes, potassium supplements or potassium-sparing diuretics.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3bcfcae-a9ab-4a57-876d-8749ab6c2cff",
+    "evidenceQuote": "the mean increase in serum potassium was approximately 0.1 mEq/L",
+    "reviewed": false
+  },
+  {
+    "id": "lisinopril:urea",
+    "substanceId": "lisinopril",
+    "markerId": "urea",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Minor BUN rises are reported on lisinopril, especially with a diuretic.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced angiotensin II tone at the kidney lowers filtration pressure, so serum creatinine and urea can rise modestly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-lisinopril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3bcfcae-a9ab-4a57-876d-8749ab6c2cff",
+    "evidenceQuote": "Minor increases in blood urea nitrogen and serum creatinine",
+    "reviewed": false
+  },
+  {
     "id": "lithium:calcium",
     "substanceId": "lithium",
     "markerId": "calcium",
@@ -3087,6 +4796,85 @@
     "evidenceQuote": "The initial inhibition of thyroid hormone synthesis and release by lithium results into increased TSH concentrations leading to thyroid enlargement.",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "losartan:potassium",
+    "substanceId": "losartan",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Potassium rises are a known class effect of drugs acting on the renin-angiotensin system.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking the angiotensin II receptor lowers aldosterone signalling, so less potassium is excreted.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-losartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "caveats": "Mostly relevant with kidney impairment or other potassium-raising drugs.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=372ba4ad-26ca-4675-8475-4b664fbecba9",
+    "evidenceQuote": "Concomitant use of other drugs that may increase serum potassium may lead to hyperkalemia",
+    "reviewed": false
+  },
+  {
+    "id": "lurasidone:prolactin",
+    "substanceId": "lurasidone",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-lurasidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8",
+    "evidenceQuote": "LATUDA elevates prolactin levels",
+    "reviewed": false
+  },
+  {
+    "id": "lurasidone:tg",
+    "substanceId": "lurasidone",
+    "markerId": "tg",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Higher triglycerides are commonly associated with this medication in trials and routine labs.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise triglycerides.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-lurasidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if triglycerides rise noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8",
+    "evidenceQuote": "Of patients with normal baseline fasting triglycerides, 12% experienced shifts to high.",
     "reviewed": false
   },
   {
@@ -3927,6 +5715,137 @@
     "reviewed": false
   },
   {
+    "id": "metoprolol:glucose",
+    "substanceId": "metoprolol",
+    "markerId": "glucose",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Metoprolol can make low blood sugar more likely and can mask its early warning signs.",
+    "mechanism": "physiological",
+    "mechanismText": "Beta-blockade blunts glucose-raising counter-regulation and can mask low-glucose warning signs.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-metoprolol"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if you notice unexplained low glucose readings.",
+    "caveats": "Mostly relevant when fasting or alongside insulin or sulfonylureas.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76c69d7c-e90c-4f96-a45b-e9dad9444263",
+    "evidenceQuote": "Hypoglycemia: May increase risk for hypoglycemia and mask early warning signs.",
+    "reviewed": false
+  },
+  {
+    "id": "mirtazapine:alt",
+    "substanceId": "mirtazapine",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised ALT is a recognised effect of this medication, usually modest and sometimes settling over time.",
+    "mechanism": "physiological",
+    "mechanismText": "The drug can cause mild liver cell irritation that releases ALT into the blood.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-mirtazapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if ALT is persistently above the usual range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+    "evidenceQuote": "Clinically significant ALT (SGPT) elevations (≥3 times the upper limit of the normal range)",
+    "reviewed": false
+  },
+  {
+    "id": "mirtazapine:sodium",
+    "substanceId": "mirtazapine",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-mirtazapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with serotonergic antidepressants",
+    "reviewed": false
+  },
+  {
+    "id": "mirtazapine:tg",
+    "substanceId": "mirtazapine",
+    "markerId": "tg",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Higher triglycerides are commonly associated with this medication in trials and routine labs.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise triglycerides.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-mirtazapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if triglycerides rise noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+    "evidenceQuote": "nonfasting triglyceride increases to ≥500 mg/dL were observed in 6% of patients treated with REMERON",
+    "reviewed": false
+  },
+  {
+    "id": "mirtazapine:total-cholesterol",
+    "substanceId": "mirtazapine",
+    "markerId": "total-cholesterol",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Modestly higher total cholesterol is commonly associated with this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise cholesterol.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-mirtazapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if cholesterol rises noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+    "evidenceQuote": "nonfasting cholesterol increases to ≥20% above the upper limits of normal were observed in 15% of patients treated with REMERON",
+    "reviewed": false
+  },
+  {
     "id": "mk-677:a1c",
     "substanceId": "mk-677",
     "markerId": "a1c",
@@ -4246,6 +6165,109 @@
     "reviewed": false
   },
   {
+    "id": "nifedipine:alp",
+    "substanceId": "nifedipine",
+    "markerId": "alp",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Mean alkaline phosphatase was about 5.4% higher in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with nifedipine.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-nifedipine"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86c1bdae-c749-4ec3-90f6-7ebe8e76c461",
+    "evidenceQuote": "A small (5.4%) increase in mean alkaline phosphatase was noted",
+    "reviewed": false
+  },
+  {
+    "id": "nifedipine:alt",
+    "substanceId": "nifedipine",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Rare, usually transient liver enzyme elevations have been noted.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with nifedipine.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-nifedipine"
+    ],
+    "caveats": "Rare.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86c1bdae-c749-4ec3-90f6-7ebe8e76c461",
+    "evidenceQuote": "Rare, usually transient, but occasionally significant elevations of enzymes such as alkaline phosphatase, CPK, LDH, SGOT and SGPT have been noted.",
+    "reviewed": false
+  },
+  {
+    "id": "nifedipine:ast",
+    "substanceId": "nifedipine",
+    "markerId": "ast",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Rare, usually transient liver enzyme elevations have been noted.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with nifedipine.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-nifedipine"
+    ],
+    "caveats": "Rare.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86c1bdae-c749-4ec3-90f6-7ebe8e76c461",
+    "evidenceQuote": "Rare, usually transient, but occasionally significant elevations of enzymes such as alkaline phosphatase, CPK, LDH, SGOT and SGPT have been noted.",
+    "reviewed": false
+  },
+  {
+    "id": "nifedipine:creatinine",
+    "substanceId": "nifedipine",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Rare, reversible creatinine and BUN rises have been reported in people with existing chronic kidney disease.",
+    "mechanism": "physiological",
+    "mechanismText": "Altered kidney hemodynamics in people with pre-existing renal insufficiency.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-nifedipine"
+    ],
+    "caveats": "Reported in people with pre-existing kidney disease.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86c1bdae-c749-4ec3-90f6-7ebe8e76c461",
+    "evidenceQuote": "rare, reversible elevations in BUN and serum creatinine have been reported",
+    "reviewed": false
+  },
+  {
     "id": "non-fasting:glucose",
     "substanceId": "non-fasting",
     "markerId": "glucose",
@@ -4301,6 +6323,189 @@
     "evidenceQuote": "the rise in triglycerides following a meal, or postprandial lipaemia",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "olanzapine:glucose",
+    "substanceId": "olanzapine",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Higher blood glucose is a known effect of atypical antipsychotics, ranging from small shifts to diabetes in some people.",
+    "mechanism": "physiological",
+    "mechanismText": "Atypical antipsychotics can promote insulin resistance and weight gain, which may raise glucose.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-olanzapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if fasting glucose trends upward on this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b418946a-1ab4-4d89-a012-d94fc361a3c4",
+    "evidenceQuote": "Hyperglycemia, in some cases extreme and associated with ketoacidosis or hyperosmolar coma or death, has been reported in patients treated with atypical antipsychotics",
+    "reviewed": false
+  },
+  {
+    "id": "olanzapine:prolactin",
+    "substanceId": "olanzapine",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-olanzapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b418946a-1ab4-4d89-a012-d94fc361a3c4",
+    "evidenceQuote": "May elevate prolactin levels",
+    "reviewed": false
+  },
+  {
+    "id": "olanzapine:tg",
+    "substanceId": "olanzapine",
+    "markerId": "tg",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Higher triglycerides are commonly associated with this medication in trials and routine labs.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise triglycerides.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-olanzapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if triglycerides rise noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b418946a-1ab4-4d89-a012-d94fc361a3c4",
+    "evidenceQuote": "elevations in triglyceride levels have been observed with olanzapine use",
+    "reviewed": false
+  },
+  {
+    "id": "olanzapine:total-cholesterol",
+    "substanceId": "olanzapine",
+    "markerId": "total-cholesterol",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Modestly higher total cholesterol is commonly associated with this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise cholesterol.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-olanzapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if cholesterol rises noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b418946a-1ab4-4d89-a012-d94fc361a3c4",
+    "evidenceQuote": "Modest mean increases in total cholesterol have also been seen with olanzapine use.",
+    "reviewed": false
+  },
+  {
+    "id": "olmesartan:creatinine",
+    "substanceId": "olmesartan",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Creatinine and BUN rises have been reported with renin-angiotensin blockers, particularly with narrowed kidney arteries.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II at the kidney can lower filtration pressure, so creatinine and urea may rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "B",
+    "citationIds": [
+      "dailymed-olmesartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "caveats": "The quoted label text describes ACE inhibitor studies and applies to the class.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a807bf-5175-43a2-a676-215bba2645a8",
+    "evidenceQuote": "increases in serum creatinine or blood urea nitrogen (BUN) have been reported",
+    "reviewed": false
+  },
+  {
+    "id": "olmesartan:potassium",
+    "substanceId": "olmesartan",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Drugs that act on the renin-angiotensin system, including olmesartan, can raise potassium.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking the angiotensin II receptor lowers aldosterone signalling, so less potassium is excreted.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-olmesartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a807bf-5175-43a2-a676-215bba2645a8",
+    "evidenceQuote": "Drugs that inhibit the renin angiotensin system can cause hyperkalemia.",
+    "reviewed": false
+  },
+  {
+    "id": "olmesartan:urea",
+    "substanceId": "olmesartan",
+    "markerId": "urea",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "BUN rises have been reported with renin-angiotensin blockers, particularly with narrowed kidney arteries.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II at the kidney can lower filtration pressure, so creatinine and urea may rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "B",
+    "citationIds": [
+      "dailymed-olmesartan"
+    ],
+    "caveats": "The quoted label text describes ACE inhibitor studies and applies to the class.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a807bf-5175-43a2-a676-215bba2645a8",
+    "evidenceQuote": "increases in serum creatinine or blood urea nitrogen (BUN) have been reported",
     "reviewed": false
   },
   {
@@ -4994,6 +7199,160 @@
     "reviewed": false
   },
   {
+    "id": "paliperidone:prolactin",
+    "substanceId": "paliperidone",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "large",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-paliperidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916",
+    "evidenceQuote": "paliperidone elevates prolactin levels and the elevation persists during chronic administration",
+    "reviewed": false
+  },
+  {
+    "id": "paroxetine:sodium",
+    "substanceId": "paroxetine",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-paroxetine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with SSRIs, including PAXIL.",
+    "reviewed": false
+  },
+  {
+    "id": "perindopril:alt",
+    "substanceId": "perindopril",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "ALT elevations were seen in 1.6% of people on perindopril versus 0.9% on placebo.",
+    "mechanism": "physiological",
+    "mechanismText": "Uncommon, usually mild liver enzyme changes are listed for ACE inhibitors.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-perindopril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+    "evidenceQuote": "Elevations in ALT (1.6% perindopril erbumine versus 0.9% placebo)",
+    "reviewed": false
+  },
+  {
+    "id": "perindopril:creatinine",
+    "substanceId": "perindopril",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Minor, transient creatinine and BUN rises occurred in some people, especially with a diuretic.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced angiotensin II tone at the kidney lowers filtration pressure, so serum creatinine and urea can rise modestly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-perindopril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+    "evidenceQuote": "minor and transient increases in blood urea nitrogen and serum creatinine",
+    "reviewed": false
+  },
+  {
+    "id": "perindopril:hemoglobin",
+    "substanceId": "perindopril",
+    "markerId": "hemoglobin",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Small hemoglobin and hematocrit drops occur frequently but are rarely important.",
+    "mechanism": "physiological",
+    "mechanismText": "A small drop in red cell indices is a recognized class effect of ACE inhibitors, probably through lower erythropoietin drive.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-perindopril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+    "evidenceQuote": "Small decreases in hemoglobin and hematocrit occur frequently",
+    "reviewed": false
+  },
+  {
+    "id": "perindopril:potassium",
+    "substanceId": "perindopril",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Potassium elevations have been seen in some people taking ACE inhibitors, including perindopril.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II lowers aldosterone, so less potassium is excreted by the kidney.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-perindopril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+    "evidenceQuote": "Elevations of serum potassium have been observed in some patients treated with ACE inhibitors",
+    "reviewed": false
+  },
+  {
     "id": "prohormone-supplement:alt",
     "substanceId": "prohormone-supplement",
     "markerId": "alt",
@@ -5197,6 +7556,263 @@
     "reviewed": false
   },
   {
+    "id": "propranolol:alp",
+    "substanceId": "propranolol",
+    "markerId": "alp",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Propranolol use in hypertension has been associated with elevated alkaline phosphatase.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with propranolol.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-propranolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554c7446-8407-460e-b157-f860c5afbf12",
+    "evidenceQuote": "use of propranolol has been associated with elevated levels of serum potassium, serum transaminases, and alkaline phosphatase",
+    "reviewed": false
+  },
+  {
+    "id": "propranolol:alt",
+    "substanceId": "propranolol",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Propranolol use in hypertension has been associated with elevated transaminases.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with propranolol.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-propranolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554c7446-8407-460e-b157-f860c5afbf12",
+    "evidenceQuote": "use of propranolol has been associated with elevated levels of serum potassium, serum transaminases, and alkaline phosphatase",
+    "reviewed": false
+  },
+  {
+    "id": "propranolol:ast",
+    "substanceId": "propranolol",
+    "markerId": "ast",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Propranolol use in hypertension has been associated with elevated transaminases.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with propranolol.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-propranolol"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554c7446-8407-460e-b157-f860c5afbf12",
+    "evidenceQuote": "use of propranolol has been associated with elevated levels of serum potassium, serum transaminases, and alkaline phosphatase",
+    "reviewed": false
+  },
+  {
+    "id": "propranolol:glucose",
+    "substanceId": "propranolol",
+    "markerId": "glucose",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Propranolol can mask early warning signs of low blood sugar, mainly in people on insulin.",
+    "mechanism": "physiological",
+    "mechanismText": "Beta-blockade blunts glucose-raising counter-regulation and can mask low-glucose warning signs.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-propranolol"
+    ],
+    "caveats": "Mostly relevant when fasting or alongside insulin.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554c7446-8407-460e-b157-f860c5afbf12",
+    "evidenceQuote": "Diabetes and Hypoglycemia Beta-adrenergic blockade may prevent the appearance of certain premonitory signs and symptoms",
+    "reviewed": false
+  },
+  {
+    "id": "propranolol:potassium",
+    "substanceId": "propranolol",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Propranolol use in hypertension has been associated with elevated serum potassium.",
+    "mechanism": "physiological",
+    "mechanismText": "Beta-blockade can impair cellular potassium uptake and renin release.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-propranolol"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554c7446-8407-460e-b157-f860c5afbf12",
+    "evidenceQuote": "use of propranolol has been associated with elevated levels of serum potassium, serum transaminases, and alkaline phosphatase",
+    "reviewed": false
+  },
+  {
+    "id": "quetiapine:ft4",
+    "substanceId": "quetiapine",
+    "markerId": "ft4",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Free T4 fell by roughly 20 percent at higher doses in trials, usually with TSH staying in range.",
+    "mechanism": "physiological",
+    "mechanismText": "The medication appears to lower circulating thyroid hormone by an unclear mechanism.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 45
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-quetiapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if free T4 is low alongside fatigue or a rising TSH.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ae62aaf-f8c5-417f-baac-0098369ca322",
+    "evidenceQuote": "The reduction in total and free thyroxine (T4) of approximately 20%",
+    "reviewed": false
+  },
+  {
+    "id": "quetiapine:glucose",
+    "substanceId": "quetiapine",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Higher blood glucose is a known effect of atypical antipsychotics, ranging from small shifts to diabetes in some people.",
+    "mechanism": "physiological",
+    "mechanismText": "Atypical antipsychotics can promote insulin resistance and weight gain, which may raise glucose.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-quetiapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if fasting glucose trends upward on this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ae62aaf-f8c5-417f-baac-0098369ca322",
+    "evidenceQuote": "Hyperglycemia, in some cases extreme and associated with ketoacidosis or hyperosmolar coma or death, has been reported in patients treated with atypical antipsychotics",
+    "reviewed": false
+  },
+  {
+    "id": "quetiapine:prolactin",
+    "substanceId": "quetiapine",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-quetiapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ae62aaf-f8c5-417f-baac-0098369ca322",
+    "evidenceQuote": "SEROQUEL elevates prolactin levels in some patients",
+    "reviewed": false
+  },
+  {
+    "id": "quetiapine:total-t4",
+    "substanceId": "quetiapine",
+    "markerId": "total-t4",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Total and free T4 fell by roughly 20 percent at higher doses in trials, usually with TSH staying in range.",
+    "mechanism": "physiological",
+    "mechanismText": "The medication appears to lower circulating thyroid hormone by an unclear mechanism.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 45
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-quetiapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if T4 is low alongside fatigue or a rising TSH.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ae62aaf-f8c5-417f-baac-0098369ca322",
+    "evidenceQuote": "The reduction in total and free thyroxine (T4) of approximately 20%",
+    "reviewed": false
+  },
+  {
+    "id": "quetiapine:tsh",
+    "substanceId": "quetiapine",
+    "markerId": "tsh",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "TSH rose above the usual range in a minority of treated people in trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Lowered thyroid hormone can prompt a compensatory rise in TSH.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-quetiapine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if TSH is high alongside low thyroid hormone or symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ae62aaf-f8c5-417f-baac-0098369ca322",
+    "evidenceQuote": "12% (24/196) of SEROQUEL treated patients compared to 7% (15/203) of placebo-treated patients had elevated TSH levels",
+    "reviewed": false
+  },
+  {
     "id": "rad-140:alt",
     "substanceId": "rad-140",
     "markerId": "alt",
@@ -5363,6 +7979,239 @@
     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "autoVerified": false,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "ramipril:creatinine",
+    "substanceId": "ramipril",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Creatinine rises were reported in about 1.2% of people on ramipril alone and 1.5% with a diuretic.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced angiotensin II tone at the kidney lowers filtration pressure, so serum creatinine and urea can rise modestly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-ramipril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e",
+    "evidenceQuote": "Increases in creatinine levels occurred in 1.2% of patients receiving ramipril alone",
+    "reviewed": false
+  },
+  {
+    "id": "ramipril:hemoglobin",
+    "substanceId": "ramipril",
+    "markerId": "hemoglobin",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Notable hemoglobin or hematocrit drops were rare, around 0.4% of people on ramipril alone.",
+    "mechanism": "physiological",
+    "mechanismText": "A small drop in red cell indices is a recognized class effect of ACE inhibitors, probably through lower erythropoietin drive.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-ramipril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e",
+    "evidenceQuote": "Decreases in hemoglobin or hematocrit",
+    "reviewed": false
+  },
+  {
+    "id": "ramipril:potassium",
+    "substanceId": "ramipril",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Serum potassium above 5.7 mEq/L occurred in about 1% of people with hypertension in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II lowers aldosterone, so less potassium is excreted by the kidney.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-ramipril"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e",
+    "evidenceQuote": "As ramipril decreases aldosterone secretion, elevation of serum potassium can occur.",
+    "reviewed": false
+  },
+  {
+    "id": "ramipril:urea",
+    "substanceId": "ramipril",
+    "markerId": "urea",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "BUN rises were reported in about 0.5% of people on ramipril alone and 3% with a diuretic.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced angiotensin II tone at the kidney lowers filtration pressure, so serum creatinine and urea can rise modestly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-ramipril"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e",
+    "evidenceQuote": "Increases in blood urea nitrogen levels occurred in 0.5% of patients receiving ramipril alone",
+    "reviewed": false
+  },
+  {
+    "id": "risperidone:prolactin",
+    "substanceId": "risperidone",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "large",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-risperidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0",
+    "evidenceQuote": "RISPERDAL elevates prolactin levels and the elevation persists during chronic administration",
+    "reviewed": false
+  },
+  {
+    "id": "sacubitril-valsartan:creatinine",
+    "substanceId": "sacubitril-valsartan",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Roughly 16 to 17% of trial participants had a serum creatinine rise above 50%.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II at the kidney can lower filtration pressure, so creatinine and urea may rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-sacubitril-valsartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "caveats": "Similar rates were seen on the comparison drugs enalapril and valsartan.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59b7a07a-96ee-44b1-8dae-2b42169aa2c5",
+    "evidenceQuote": "had increases in serum creatinine of greater than 50%",
+    "reviewed": false
+  },
+  {
+    "id": "sacubitril-valsartan:hemoglobin",
+    "substanceId": "sacubitril-valsartan",
+    "markerId": "hemoglobin",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Hemoglobin or hematocrit drops above 20% occurred in about 5 to 7% of trial participants, similar to comparators.",
+    "mechanism": "physiological",
+    "mechanismText": "Small hemoglobin declines are a described effect of renin-angiotensin blockade.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-sacubitril-valsartan"
+    ],
+    "caveats": "Rates were similar on the comparison drugs.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59b7a07a-96ee-44b1-8dae-2b42169aa2c5",
+    "evidenceQuote": "Decreases in hemoglobin/hematocrit of greater than 20%",
+    "reviewed": false
+  },
+  {
+    "id": "sacubitril-valsartan:nt-probnp",
+    "substanceId": "sacubitril-valsartan",
+    "markerId": "nt-probnp",
+    "direction": "down",
+    "magnitude": "large",
+    "typicalRangeText": "NT-proBNP is lowered by sacubitril-valsartan, in keeping with its heart failure benefit.",
+    "mechanism": "physiological",
+    "mechanismText": "Neprilysin inhibition lowers cardiac wall stress; NT-proBNP is not a neprilysin substrate, so it falls while BNP can rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-sacubitril-valsartan"
+    ],
+    "caveats": "BNP (as opposed to NT-proBNP) can read higher on this medicine because neprilysin normally clears it.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59b7a07a-96ee-44b1-8dae-2b42169aa2c5",
+    "evidenceQuote": "reduces N-terminal pro-brain natriuretic peptide (NT-proBNP)",
+    "reviewed": false
+  },
+  {
+    "id": "sacubitril-valsartan:potassium",
+    "substanceId": "sacubitril-valsartan",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Hyperkalemia may occur through the effect on the renin-angiotensin-aldosterone system.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking the angiotensin II receptor lowers aldosterone signalling, so less potassium is excreted.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-sacubitril-valsartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59b7a07a-96ee-44b1-8dae-2b42169aa2c5",
+    "evidenceQuote": "Through its actions on the RAAS, hyperkalemia may occur with sacubitril and valsartan",
     "reviewed": false
   },
   {
@@ -5646,6 +8495,32 @@
     "evidenceQuote": "leading to increased LH and testosterone production, thereby restoring hormone levels",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "sertraline:sodium",
+    "substanceId": "sertraline",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-sertraline"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with SNRIs and SSRIs, including ZOLOFT.",
     "reviewed": false
   },
   {
@@ -5991,6 +8866,83 @@
     "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "autoVerified": true,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "telmisartan:creatinine",
+    "substanceId": "telmisartan",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "A creatinine rise of 0.5 mg/dL or more occurred in 0.4% of telmisartan users versus 0.3% on placebo.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II at the kidney can lower filtration pressure, so creatinine and urea may rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-telmisartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd2b0604-f887-40d9-9109-dafcc9987e4e",
+    "evidenceQuote": "A 0.5 mg/dL rise or greater in creatinine was observed in 0.4% telmisartan patients",
+    "reviewed": false
+  },
+  {
+    "id": "telmisartan:hemoglobin",
+    "substanceId": "telmisartan",
+    "markerId": "hemoglobin",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "A hemoglobin drop above 2 g/dL occurred in 0.8% of telmisartan users versus 0.3% on placebo.",
+    "mechanism": "physiological",
+    "mechanismText": "Small hemoglobin declines are a described class effect of renin-angiotensin blockers.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-telmisartan"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd2b0604-f887-40d9-9109-dafcc9987e4e",
+    "evidenceQuote": "A greater than 2 g/dL decrease in hemoglobin was observed in 0.8% telmisartan patients",
+    "reviewed": false
+  },
+  {
+    "id": "telmisartan:potassium",
+    "substanceId": "telmisartan",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Hyperkalemia is listed among reported metabolic effects of telmisartan.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking the angiotensin II receptor lowers aldosterone signalling, so less potassium is excreted.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-telmisartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd2b0604-f887-40d9-9109-dafcc9987e4e",
+    "evidenceQuote": "Metabolism and Nutrition Disorders:Hyperkalemia, hypoglycemia (in diabetic patients), hyponatremia",
     "reviewed": false
   },
   {
@@ -6516,6 +9468,284 @@
     "reviewed": false
   },
   {
+    "id": "torsemide:calcium",
+    "substanceId": "torsemide",
+    "markerId": "calcium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Torsemide can cause low calcium.",
+    "mechanism": "physiological",
+    "mechanismText": "Loop diuretics raise urinary loss of potassium, sodium, magnesium and calcium.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "Torsemide can cause potentially symptomatic hypokalemia, hyponatremia, hypomagnesemia, hypocalcemia, and hypochloremic alkalosis.",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:creatinine",
+    "substanceId": "torsemide",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Mean serum creatinine rose by about 0.05 mg/dL after 6 weeks.",
+    "mechanism": "physiological",
+    "mechanismText": "Volume loss lowers kidney filtration slightly.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "the mean increase in serum creatinine was 0.05 mg/dL",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:glucose",
+    "substanceId": "torsemide",
+    "markerId": "glucose",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Mean serum glucose rose by about 5.5 mg/dL after 6 weeks in hypertension studies.",
+    "mechanism": "physiological",
+    "mechanismText": "Loop diuretics can modestly impair glucose tolerance.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "Treatment with torsemide can cause an increase in blood glucose levels and hyperglycemia.",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:magnesium",
+    "substanceId": "torsemide",
+    "markerId": "magnesium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Torsemide can cause low magnesium.",
+    "mechanism": "physiological",
+    "mechanismText": "Loop diuretics raise urinary loss of potassium, sodium, magnesium and calcium.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "Torsemide can cause potentially symptomatic hypokalemia, hyponatremia, hypomagnesemia, hypocalcemia, and hypochloremic alkalosis.",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:potassium",
+    "substanceId": "torsemide",
+    "markerId": "potassium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Torsemide can cause low potassium.",
+    "mechanism": "physiological",
+    "mechanismText": "Loop diuretics raise urinary loss of potassium, sodium, magnesium and calcium.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if potassium is below the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "Torsemide can cause potentially symptomatic hypokalemia, hyponatremia, hypomagnesemia, hypocalcemia, and hypochloremic alkalosis.",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:sodium",
+    "substanceId": "torsemide",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Torsemide can cause low sodium.",
+    "mechanism": "physiological",
+    "mechanismText": "Loop diuretics raise urinary loss of potassium, sodium, magnesium and calcium.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if sodium is below the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "Torsemide can cause potentially symptomatic hypokalemia, hyponatremia, hypomagnesemia, hypocalcemia, and hypochloremic alkalosis.",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:tg",
+    "substanceId": "torsemide",
+    "markerId": "tg",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Small triglyceride rises occurred in short-term hypertension studies.",
+    "mechanism": "physiological",
+    "mechanismText": "Small lipid shifts are described with diuretics.",
+    "onset": {
+      "minDays": 28,
+      "maxDays": 84
+    },
+    "offset": {
+      "minDays": 28,
+      "maxDays": 84
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "Torsemide tablets, 20 mg caused small increases in total cholesterol and triglycerides",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:total-cholesterol",
+    "substanceId": "torsemide",
+    "markerId": "total-cholesterol",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Small total cholesterol rises occurred in short-term hypertension studies.",
+    "mechanism": "physiological",
+    "mechanismText": "Small lipid shifts are described with diuretics.",
+    "onset": {
+      "minDays": 28,
+      "maxDays": 84
+    },
+    "offset": {
+      "minDays": 28,
+      "maxDays": 84
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "Torsemide tablets, 20 mg caused small increases in total cholesterol and triglycerides",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:urea",
+    "substanceId": "torsemide",
+    "markerId": "urea",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Mean BUN rose by about 1.8 mg/dL after 6 weeks.",
+    "mechanism": "physiological",
+    "mechanismText": "Volume loss raises urea concentration.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "the mean increase in blood urea nitrogen was 1.8 mg/dL",
+    "reviewed": false
+  },
+  {
+    "id": "torsemide:uric-acid",
+    "substanceId": "torsemide",
+    "markerId": "uric-acid",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Mean serum uric acid rose by about 1.2 mg/dL after 6 weeks of 10 mg daily.",
+    "mechanism": "physiological",
+    "mechanismText": "Diuretics compete with uric acid for kidney excretion, so serum uric acid rises.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-torsemide"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "evidenceQuote": "the mean increase in serum uric acid was 1.2 mg/dL",
+    "reviewed": false
+  },
+  {
+    "id": "trazodone:sodium",
+    "substanceId": "trazodone",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-trazodone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=525bca86-54a1-4ae3-bce5-9082e41e513a",
+    "evidenceQuote": "Hyponatremia may occur as a result of treatment with SNRIs and SSRIs, including trazodone hydrochloride tablets.",
+    "reviewed": false
+  },
+  {
     "id": "trenbolone:apob",
     "substanceId": "trenbolone",
     "markerId": "apob",
@@ -6953,6 +10183,58 @@
     "reviewed": false
   },
   {
+    "id": "triamterene:potassium",
+    "substanceId": "triamterene",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "large",
+    "typicalRangeText": "Triamterene occasionally causes potassium rises that can result in hyperkalemia.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking sodium channels in the collecting duct reduces potassium excretion.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-triamterene"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if potassium is above the lab range.",
+    "caveats": "Risk is higher with kidney impairment and with ACE inhibitors or ARBs.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11380f30-9c0f-4397-b5a7-2ed66611be73",
+    "evidenceQuote": "Triamterene occasionally causes increases in serum potassium which can result in hyperkalemia.",
+    "reviewed": false
+  },
+  {
+    "id": "triamterene:uric-acid",
+    "substanceId": "triamterene",
+    "markerId": "uric-acid",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Triamterene has been associated with elevated uric acid, especially in people prone to gout.",
+    "mechanism": "physiological",
+    "mechanismText": "Reduced kidney excretion of uric acid.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-triamterene"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11380f30-9c0f-4397-b5a7-2ed66611be73",
+    "evidenceQuote": "Triamterene has elevated uric acid, especially in persons predisposed to gouty arthritis.",
+    "reviewed": false
+  },
+  {
     "id": "trimethoprim-sulfamethoxazole:creatinine",
     "substanceId": "trimethoprim-sulfamethoxazole",
     "markerId": "creatinine",
@@ -7305,6 +10587,341 @@
     "reviewed": false
   },
   {
+    "id": "valproate:alt",
+    "substanceId": "valproate",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised ALT is a recognised effect of this medication, usually modest and sometimes settling over time.",
+    "mechanism": "physiological",
+    "mechanismText": "The drug can cause mild liver cell irritation that releases ALT into the blood.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-valproate"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if ALT is persistently above the usual range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "evidenceQuote": "elevated SGOT and/or SGPT",
+    "reviewed": false
+  },
+  {
+    "id": "valproate:ammonia",
+    "substanceId": "valproate",
+    "markerId": "ammonia",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Raised blood ammonia is a known effect of this medication and can occur even when liver tests look unremarkable.",
+    "mechanism": "physiological",
+    "mechanismText": "Valproate interferes with the urea cycle, so ammonia can build up.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 60
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-valproate"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if ammonia is high alongside unusual sleepiness, vomiting, or confusion.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "evidenceQuote": "Asymptomatic elevations of ammonia are more common",
+    "reviewed": false
+  },
+  {
+    "id": "valproate:ast",
+    "substanceId": "valproate",
+    "markerId": "ast",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised AST is a recognised effect of this medication, usually modest.",
+    "mechanism": "physiological",
+    "mechanismText": "The drug can cause mild liver cell irritation that releases AST into the blood.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 90
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-valproate"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if AST is persistently above the usual range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "evidenceQuote": "elevated SGOT and/or SGPT",
+    "reviewed": false
+  },
+  {
+    "id": "valproate:plt",
+    "substanceId": "valproate",
+    "markerId": "plt",
+    "direction": "down",
+    "magnitude": "moderate",
+    "typicalRangeText": "Lower platelet counts are a dose-related effect of this medication and can improve over time.",
+    "mechanism": "physiological",
+    "mechanismText": "The drug can suppress platelet production, more so at higher blood levels.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 7,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-valproate"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if platelets are low or you notice easy bruising or bleeding.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "evidenceQuote": "low blood platelet count",
+    "reviewed": false
+  },
+  {
+    "id": "valsartan:creatinine",
+    "substanceId": "valsartan",
+    "markerId": "creatinine",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "In heart failure trials, creatinine rose by more than 50% in 3.9% of valsartan users versus 0.9% on placebo.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II at the kidney can lower filtration pressure, so creatinine and urea may rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-valsartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if creatinine keeps rising on repeat testing.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d15c40a-4b01-4b80-ac75-784017545066",
+    "evidenceQuote": "greater than 50% increases in creatinine were observed in 3.9% of valsartan tablet-treated patients",
+    "reviewed": false
+  },
+  {
+    "id": "valsartan:potassium",
+    "substanceId": "valsartan",
+    "markerId": "potassium",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Some people with heart failure developed potassium rises in label trials.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking the angiotensin II receptor lowers aldosterone signalling, so less potassium is excreted.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-valsartan"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a potassium result is above the lab range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d15c40a-4b01-4b80-ac75-784017545066",
+    "evidenceQuote": "Some patients with heart failure have developed increases in potassium.",
+    "reviewed": false
+  },
+  {
+    "id": "valsartan:urea",
+    "substanceId": "valsartan",
+    "markerId": "urea",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "In heart failure trials, BUN rose by more than 50% in 16.6% of valsartan users versus 6.3% on placebo.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking angiotensin II at the kidney can lower filtration pressure, so creatinine and urea may rise.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 30
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-valsartan"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d15c40a-4b01-4b80-ac75-784017545066",
+    "evidenceQuote": "greater than 50% increases in BUN were observed in 16.6% of valsartan tablet-treated patients",
+    "reviewed": false
+  },
+  {
+    "id": "venlafaxine:ldl",
+    "substanceId": "venlafaxine",
+    "markerId": "ldl",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Higher LDL cholesterol is commonly associated with this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "The medication is associated with changes in lipid metabolism that can raise LDL.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-venlafaxine"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e",
+    "evidenceQuote": "elevations in total cholesterol, LDL and triglycerides may occur",
+    "reviewed": false
+  },
+  {
+    "id": "venlafaxine:sodium",
+    "substanceId": "venlafaxine",
+    "markerId": "sodium",
+    "direction": "down",
+    "magnitude": "small",
+    "typicalRangeText": "Low serum sodium (hyponatremia) is a known effect of this medication class, reported more often in older adults.",
+    "mechanism": "physiological",
+    "mechanismText": "Antidepressant-associated SIADH can cause water retention that dilutes serum sodium.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 21
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-venlafaxine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if a low sodium result appears alongside headache, confusion, or unsteadiness.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e",
+    "evidenceQuote": "Hyponatremia can occur as a result of treatment with SNRIs, including Effexor XR.",
+    "reviewed": false
+  },
+  {
+    "id": "venlafaxine:tg",
+    "substanceId": "venlafaxine",
+    "markerId": "tg",
+    "direction": "up",
+    "magnitude": "moderate",
+    "typicalRangeText": "Higher triglycerides are commonly associated with this medication in trials and routine labs.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise triglycerides.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-venlafaxine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if triglycerides rise noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e",
+    "evidenceQuote": "elevations in total cholesterol, LDL and triglycerides may occur",
+    "reviewed": false
+  },
+  {
+    "id": "venlafaxine:total-cholesterol",
+    "substanceId": "venlafaxine",
+    "markerId": "total-cholesterol",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Modestly higher total cholesterol is commonly associated with this medication.",
+    "mechanism": "physiological",
+    "mechanismText": "Metabolic effects of the drug, including weight gain and altered lipid handling, can raise cholesterol.",
+    "onset": {
+      "minDays": 14,
+      "maxDays": 180
+    },
+    "offset": {
+      "minDays": 30,
+      "maxDays": 180
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-venlafaxine"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if cholesterol rises noticeably after starting this medication.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e",
+    "evidenceQuote": "elevations in total cholesterol, LDL and triglycerides may occur",
+    "reviewed": false
+  },
+  {
+    "id": "verapamil:alt",
+    "substanceId": "verapamil",
+    "markerId": "alt",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Transaminase elevations have been reported, sometimes with other liver test changes.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with verapamil.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-verapamil"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if liver tests stay elevated.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c",
+    "evidenceQuote": "Elevations of transaminases with and without concomitant elevations in alkaline phosphatase and bilirubin have been reported.",
+    "reviewed": false
+  },
+  {
+    "id": "verapamil:ast",
+    "substanceId": "verapamil",
+    "markerId": "ast",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Transaminase elevations have been reported, sometimes with other liver test changes.",
+    "mechanism": "physiological",
+    "mechanismText": "Mild liver enzyme changes are described with verapamil.",
+    "onset": {
+      "minDays": 7,
+      "maxDays": 90
+    },
+    "offset": {
+      "minDays": 14,
+      "maxDays": 60
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-verapamil"
+    ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c",
+    "evidenceQuote": "Elevations of transaminases with and without concomitant elevations in alkaline phosphatase and bilirubin have been reported.",
+    "reviewed": false
+  },
+  {
     "id": "vitamin-c:creatinine",
     "substanceId": "vitamin-c",
     "markerId": "creatinine",
@@ -7570,6 +11187,32 @@
     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "autoVerified": false,
     "autoVerifiedAt": "2026-12-07",
+    "reviewed": false
+  },
+  {
+    "id": "ziprasidone:prolactin",
+    "substanceId": "ziprasidone",
+    "markerId": "prolactin",
+    "direction": "up",
+    "magnitude": "small",
+    "typicalRangeText": "Raised prolactin is a known effect of dopamine-blocking antipsychotics and often persists during ongoing use.",
+    "mechanism": "physiological",
+    "mechanismText": "Blocking dopamine D2 receptors removes the usual brake on prolactin release from the pituitary.",
+    "onset": {
+      "minDays": 1,
+      "maxDays": 14
+    },
+    "offset": {
+      "minDays": 3,
+      "maxDays": 28
+    },
+    "evidence": "A",
+    "citationIds": [
+      "dailymed-ziprasidone"
+    ],
+    "askDoctorIf": "Worth discussing with your clinician if prolactin is high alongside breast changes, missed periods, or sexual symptoms.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8326928a-2cb6-4f7f-9712-03a425a14c37",
+    "evidenceQuote": "ziprasidone elevates prolactin levels in humans",
     "reviewed": false
   }
 ]

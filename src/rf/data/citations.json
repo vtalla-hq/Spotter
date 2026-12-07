@@ -1,5 +1,26 @@
 [
   {
+    "id": "dailymed-amiloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68",
+    "title": "DailyMed: Amiloride Hydrochloride Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-amitriptyline",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=541ba74a-babb-4731-a5ef-fe7c18992c0b",
+    "title": "DailyMed: amitriptyline hydrochloride tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-amlodipine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f74ed2b-4712-4026-ac2c-9239a211dde3",
+    "title": "DailyMed: Amlodipine Besylate Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-androgel",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
     "title": "DailyMed: AndroGel (testosterone gel) Prescribing Information",
@@ -12,6 +33,27 @@
     "title": "DailyMed: Arimidex (anastrozole) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-aripiprazole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c040bd1d-45b7-49f2-93ea-aed7220b30ac",
+    "title": "DailyMed: Abilify (aripiprazole) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-atenolol",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61966fc8-05cb-1cee-e063-6394a90a67ee",
+    "title": "DailyMed: Atenolol Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-atomoxetine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309de576-c318-404a-bc15-660c2b1876fb",
+    "title": "DailyMed: Strattera (atomoxetine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-atorvastatin",
@@ -28,11 +70,81 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-bisoprolol",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e309f3-82c3-4629-b790-fb8538b87369",
+    "title": "DailyMed: Bisoprolol Fumarate Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-bumetanide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8914d8bf-61b7-4cd2-a8ef-7e1c5df37828",
+    "title": "DailyMed: Bumetanide Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-candesartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9da86c48-5911-4512-8c71-eca4a6418cf6",
+    "title": "DailyMed: Candesartan Cilexetil Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-carvedilol",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=454054f1-0730-41b3-844a-c7b65f1b47c5",
+    "title": "DailyMed: Carvedilol Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-ceftriaxone",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
     "title": "DailyMed: Ceftriaxone Sodium for Injection Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-chlorpromazine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0dc38655-01b1-413e-9139-2466014cb4d0",
+    "title": "DailyMed: chlorpromazine hydrochloride tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-chlorthalidone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645734ab-d6aa-4368-9a5a-b550e2717770",
+    "title": "DailyMed: Chlorthalidone Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-citalopram",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177",
+    "title": "DailyMed: Celexa (citalopram) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-clomipramine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059",
+    "title": "DailyMed: Anafranil (clomipramine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-clonidine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd",
+    "title": "DailyMed: Qlonilik (clonidine hydrochloride) Oral Solution Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-clozapine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90876802-0e3a-44c9-9ff7-1754dfbe736a",
+    "title": "DailyMed: Clozaril (clozapine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-depo-testosterone",
@@ -42,11 +154,67 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-desvenlafaxine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce",
+    "title": "DailyMed: Pristiq (desvenlafaxine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-diltiazem",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f276d9fe-a685-4d99-ad82-d4452ef4ba98",
+    "title": "DailyMed: Diltiazem Hydrochloride Extended-Release Capsules Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-doxazosin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e524986-7903-416f-b2b8-d27295103e75",
+    "title": "DailyMed: Doxazosin Mesylate Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-duloxetine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6",
+    "title": "DailyMed: Cymbalta (duloxetine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-empagliflozin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
     "title": "DailyMed: Jardiance (empagliflozin) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-enalapril",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
+    "title": "DailyMed: Enalapril Maleate Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-eplerenone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a3047f2-0155-4a07-955f-839a312cf879",
+    "title": "DailyMed: Eplerenone Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-escitalopram",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13bb8267-1cab-43e5-acae-55a4d957630a",
+    "title": "DailyMed: Lexapro (escitalopram) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-fluoxetine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c88f33ed-6dfb-4c5e-bc01-d8e36dd97299",
+    "title": "DailyMed: Prozac (fluoxetine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-fluoxymesterone",
@@ -70,6 +238,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-haloperidol",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afb3ac3e-7459-42d3-b5ca-e0d6d27ced73",
+    "title": "DailyMed: haloperidol tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-hctz",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
     "title": "DailyMed: Hydrochlorothiazide Capsules Prescribing Information",
@@ -77,11 +252,32 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-hydralazine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7f9bd0-6c0a-4521-b77a-3582faa96874",
+    "title": "DailyMed: Hydralazine Hydrochloride Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-increlex",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5b2b0e1-c523-468d-9a0b-4ae4e4a8dbce",
     "title": "DailyMed: Increlex (mecasermin) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-indapamide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59cd3331-7afe-432a-8b50-39533fd5f392",
+    "title": "DailyMed: Indapamide Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-irbesartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc07bbf5-b1c6-4854-b6af-e06520c20728",
+    "title": "DailyMed: Irbesartan Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-isotretinoin",
@@ -105,6 +301,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-lisinopril",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3bcfcae-a9ab-4a57-876d-8749ab6c2cff",
+    "title": "DailyMed: Lisinopril Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-lithium",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
     "title": "DailyMed: Lithobid (lithium carbonate) Prescribing Information",
@@ -112,11 +315,39 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-losartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=372ba4ad-26ca-4675-8475-4b664fbecba9",
+    "title": "DailyMed: Losartan Potassium Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-lurasidone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8",
+    "title": "DailyMed: Latuda (lurasidone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-metformin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be023bca-511e-4801-bd2b-e30dd1408772",
     "title": "DailyMed: Metformin Hydrochloride Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-metoprolol",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76c69d7c-e90c-4f96-a45b-e9dad9444263",
+    "title": "DailyMed: Metoprolol Succinate Extended-Release Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-mirtazapine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
+    "title": "DailyMed: Remeron (mirtazapine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-mounjaro",
@@ -131,6 +362,27 @@
     "title": "DailyMed: Nandrolone Decanoate Injection Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-nifedipine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86c1bdae-c749-4ec3-90f6-7ebe8e76c461",
+    "title": "DailyMed: Nifedipine Extended-Release Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-olanzapine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b418946a-1ab4-4d89-a012-d94fc361a3c4",
+    "title": "DailyMed: Zyprexa (olanzapine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-olmesartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05a807bf-5175-43a2-a676-215bba2645a8",
+    "title": "DailyMed: Olmesartan Medoxomil Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-omeprazole",
@@ -154,11 +406,74 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-paliperidone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916",
+    "title": "DailyMed: Invega (paliperidone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-paroxetine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef3b5cbe-f9e1-c1ac-79da-cfe14e3a7e7e",
+    "title": "DailyMed: Paxil (paroxetine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-perindopril",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+    "title": "DailyMed: Perindopril Erbumine Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-propranolol",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554c7446-8407-460e-b157-f860c5afbf12",
+    "title": "DailyMed: Propranolol Hydrochloride Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-proscar",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b",
     "title": "DailyMed: Proscar (finasteride) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-quetiapine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ae62aaf-f8c5-417f-baac-0098369ca322",
+    "title": "DailyMed: Seroquel (quetiapine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-ramipril",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45707435-4fc8-457e-9ff2-02d7be9b4a6e",
+    "title": "DailyMed: Ramipril Capsules Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-risperidone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0",
+    "title": "DailyMed: Risperdal (risperidone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-sacubitril-valsartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59b7a07a-96ee-44b1-8dae-2b42169aa2c5",
+    "title": "DailyMed: Sacubitril and Valsartan Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-sertraline",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7",
+    "title": "DailyMed: Zoloft (sertraline) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-spironolactone",
@@ -168,11 +483,67 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-telmisartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd2b0604-f887-40d9-9109-dafcc9987e4e",
+    "title": "DailyMed: Telmisartan Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-tesamorelin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
     "title": "DailyMed: Egrifta WR (tesamorelin) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-torsemide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5eeca7b4-92ac-bb1f-e063-6394a90a036a",
+    "title": "DailyMed: Torsemide Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-trazodone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=525bca86-54a1-4ae3-bce5-9082e41e513a",
+    "title": "DailyMed: trazodone hydrochloride tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-triamterene",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11380f30-9c0f-4397-b5a7-2ed66611be73",
+    "title": "DailyMed: Triamterene Capsules Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-valproate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f",
+    "title": "DailyMed: Depakote (divalproex sodium) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-valsartan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d15c40a-4b01-4b80-ac75-784017545066",
+    "title": "DailyMed: Valsartan Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-venlafaxine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e",
+    "title": "DailyMed: Effexor XR (venlafaxine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-verapamil",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c",
+    "title": "DailyMed: Verapamil Hydrochloride Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-victoza",
@@ -201,6 +572,13 @@
     "title": "DailyMed: Zepbound (tirzepatide) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-ziprasidone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8326928a-2cb6-4f7f-9712-03a425a14c37",
+    "title": "DailyMed: Geodon (ziprasidone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "doi-bhasin-2018",

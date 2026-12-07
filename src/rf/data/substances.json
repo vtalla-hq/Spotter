@@ -1,5 +1,27 @@
 [
   {
+    "id": "amiloride",
+    "name": "Amiloride",
+    "class": "rx",
+    "rxcui": "644"
+  },
+  {
+    "id": "amitriptyline",
+    "name": "Amitriptyline",
+    "class": "rx"
+  },
+  {
+    "id": "amlodipine",
+    "name": "Amlodipine",
+    "class": "rx",
+    "rxcui": "17767"
+  },
+  {
+    "id": "amphetamine",
+    "name": "Amphetamine (mixed salts)",
+    "class": "rx"
+  },
+  {
     "id": "andarine",
     "name": "Andarine (S4)",
     "class": "steroid"
@@ -10,6 +32,11 @@
     "class": "peptide"
   },
   {
+    "id": "aripiprazole",
+    "name": "Aripiprazole",
+    "class": "rx"
+  },
+  {
     "id": "aromatase-inhibitor",
     "name": "Aromatase inhibitor (anastrozole / letrozole / exemestane)",
     "class": "rx"
@@ -18,6 +45,17 @@
     "id": "ashwagandha",
     "name": "Ashwagandha",
     "class": "supplement"
+  },
+  {
+    "id": "atenolol",
+    "name": "Atenolol",
+    "class": "rx",
+    "rxcui": "1202"
+  },
+  {
+    "id": "atomoxetine",
+    "name": "Atomoxetine",
+    "class": "rx"
   },
   {
     "id": "atorvastatin",
@@ -32,6 +70,12 @@
     "class": "supplement",
     "rxcui": "1588",
     "halfLifeNote": "Elimination half-life ~8–19 hours; high doses may affect susceptible immunoassays for 24–72+ hours."
+  },
+  {
+    "id": "bisoprolol",
+    "name": "Bisoprolol",
+    "class": "rx",
+    "rxcui": "19484"
   },
   {
     "id": "boldenone",
@@ -52,14 +96,42 @@
     "rxcui": "2176312"
   },
   {
+    "id": "bumetanide",
+    "name": "Bumetanide",
+    "class": "rx",
+    "rxcui": "1808"
+  },
+  {
+    "id": "bupropion",
+    "name": "Bupropion",
+    "class": "rx"
+  },
+  {
+    "id": "buspirone",
+    "name": "Buspirone",
+    "class": "rx"
+  },
+  {
     "id": "cagrilintide",
     "name": "Cagrilintide",
     "class": "peptide"
   },
   {
+    "id": "candesartan",
+    "name": "Candesartan",
+    "class": "rx",
+    "rxcui": "214354"
+  },
+  {
     "id": "cardarine",
     "name": "Cardarine (GW501516)",
     "class": "supplement"
+  },
+  {
+    "id": "carvedilol",
+    "name": "Carvedilol",
+    "class": "rx",
+    "rxcui": "20352"
   },
   {
     "id": "ceftriaxone",
@@ -69,11 +141,48 @@
     "halfLifeNote": "Elimination half-life ~6–9 hours in adults with normal kidney function."
   },
   {
+    "id": "chlorpromazine",
+    "name": "Chlorpromazine",
+    "class": "rx"
+  },
+  {
+    "id": "chlorthalidone",
+    "name": "Chlorthalidone",
+    "class": "rx",
+    "rxcui": "2409"
+  },
+  {
+    "id": "citalopram",
+    "name": "Citalopram",
+    "class": "rx"
+  },
+  {
     "id": "clenbuterol",
     "name": "Clenbuterol",
     "class": "rx",
     "rxcui": "2580",
     "halfLifeNote": "Long elimination half-life (~25–39 hours)."
+  },
+  {
+    "id": "clomipramine",
+    "name": "Clomipramine",
+    "class": "rx"
+  },
+  {
+    "id": "clonazepam",
+    "name": "Clonazepam",
+    "class": "rx"
+  },
+  {
+    "id": "clonidine",
+    "name": "Clonidine",
+    "class": "rx",
+    "rxcui": "2599"
+  },
+  {
+    "id": "clozapine",
+    "name": "Clozapine",
+    "class": "rx"
   },
   {
     "id": "combined-oral-contraceptives",
@@ -95,15 +204,37 @@
     "halfLifeNote": "Fluid-volume lab shifts typically resolve within 24–48 hours of adequate rehydration."
   },
   {
+    "id": "desvenlafaxine",
+    "name": "Desvenlafaxine",
+    "class": "rx"
+  },
+  {
+    "id": "diltiazem",
+    "name": "Diltiazem",
+    "class": "rx",
+    "rxcui": "3443"
+  },
+  {
     "id": "dinitrophenol",
     "name": "2,4-Dinitrophenol (DNP)",
     "class": "supplement"
+  },
+  {
+    "id": "doxazosin",
+    "name": "Doxazosin",
+    "class": "rx",
+    "rxcui": "49276"
   },
   {
     "id": "drostanolone",
     "name": "Drostanolone (Masteron)",
     "class": "steroid",
     "rxcui": "23678"
+  },
+  {
+    "id": "duloxetine",
+    "name": "Duloxetine",
+    "class": "rx"
   },
   {
     "id": "ecdysterone",
@@ -118,10 +249,22 @@
     "halfLifeNote": "Elimination half-life ~12.4 hours; glucosuria typically clears within 2–4 days of ending therapy."
   },
   {
+    "id": "enalapril",
+    "name": "Enalapril",
+    "class": "rx",
+    "rxcui": "3827"
+  },
+  {
     "id": "ephedrine",
     "name": "Ephedrine / ECA stack",
     "class": "otc",
     "rxcui": "3966"
+  },
+  {
+    "id": "eplerenone",
+    "name": "Eplerenone",
+    "class": "rx",
+    "rxcui": "298869"
   },
   {
     "id": "erythropoietin",
@@ -131,10 +274,20 @@
     "halfLifeNote": "Red blood cell elevations persist for weeks due to ~120-day erythrocyte lifespan."
   },
   {
+    "id": "escitalopram",
+    "name": "Escitalopram",
+    "class": "rx"
+  },
+  {
     "id": "finasteride-dutasteride",
     "name": "Finasteride / dutasteride",
     "class": "rx",
     "halfLifeNote": "Finasteride half-life ~6–8 hours; dutasteride half-life ~5 weeks; PSA recovery takes months."
+  },
+  {
+    "id": "fluoxetine",
+    "name": "Fluoxetine",
+    "class": "rx"
   },
   {
     "id": "fluoxymesterone",
@@ -166,6 +319,11 @@
     "rxcui": "659476"
   },
   {
+    "id": "haloperidol",
+    "name": "Haloperidol",
+    "class": "rx"
+  },
+  {
     "id": "hard-training-48h",
     "name": "Intense exercise (within 48 hours)",
     "class": "context",
@@ -182,6 +340,12 @@
     "class": "context"
   },
   {
+    "id": "hydralazine",
+    "name": "Hydralazine",
+    "class": "rx",
+    "rxcui": "5470"
+  },
+  {
     "id": "hydrochlorothiazide",
     "name": "Hydrochlorothiazide",
     "class": "rx",
@@ -192,6 +356,12 @@
     "id": "igf-1-lr3",
     "name": "IGF-1 LR3",
     "class": "peptide"
+  },
+  {
+    "id": "indapamide",
+    "name": "Indapamide",
+    "class": "rx",
+    "rxcui": "5764"
   },
   {
     "id": "insulin",
@@ -205,11 +375,22 @@
     "class": "peptide"
   },
   {
+    "id": "irbesartan",
+    "name": "Irbesartan",
+    "class": "rx",
+    "rxcui": "83818"
+  },
+  {
     "id": "isotretinoin",
     "name": "Isotretinoin",
     "class": "rx",
     "rxcui": "6064",
     "halfLifeNote": "Elimination half-life ~21 hours; lipid and enzyme shifts generally reverse within 2–8 weeks after ending therapy."
+  },
+  {
+    "id": "lamotrigine",
+    "name": "Lamotrigine",
+    "class": "rx"
   },
   {
     "id": "lgd-4033",
@@ -225,11 +406,38 @@
     "halfLifeNote": "Elimination half-life ~13 hours."
   },
   {
+    "id": "lisdexamfetamine",
+    "name": "Lisdexamfetamine",
+    "class": "rx"
+  },
+  {
+    "id": "lisinopril",
+    "name": "Lisinopril",
+    "class": "rx",
+    "rxcui": "29046"
+  },
+  {
     "id": "lithium",
     "name": "Lithium",
     "class": "rx",
     "rxcui": "6448",
     "halfLifeNote": "Elimination half-life ~18–24 hours; thyroid and parathyroid changes develop over months to years."
+  },
+  {
+    "id": "lorazepam",
+    "name": "Lorazepam",
+    "class": "rx"
+  },
+  {
+    "id": "losartan",
+    "name": "Losartan",
+    "class": "rx",
+    "rxcui": "52175"
+  },
+  {
+    "id": "lurasidone",
+    "name": "Lurasidone",
+    "class": "rx"
   },
   {
     "id": "melanotan-ii",
@@ -267,6 +475,22 @@
     "rxcui": "6833"
   },
   {
+    "id": "methylphenidate",
+    "name": "Methylphenidate",
+    "class": "rx"
+  },
+  {
+    "id": "metoprolol",
+    "name": "Metoprolol",
+    "class": "rx",
+    "rxcui": "6918"
+  },
+  {
+    "id": "mirtazapine",
+    "name": "Mirtazapine",
+    "class": "rx"
+  },
+  {
     "id": "mk-677",
     "name": "MK-677 (Ibutamoren)",
     "class": "supplement"
@@ -284,10 +508,32 @@
     "halfLifeNote": "Decanoate ester half-life ~6–12 days; phenylpropionate ~2–4 days."
   },
   {
+    "id": "nifedipine",
+    "name": "Nifedipine",
+    "class": "rx",
+    "rxcui": "7417"
+  },
+  {
     "id": "non-fasting",
     "name": "Non-fasting blood draw",
     "class": "context",
     "halfLifeNote": "Post-meal glucose typically peaks at 1–2 hours; triglycerides peak at 3–6 hours."
+  },
+  {
+    "id": "nortriptyline",
+    "name": "Nortriptyline",
+    "class": "rx"
+  },
+  {
+    "id": "olanzapine",
+    "name": "Olanzapine",
+    "class": "rx"
+  },
+  {
+    "id": "olmesartan",
+    "name": "Olmesartan",
+    "class": "rx",
+    "rxcui": "321064"
   },
   {
     "id": "omeprazole",
@@ -314,9 +560,36 @@
     "rxcui": "7813"
   },
   {
+    "id": "paliperidone",
+    "name": "Paliperidone",
+    "class": "rx"
+  },
+  {
+    "id": "paroxetine",
+    "name": "Paroxetine",
+    "class": "rx"
+  },
+  {
+    "id": "perindopril",
+    "name": "Perindopril",
+    "class": "rx",
+    "rxcui": "54552"
+  },
+  {
     "id": "prohormone-supplement",
     "name": "Prohormone / designer steroid supplement",
     "class": "steroid"
+  },
+  {
+    "id": "propranolol",
+    "name": "Propranolol",
+    "class": "rx",
+    "rxcui": "8787"
+  },
+  {
+    "id": "quetiapine",
+    "name": "Quetiapine",
+    "class": "rx"
   },
   {
     "id": "rad-140",
@@ -324,11 +597,27 @@
     "class": "steroid"
   },
   {
+    "id": "ramipril",
+    "name": "Ramipril",
+    "class": "rx",
+    "rxcui": "35296"
+  },
+  {
     "id": "retatrutide",
     "name": "Retatrutide",
     "class": "peptide",
     "rxcui": "2722410",
     "halfLifeNote": "Investigational weekly triple agonist (~6-day half-life)."
+  },
+  {
+    "id": "risperidone",
+    "name": "Risperidone",
+    "class": "rx"
+  },
+  {
+    "id": "sacubitril-valsartan",
+    "name": "Sacubitril-valsartan",
+    "class": "rx"
   },
   {
     "id": "semaglutide",
@@ -340,6 +629,11 @@
   {
     "id": "serm",
     "name": "SERM (clomiphene / enclomiphene / tamoxifen)",
+    "class": "rx"
+  },
+  {
+    "id": "sertraline",
+    "name": "Sertraline",
     "class": "rx"
   },
   {
@@ -365,6 +659,12 @@
     "id": "tb-500",
     "name": "TB-500 (Thymosin beta-4)",
     "class": "peptide"
+  },
+  {
+    "id": "telmisartan",
+    "name": "Telmisartan",
+    "class": "rx",
+    "rxcui": "73494"
   },
   {
     "id": "tesamorelin",
@@ -393,6 +693,17 @@
     "halfLifeNote": "Elimination half-life ~5 days; takes ~4 weeks to clear after the final dose."
   },
   {
+    "id": "torsemide",
+    "name": "Torsemide",
+    "class": "rx",
+    "rxcui": "38413"
+  },
+  {
+    "id": "trazodone",
+    "name": "Trazodone",
+    "class": "rx"
+  },
+  {
     "id": "trenbolone",
     "name": "Trenbolone",
     "class": "steroid",
@@ -402,6 +713,12 @@
     "id": "trestolone",
     "name": "Trestolone (MENT)",
     "class": "steroid"
+  },
+  {
+    "id": "triamterene",
+    "name": "Triamterene",
+    "class": "rx",
+    "rxcui": "10763"
   },
   {
     "id": "trimethoprim-sulfamethoxazole",
@@ -422,6 +739,28 @@
     "rxcui": "2955"
   },
   {
+    "id": "valproate",
+    "name": "Valproate (divalproex / valproic acid)",
+    "class": "rx"
+  },
+  {
+    "id": "valsartan",
+    "name": "Valsartan",
+    "class": "rx",
+    "rxcui": "69749"
+  },
+  {
+    "id": "venlafaxine",
+    "name": "Venlafaxine",
+    "class": "rx"
+  },
+  {
+    "id": "verapamil",
+    "name": "Verapamil",
+    "class": "rx",
+    "rxcui": "11170"
+  },
+  {
     "id": "vitamin-c",
     "name": "High-dose vitamin C (ascorbic acid)",
     "class": "supplement",
@@ -432,5 +771,15 @@
     "id": "yk-11",
     "name": "YK-11",
     "class": "steroid"
+  },
+  {
+    "id": "ziprasidone",
+    "name": "Ziprasidone",
+    "class": "rx"
+  },
+  {
+    "id": "zolpidem",
+    "name": "Zolpidem",
+    "class": "rx"
   }
 ]
