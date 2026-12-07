@@ -97,23 +97,18 @@
   },
   {
     "substanceId": "aromatase-inhibitor",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870856/",
-    "sourceHash": "cb7a095b5161ba243c2798240dc1a41f751c04f17f80b47357db2226ccbe8d43",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11217721/",
+    "sourceHash": "b236aeed73ff3427232b1a843affa989bc8902b56ff10e5d77a1d6d6c607d17a",
     "markers": [
-      {
-        "markerId": "estradiol",
-        "direction": "down",
-        "basis": "Abstract & Table 3: anastrozole caused 41.3% decline in plasma estradiol (P < .001)."
-      },
       {
         "markerId": "testo",
         "direction": "up",
-        "basis": "Abstract & Table 3: anastrozole increased plasma total testosterone by 20.5% (P = .003)."
+        "basis": "Letrozole significantly increased serum testosterone after three months in both groups."
       },
       {
-        "markerId": "lh",
-        "direction": "up",
-        "basis": "Table 3 & Results: compensatory 31.4% rise in plasma LH (P < .001)."
+        "markerId": "estradiol",
+        "direction": "down",
+        "basis": "Estradiol levels significantly decreased with letrozole; aromatase inhibitors block testosterone-to-estradiol conversion."
       }
     ]
   },
@@ -666,40 +661,50 @@
   },
   {
     "substanceId": "dehydrated",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733275/",
-    "sourceHash": "26f374019ddf3d240bc5dccec6c1d9d9adc96ee5b87827fb2a97e9c622c41ef9",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573689/",
+    "sourceHash": "611006004faf4778d77c037a52eb8976d52685bd084e5f085097673b58b476fd",
     "markers": [
       {
         "markerId": "creatinine",
         "direction": "up",
-        "basis": "Table 2 & Discussion: dry-season dehydration elevated serum creatinine (90.51 vs 69.78 umol/L, p<0.0001)."
+        "basis": "Pre-renal azotemia from reduced perfusion/volume depletion: reversible serum creatinine increase."
       },
       {
         "markerId": "urea",
         "direction": "up",
-        "basis": "Table 2 & Discussion: dry-season dehydration elevated serum urea (4.00 vs 3.56 mmol/L, p=0.0126)."
-      },
-      {
-        "markerId": "potassium",
-        "direction": "up",
-        "basis": "Table 2 & Discussion: dry-season dehydration elevated serum potassium (3.85 vs 3.79 mmol/L, p=0.0479)."
-      },
-      {
-        "markerId": "egfr",
-        "direction": "down",
-        "basis": "Table 2 & Discussion: dry-season dehydration reduced GFR (105.67 vs 132.94, p<0.0001)."
+        "basis": "Reduced renal perfusion enhances urea reabsorption, disproportionately elevating BUN (ratio >20:1)."
       }
     ]
   },
   {
     "substanceId": "dehydrated",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790625/",
-    "sourceHash": "989de2d51d9a62f03d228693750de2b76364394fd639cec0a0a35a2081eefb23",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9463328/",
+    "sourceHash": "48562d99c1da6d54c49c5c0b810ffd0bb46755f87dca30a0789ff301001743f9",
     "markers": [
+      {
+        "markerId": "urea",
+        "direction": "up",
+        "basis": "BUN increased after fluid restriction and hot-bath dehydration, normalized after recovery."
+      },
+      {
+        "markerId": "creatinine",
+        "direction": "up",
+        "basis": "Creatinine increased immediately after hot bath/wrap dehydration."
+      },
+      {
+        "markerId": "sodium",
+        "direction": "up",
+        "basis": "Sodium increased after second bath and wrap during rapid weight loss."
+      },
+      {
+        "markerId": "hemoglobin",
+        "direction": "up",
+        "basis": "Hemoglobin increased with ~14% plasma volume loss from dehydration."
+      },
       {
         "markerId": "hematocrit",
         "direction": "up",
-        "basis": "Background/Discussion of avian study: dehydration causes plasma volume reduction (hemoconcentration) increasing hematocrit."
+        "basis": "Hematocrit increased after dehydration protocol, returning to baseline after rehydration."
       }
     ]
   },
@@ -1118,6 +1123,33 @@
         "markerId": "total-t4",
         "direction": "down",
         "basis": "Drug Interactions: high doses (>80mg) cause overall decrease in total thyroid hormone levels."
+      }
+    ]
+  },
+  {
+    "substanceId": "green-tea-extract",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK547925/",
+    "sourceHash": "ad1154e010cd1b847b82e163df8ed9d95ef37eea6b5b3d867a8120c4646af0ad",
+    "markers": [
+      {
+        "markerId": "alt",
+        "direction": "up",
+        "basis": "GTE associated with ALT elevations in 6.7% vs 0.7%; marked hepatocellular injury cases."
+      },
+      {
+        "markerId": "ast",
+        "direction": "up",
+        "basis": "Case reports show marked serum aminotransferase (AST) elevations with green tea extract hepatotoxicity."
+      },
+      {
+        "markerId": "bili",
+        "direction": "up",
+        "basis": "Green tea hepatotoxicity typically presents with jaundice; bilirubin elevated in cases."
+      },
+      {
+        "markerId": "alp",
+        "direction": "up",
+        "basis": "Minimal increases in alkaline phosphatase accompany green tea extract liver injury."
       }
     ]
   },
@@ -1614,38 +1646,6 @@
   },
   {
     "substanceId": "lithium",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
-    "sourceHash": "0d23ffb2423d0e39e35e75a13c17b68ee7f6822df4d11747428edbaf584b8b15",
-    "markers": [
-      {
-        "markerId": "total-t4",
-        "direction": "down",
-        "basis": "Adverse Reactions (Thyroid): hypothyroidism accompanied by lower T3 and T4."
-      },
-      {
-        "markerId": "calcium",
-        "direction": "up",
-        "basis": "Adverse Reactions (Miscellaneous): hypercalcemia listed."
-      },
-      {
-        "markerId": "glucose",
-        "direction": "up",
-        "basis": "Adverse Reactions (Miscellaneous): transient hyperglycemia listed."
-      },
-      {
-        "markerId": "urine-glucose",
-        "direction": "up",
-        "basis": "Adverse Reactions (Genitourinary): glycosuria listed."
-      },
-      {
-        "markerId": "sodium",
-        "direction": "down",
-        "basis": "Precautions: lithium decreases renal tubular sodium reabsorption, which can lead to sodium depletion."
-      }
-    ]
-  },
-  {
-    "substanceId": "lithium",
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369994/",
     "sourceHash": "1969e0b133a466d73072e6e46102721827203619433aee688a217142ddda8136",
     "markers": [
@@ -1673,6 +1673,33 @@
         "markerId": "sodium",
         "direction": "up",
         "basis": "Discussion: lithium-induced nephrogenic diabetes insipidus can cause hypernatremia with inadequate fluid intake."
+      }
+    ]
+  },
+  {
+    "substanceId": "lithium",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568739/",
+    "sourceHash": "4d19d290965a23845e485e761c61281fe6ab0026df46d63f073a76380f7da0bf",
+    "markers": [
+      {
+        "markerId": "tsh",
+        "direction": "up",
+        "basis": "Lithium inhibits thyroid hormone synthesis/release, increasing TSH; hypothyroidism common."
+      },
+      {
+        "markerId": "ft4",
+        "direction": "down",
+        "basis": "Lithium-induced hypothyroidism from inhibited thyroid hormone synthesis and release; hyperthyroidism rare."
+      },
+      {
+        "markerId": "pth",
+        "direction": "up",
+        "basis": "Lithium endocrinopathies listed include hyperparathyroidism."
+      },
+      {
+        "markerId": "glucose",
+        "direction": "up",
+        "basis": "Lithium adverse effects listed include transient hyperglycemia."
       }
     ]
   },
@@ -2444,6 +2471,28 @@
         "markerId": "shbg",
         "direction": "down",
         "basis": "Sec 3.2.4: reduced SHBG levels reported alongside reduced total testosterone in hormonal-data SARM studies."
+      }
+    ]
+  },
+  {
+    "substanceId": "ostarine",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12311314/",
+    "sourceHash": "a2d9f11eea9162649390c8ad36fa5278db5335e5e79a6d9e82319e9dce25dfb6",
+    "markers": [
+      {
+        "markerId": "glucose",
+        "direction": "down",
+        "basis": "Enobosarm significantly decreased blood glucose vs placebo."
+      },
+      {
+        "markerId": "tg",
+        "direction": "down",
+        "basis": "Decreases in serum triglycerides found with enobosarm."
+      },
+      {
+        "markerId": "hdl",
+        "direction": "down",
+        "basis": "Decreases in high-density lipoprotein found with enobosarm."
       }
     ]
   },
@@ -3968,6 +4017,18 @@
         "markerId": "uric-acid",
         "direction": "down",
         "basis": "Sec 1 & 2.1: vitamin C reduces H2O2 in uricase assay causing falsely low uric acid; noted as UA-lowering."
+      }
+    ]
+  },
+  {
+    "substanceId": "vitamin-c",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13608918/",
+    "sourceHash": "3cc6b98bc350ecbe3be413276b653057e447f1642f7170311976a1a3a11a914d",
+    "markers": [
+      {
+        "markerId": "creatinine",
+        "direction": "variable",
+        "basis": "Ascorbic acid may analytically interfere with selected creatinine methods; direction unspecified."
       }
     ]
   },
