@@ -211,7 +211,7 @@ describe("checkClaim and loincMatchesMarker", () => {
         "physiological",
         ["Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"],
       ).ok,
-    ).toBe(false);
+    ).toBe(true); // "transaminases" = ALT + AST
     // "alter" must not match "ALT"
     expect(
       checkClaim("May alter liver enzymes and increase risk.", ALT_MARKER, "up", "physiological").ok,
@@ -540,5 +540,13 @@ describe("verifyCi", () => {
     expect(res.failures[0].effectId).toBe("atorvastatin:alt");
     expect(res.failures[1].effectId).toBe("biotin:tsh");
     expect(res.failures[1].reasons).toContain("evidenceQuote no longer matches source");
+  });
+});
+
+describe("checkClaim clinical terms", () => {
+  it("accepts hypokalemia as a potassium-down claim", async () => {
+    const { checkClaim } = await import("./text.ts");
+    const k = { id: "potassium", name: "Potassium", loinc: ["2823-3"], reportNames: ["K"], canonicalUnit: "mmol/L", conversions: [], defaultRanges: [{ range: [3.5, 5] as [number, number] }] };
+    expect(checkClaim("may cause hypokalemia in some patients", k, "down", "physiological").ok).toBe(true);
   });
 });

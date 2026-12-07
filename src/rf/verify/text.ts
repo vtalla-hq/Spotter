@@ -183,6 +183,22 @@ function collectMarkerTerms(marker: LabMarker, loincLongNames: string[]): string
   return [...terms];
 }
 
+/** Clinical words that name a marker without using its lab name (hypokalemia → potassium). */
+const CLINICAL_TERMS: Record<string, RegExp> = {
+  potassium: /kala?emi/i,
+  sodium: /natra?emi/i,
+  calcium: /calca?emi/i,
+  magnesium: /magnesa?emi/i,
+  "uric-acid": /urica?emi|\burate\b/i,
+  glucose: /glyca?emi|blood sugar/i,
+  alt: /transaminase|aminotransferase/i,
+  ast: /transaminase|aminotransferase/i,
+  bili: /bilirubin|jaundice/i,
+  lh: /gonadotropin/i,
+  testo: /testosterone/i,
+  "total-t4": /thyroxine|\bT4\b/,
+};
+
 export interface ClaimCheckResult {
   ok: boolean;
   reasons: string[];
@@ -199,10 +215,12 @@ export function checkClaim(
   const reasons: string[] = [];
 
   const terms = collectMarkerTerms(marker, loincLongNames);
-  const mentionsMarker = terms.some((term) => {
-    const re = termToRegex(term);
-    return re !== null && re.test(normalizedQuote);
-  });
+  const mentionsMarker =
+    CLINICAL_TERMS[marker.id]?.test(normalizedQuote) ||
+    terms.some((term) => {
+      const re = termToRegex(term);
+      return re !== null && re.test(normalizedQuote);
+    });
   if (!mentionsMarker) {
     reasons.push(`claim check: quote does not mention marker "${marker.name}"`);
   }

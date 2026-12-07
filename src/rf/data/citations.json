@@ -7,6 +7,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-arimidex",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de",
+    "title": "DailyMed: Arimidex (anastrozole) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
     "id": "dailymed-atorvastatin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
     "title": "DailyMed: Lipitor (atorvastatin calcium) Prescribing Information",
@@ -42,9 +49,23 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-fluoxymesterone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09bafc2d-1893-4618-86dc-e9403407cd41",
+    "title": "DailyMed: Halotestin (fluoxymesterone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
     "id": "dailymed-furosemide",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
     "title": "DailyMed: Lasix (furosemide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-genotropin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ffebf88b-d257-4542-9808-74d9b7167765",
+    "title": "DailyMed: Genotropin (somatropin) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
   },
@@ -56,9 +77,23 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-increlex",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5b2b0e1-c523-468d-9a0b-4ae4e4a8dbce",
+    "title": "DailyMed: Increlex (mecasermin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
     "id": "dailymed-isotretinoin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "title": "DailyMed: Accutane (isotretinoin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-lantus",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a",
+    "title": "DailyMed: Lantus (insulin glargine) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
   },
@@ -91,9 +126,23 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-nandrolone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a586b484-1b46-40b9-9508-fd28002ad383",
+    "title": "DailyMed: Nandrolone Decanoate Injection Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
     "id": "dailymed-omeprazole",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
     "title": "DailyMed: Prilosec (omeprazole magnesium) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-oxandrolone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b",
+    "title": "DailyMed: Oxandrin (oxandrolone) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
   },
@@ -105,9 +154,30 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-proscar",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b",
+    "title": "DailyMed: Proscar (finasteride) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
     "id": "dailymed-spironolactone",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
     "title": "DailyMed: Aldactone (spironolactone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-tesamorelin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+    "title": "DailyMed: Egrifta WR (tesamorelin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-victoza",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a9ef4ea-c76a-4d34-a604-27c5b505f5a4",
+    "title": "DailyMed: Victoza (liraglutide) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
   },
@@ -193,6 +263,293 @@
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK548561/",
     "title": "LiverTox (NIDDK): Turmeric",
     "sourceType": "government",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-10304644",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304644/",
+    "title": "James A, et al. Biotin induced biochemical hyperthyroidism: a case report and review of the literature. J Med Case Rep. 2023.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-10370872",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10370872/",
+    "title": "Rave TE, et al. Hypokalemic Hypophosphatemic Thyrotoxic Periodic Paralysis Associated with Bipolar Disorder Therapy. Cureus. 2023.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-11772678",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11772678/",
+    "title": "Braschler L, et al. Physiology and Pathophysiology of Marathon Running: A narrative Review. Sports Med Open. 2025.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-11945785",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945785/",
+    "title": "Alberdi-Garciandia A, et al. Recombinant Human Erythropoietin Effects on Well-Trained Athletes' Endurance Performance: A Systematic Review. Sports. 2025.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-11995175",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995175/",
+    "title": "Mahmoud SH, et al. Impact of Metformin Therapy on Vitamin B12 Levels in Patients With Type 2 Diabetes Mellitus. Endocrinol Diabetes Metab. 2025.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12200009",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12200009/",
+    "title": "Kataveni S, et al. Clenbuterol Abuse in Bodybuilding and Athletics: Unsupervised Use, Psychological Motivations, and Health Consequences. Cureus. 2025.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12250273",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250273/",
+    "title": "Tóth LI, et al. Semaglutide Improves Lipid Subfraction Profiles in Type 2 Diabetes: Insights from a One-Year Follow-Up Study. Int J Mol Sci. 2025.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12369994",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369994/",
+    "title": "Kopanos S, et al. Endocrine and Metabolic Challenges of Long-Term Lithium Therapy: Diagnostic and Management Considerations. Cureus. 2025.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12378364",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12378364/",
+    "title": "Kürkçü Kahraman E, et al. Determination of Biotin Interference in Pediatric Obesity Related ELISA Research Kits. J Clin Lab Anal. 2025.",
+    "sourceType": "other",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12510335",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510335/",
+    "title": "Hohl A, et al. Clomiphene or enclomiphene citrate for the treatment of male hypogonadism: a systematic review and meta-analysis of randomized controlled trials. Arch Endocrinol Metab. 2025.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12510846",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "title": "Bond P, et al. Selective androgen receptor modulators: a critical appraisal. Front Endocrinol. 2025.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12733150",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12733150/",
+    "title": "Rzepiński Ł, et al. Beyond Diabetes: The Vasculoprotective Effects and Anti-Atherosclerotic Potential of Tirzepatide. Int J Mol Sci. 2025.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12786158",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12786158/",
+    "title": "Osredkar J, et al. Comparison of Creatinine-, Cystatin C-, and Combined Creatinine-Cystatin C-Based Equations for Estimating Glomerular Filtration Rate: A Real-World Analysis in Patients with Chronic Kidney Disease. Int J Mol Sci. 2025.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12863099",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863099/",
+    "title": "Tilici D, et al. Modulation of metabolic syndrome components by oral semaglutide in hypothyroid-T2DM patients: a retrospective analysis. J Med Life. 2025.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12986965",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+    "title": "Winther K, et al. The Clinical Implications of Ashwagandha (Withania somnifera L.) with a Special Reference to Side Effects: A Review. Nutrients. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13015224",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015224/",
+    "title": "Islam AW, et al. Electrocardiogram abnormalities in patients with acne undergoing isotretinoin therapy: a focused review. An Bras Dermatol. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13256425",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256425/",
+    "title": "Wang Y, et al. Non-Fasting Glucose Measures and Their Clinical Significance in Diabetes Diagnosis and Cardiovascular and Cancer Risk Prediction: A Narrative Review. Int J Mol Sci. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13312837",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13312837/",
+    "title": "Akhtar N, et al. Rarely reported cases of hepatotoxicity associated with turmeric- and curcuminoid-containing dietary supplements: a comprehensive review by USP. Pharm Biol. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13406413",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406413/",
+    "title": "Jin Y, et al. IgM-C4d Complex Causes the Inaccurate Measurement of Serum Uric Acid Levels via the Uricase Method. Curr Issues Mol Biol. 2026.",
+    "sourceType": "other",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13563310",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13563310/",
+    "title": "Taha HM, et al. Oxymetholone-Associated Cholestatic Drug-Induced Liver Injury With Profound Hyperbilirubinaemia: A Longitudinal Case Report. Case Rep Hepatol. 2026.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13685495",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685495/",
+    "title": "Chirchir C, et al. Beware the Muscle: Silent Exercise-Induced Aminotransferase Elevation as a Diagnostic Pitfall in Hepatology and Pretreatment Screening. Case Rep Gastrointest Med. 2026.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13768353",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13768353/",
+    "title": "de Souza Almeida A, et al. Impact of creatine supplementation on kidney health: a systematic review and meta-analysis. Int Urol Nephrol. 2026.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13812417",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812417/",
+    "title": "Tewari K, et al. Peptide Supplements and Their Therapeutic Applications in Sports Medicine. Am J Sports Med. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13824577",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824577/",
+    "title": "Liberto R, et al. Popularity Without Proof: A Narrative Review of Peptide Adjuncts to Testosterone Therapy in Body Composition and Functional-Driven Use. Am J Mens Health. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-4601733",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4601733/",
+    "title": "Mangili A, et al. Predictors of Treatment Response to Tesamorelin, a Growth Hormone-Releasing Factor Analog, in HIV-Infected Patients with Excess Abdominal Fat. PLoS ONE. 2015.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-4870856",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870856/",
+    "title": "Gibb FW, et al. Aromatase Inhibition Reduces Insulin Sensitivity in Healthy Men. J Clin Endocrinol Metab. 2016.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-5965169",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965169/",
+    "title": "Griswold MK, et al. Unsuspected Clenbuterol Toxicity in a Patient Using Intramuscular Testosterone. Clin Pract Cases Emerg Med. 2017.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-6834327",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834327/",
+    "title": "Cheng HS, et al. Exploration and Development of PPAR Modulators in Health and Disease: An Update of Clinical Evidence. Int J Mol Sci. 2019.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-6844348",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6844348/",
+    "title": "Madhusoodanan V, et al. Human Chorionic Gonadotropin monotherapy for the treatment of hypogonadal symptoms in men with total testosterone > 300 ng/dL. Int Braz J Urol. 2019.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-6878334",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6878334/",
+    "title": "Pellegrin MC, et al. Glucose Metabolism Evaluated by Glycated Hemoglobin and Insulin Sensitivity Indices in Children Treated with Recombinant Human Growth Hormone. J Clin Res Pediatr Endocrinol. 2019.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7449611",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7449611/",
+    "title": "Zameer R, et al. Effectiveness, Safety, and Patient Satisfaction of Liraglutide in Type 2 Diabetic Patients. Cureus. 2020.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7663738",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7663738/",
+    "title": "Qu X, et al. Sex Hormone-Binding Globulin (SHBG) as an Early Biomarker and Therapeutic Target in Polycystic Ovary Syndrome. Int J Mol Sci. 2020.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7678230",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678230/",
+    "title": "Abeles RD, et al. Androgenic anabolic steroid-induced liver injury: two case reports assessed for causality by the updated Roussel Uclaf Causality Assessment Method (RUCAM) score and a comprehensive review of the literature. BMJ Open Gastroenterol. 2020.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7733275",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733275/",
+    "title": "Ephraim RKD, et al. Climate change causes changes in biochemical markers of kidney disease. BMC Nephrol. 2020.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7790625",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790625/",
+    "title": "Brown TJ, et al. Hematocrit, age, and survival in a wild vertebrate population. Ecol Evol. 2020.",
+    "sourceType": "other",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7795962",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "title": "Roșca AE, et al. Effects of Exogenous Androgens on Platelet Activity and Their Thrombogenic Potential in Supraphysiological Administration: A Literature Review. J Clin Med. 2021.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-8087567",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "title": "McCullough D, et al. How the love of muscle can break a heart: Impact of anabolic androgenic steroids on skeletal muscle hypertrophy, metabolic and cardiovascular health. Rev Endocr Metab Disord. 2020.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-8207690",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8207690/",
+    "title": "Felson DT, et al. The Association of Diuretics and Proton Pump Inhibitors With Chondrocalcinosis. ACR Open Rheumatol. 2021.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-8282517",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8282517/",
+    "title": "Orija IB, et al. Pseudohyperglycemia Secondary to High-Dose Intravenous Vitamin C Managed as Diabetic Ketoacidosis: An Endocrinological Catastrophe. AACE Clin Case Rep. 2021.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-8453457",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453457/",
+    "title": "Keirns BH, et al. Fasting, non-fasting and postprandial triglycerides for screening cardiometabolic risk. J Nutr Sci. 2021.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-9837614",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "title": "Bond P, et al. Anabolic-androgenic steroids: How do they work and what are the risks?. Front Endocrinol. 2022.",
+    "sourceType": "review",
     "accessed": "2026-12-06"
   },
   {

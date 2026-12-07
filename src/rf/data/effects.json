@@ -22,6 +22,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "Elevated alanine aminotransferase (ALT) was commonly reported in clinical trials in patients exposed to SARM",
     "reviewed": false
   },
   {
@@ -43,10 +44,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "doi-mohideen-2023"
+      "doi-mohideen-2023",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
-    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "The marked elevations in bilirubin levels relatively early on can be observed",
     "reviewed": false
   },
   {
@@ -66,12 +69,14 @@
       "minDays": 14,
       "maxDays": 56
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "dose-dependent, reversible reductions in HDL were observed in many of the clinical trials, regardless of the individual SARM.",
     "reviewed": false
   },
   {
@@ -91,11 +96,13 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12510846"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "evidenceQuote": "When SARMs suppress gonadotropin release, testosterone and estradiol levels fall",
     "reviewed": false
   },
   {
@@ -115,12 +122,14 @@
       "minDays": 21,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "A decrease in total testosterone levels in male patients was also observed in the studies that reported hormonal data.",
     "reviewed": false
   },
   {
@@ -140,7 +149,7 @@
       "minDays": 14,
       "maxDays": 42
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-22459616"
     ],
@@ -166,10 +175,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-15001605"
+      "pmid-15001605",
+      "dailymed-arimidex"
     ],
     "askDoctorIf": "Worth discussing with your clinician if estradiol falls below the reference range, particularly during prolonged use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15001605/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de",
+    "evidenceQuote": "It significantly lowers serum estradiol concentrations and has no detectable effect on formation of adrenal corticosteroids or aldosterone.",
     "reviewed": false
   },
   {
@@ -191,9 +202,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-15001605"
+      "pmid-15001605",
+      "pmc-4870856"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15001605/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870856/",
+    "evidenceQuote": "Aromatase inhibition resulted in a 20.5% increase in plasma total T",
     "reviewed": false
   },
   {
@@ -216,10 +229,12 @@
     "evidence": "C",
     "citationIds": [
       "livertox-ashwagandha",
-      "pmid-31991029"
+      "pmid-31991029",
+      "pmc-12986965"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while taking ashwagandha, particularly if itching or yellowing of skin occurs.",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+    "evidenceQuote": "jaundice, pruritus and elevated laboratory values for AST, ALT and bilirubin have been reported.",
     "reviewed": false
   },
   {
@@ -242,10 +257,12 @@
     "evidence": "C",
     "citationIds": [
       "livertox-ashwagandha",
-      "pmid-31991029"
+      "pmid-31991029",
+      "pmc-12986965"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if AST rises during ashwagandha supplementation.",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+    "evidenceQuote": "jaundice, pruritus and elevated laboratory values for AST, ALT and bilirubin have been reported.",
     "reviewed": false
   },
   {
@@ -268,10 +285,12 @@
     "evidence": "C",
     "citationIds": [
       "pmid-31991029",
-      "livertox-ashwagandha"
+      "livertox-ashwagandha",
+      "pmc-12986965"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice develops while taking ashwagandha.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31991029/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+    "evidenceQuote": "jaundice, pruritus and elevated laboratory values for AST, ALT and bilirubin have been reported.",
     "reviewed": false
   },
   {
@@ -293,10 +312,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-30854916"
+      "pmid-30854916",
+      "pmc-12986965"
     ],
     "caveats": "Evidence is limited to small short-term trials and primarily measured salivary rather than serum testosterone.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30854916/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986965/",
+    "evidenceQuote": "an increase in serum testosterone and a decline in body fat percentage",
     "reviewed": false
   },
   {
@@ -322,6 +343,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if A1c drifts upward near diagnostic thresholds after starting a statin.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+    "evidenceQuote": "Increases in HbA1c and fasting serum glucose levels have been reported with statins, including LIPITOR.",
     "reviewed": false
   },
   {
@@ -347,6 +369,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if ALT rises more than 3× the upper limit of normal or occurs alongside fatigue or jaundice.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+    "evidenceQuote": "alanine aminotransferase increase (0.4%), and hepatic enzyme increase (0.4%).",
     "reviewed": false
   },
   {
@@ -372,6 +395,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if AST is persistently elevated or accompanied by muscle symptoms or jaundice.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+    "evidenceQuote": "transaminases increase, liver function test abnormal, blood alkaline phosphatase increase, creatine phosphokinase increase, hyperglycemia",
     "reviewed": false
   },
   {
@@ -397,6 +421,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if elevated CK is accompanied by unexplained muscle pain, tenderness, weakness, or dark urine.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+    "evidenceQuote": "LIPITOR may cause myopathy (muscle pain, tenderness, or weakness associated with elevated creatine kinase [CK]) and rhabdomyolysis.",
     "reviewed": false
   },
   {
@@ -422,6 +447,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if fasting glucose climbs consistently after starting atorvastatin.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+    "evidenceQuote": "Increases in HbA1c and fasting serum glucose levels have been reported with statins, including LIPITOR.",
     "reviewed": false
   },
   {
@@ -447,10 +473,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-28973622",
-      "pmid-42933321"
+      "pmid-42933321",
+      "pmc-10304644"
     ],
     "askDoctorIf": "Worth discussing with your clinician and laboratory whether your free T3 test uses streptavidin-biotin methodology.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304644/",
+    "evidenceQuote": "thyroid function test results could mimic hyperthyroidism with low TSH, high TT3, high fT3, and high fT4",
     "reviewed": false
   },
   {
@@ -477,11 +505,13 @@
     "citationIds": [
       "pmid-28973622",
       "pmid-31473202",
-      "pmid-42933321"
+      "pmid-42933321",
+      "pmc-10304644"
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated free T4 does not match your symptoms, as assay interference may explain the reading.",
     "caveats": "Only affects platforms that rely on streptavidin-biotin capture chemistry.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304644/",
+    "evidenceQuote": "thyroid function test results could mimic hyperthyroidism with low TSH, high TT3, high fT3, and high fT4",
     "reviewed": false
   },
   {
@@ -507,10 +537,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-28973622",
-      "pmid-31473202"
+      "pmid-31473202",
+      "pmc-12378364"
     ],
     "askDoctorIf": "Worth discussing with your clinician if NT-proBNP appears unexpectedly low alongside heart failure symptoms.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12378364/",
+    "evidenceQuote": "false low results in C‐peptide, insulin, TSH, NT‐proBNP, high‐sensitivity troponin T",
     "reviewed": false
   },
   {
@@ -541,6 +573,7 @@
     "askDoctorIf": "Worth informing emergency or clinical staff immediately about any biotin-containing supplements whenever troponin is ordered.",
     "caveats": "Many modern high-sensitivity troponin reagents have been reformulated for higher biotin tolerance, though some platforms remain susceptible.",
     "sourceUrl": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
+    "evidenceQuote": "biotin interference caused falsely low troponin results.",
     "reviewed": false
   },
   {
@@ -567,11 +600,13 @@
     "citationIds": [
       "pmid-28973622",
       "pmid-31473202",
-      "pmid-42933321"
+      "pmid-42933321",
+      "pmc-10304644"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether your lab platform uses a biotinylated TSH assay and whether a repeat draw after a biotin-free interval is appropriate.",
     "caveats": "Non-biotinylated immunoassay platforms are unaffected; the degree of shift depends on both dose and time since the last dose.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304644/",
+    "evidenceQuote": "thyroid function test results could mimic hyperthyroidism with low TSH, high TT3, high fT3, and high fT4",
     "reviewed": false
   },
   {
@@ -591,12 +626,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-15155420"
+      "pmid-15155420",
+      "pmc-8087567"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "evidenceQuote": "significantly reduced HDL-C and increased apo B levels",
     "reviewed": false
   },
   {
@@ -616,13 +653,15 @@
       "minDays": 42,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-15155420",
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -642,12 +681,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -667,12 +708,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -692,12 +735,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, LDL-cholesterol increased by 0.45 mmol/L compared with baseline",
     "reviewed": false
   },
   {
@@ -717,12 +762,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -742,12 +789,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-7795962"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "evidenceQuote": "elevated platelet count, platelet agonists reactivity, and platelet activation with subsequent enhanced platelet aggregation",
     "reviewed": false
   },
   {
@@ -767,12 +816,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "exogenously administered AAS will also exert negative feedback, thereby suppressing testicular testosterone production and spermatogenesis.",
     "reviewed": false
   },
   {
@@ -794,9 +845,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-18024853"
+      "pmid-18024853",
+      "pmc-6834327"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18024853/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834327/",
+    "evidenceQuote": "In healthy subjects, GW501516 significantly lowered fasting plasma triglycerides, ApoB, LDL-cholesterol, and even hepatic fat content",
     "reviewed": false
   },
   {
@@ -818,9 +871,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-18024853"
+      "pmid-18024853",
+      "pmc-6834327"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18024853/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834327/",
+    "evidenceQuote": "In healthy subjects, GW501516 significantly lowered fasting plasma triglycerides, ApoB, LDL-cholesterol, and even hepatic fat content",
     "reviewed": false
   },
   {
@@ -842,9 +897,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-18024853"
+      "pmid-18024853",
+      "pmc-6834327"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18024853/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834327/",
+    "evidenceQuote": "In healthy subjects, GW501516 significantly lowered fasting plasma triglycerides, ApoB, LDL-cholesterol, and even hepatic fat content",
     "reviewed": false
   },
   {
@@ -870,6 +927,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if liver enzymes rise significantly or fail to trend back down after therapy ends.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "evidenceQuote": "Elevations of aspartate aminotransferase (AST) (3.1%) or alanine aminotransferase (ALT) (3.3%).",
     "reviewed": false
   },
   {
@@ -895,6 +953,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if AST rises markedly or persists after finishing antibiotics.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "evidenceQuote": "Elevations of aspartate aminotransferase (AST) (3.1%) or alanine aminotransferase (ALT) (3.3%).",
     "reviewed": false
   },
   {
@@ -920,6 +979,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if bilirubin rises or right-upper-quadrant abdominal pain develops during ceftriaxone therapy.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "evidenceQuote": "Less frequently reported (<1%) were elevations of alkaline phosphatase and bilirubin.",
     "reviewed": false
   },
   {
@@ -949,6 +1009,7 @@
     "askDoctorIf": "Worth checking with your clinician whether an enzymatic urine glucose dipstick was used.",
     "caveats": "Modern enzymatic glucose-oxidase urine test strips are not affected.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "evidenceQuote": "Nonenzymatic methods for the glucose determination in urine may give false-positive results.",
     "reviewed": false
   },
   {
@@ -995,10 +1056,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-23844963"
+      "pmid-23844963",
+      "pmc-12200009"
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated glucose occurs alongside sympathetic symptoms.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23844963/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12200009/",
+    "evidenceQuote": "Clenbuterol also induces marked increases in plasma concentrations of several substrates and hormones, including glucose (25%)",
     "reviewed": false
   },
   {
@@ -1020,10 +1083,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-24580525"
+      "pmid-24580525",
+      "pmc-5965169"
     ],
     "askDoctorIf": "Worth seeking urgent medical care if low potassium occurs with racing heart, tremor, or chest pain.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24580525/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965169/",
+    "evidenceQuote": "High levels of clenbuterol can cause prolonged tachycardia, hypokalemia, and hypophosphatemia.",
     "reviewed": false
   },
   {
@@ -1046,10 +1111,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-16982228",
-      "pmid-32219692"
+      "pmid-32219692",
+      "pmc-7663738"
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated SHBG is affecting interpretation of total or free androgen labs.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16982228/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7663738/",
+    "evidenceQuote": "contraceptive therapy increases SHBG concentrations",
     "reviewed": false
   },
   {
@@ -1073,10 +1140,12 @@
     "citationIds": [
       "dailymed-levonest",
       "pmid-18477491",
-      "pmid-32219692"
+      "pmid-32219692",
+      "dailymed-yasmin"
     ],
     "askDoctorIf": "Worth discussing with your clinician if total thyroid hormone results are flagged while free T4 and TSH remain in range.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7ea6a60-5a56-4f81-b206-9b27b7e58875",
+    "evidenceQuote": "serum concentration of thyroid-binding globulin increases with use of COCs.",
     "reviewed": false
   },
   {
@@ -1102,7 +1171,8 @@
       "dailymed-levonest"
     ],
     "askDoctorIf": "Worth discussing with your clinician if triglycerides rise substantially, especially with a personal or family history of high triglycerides.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7ea6a60-5a56-4f81-b206-9b27b7e58875",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
+    "evidenceQuote": "Triglycerides may be increased.",
     "reviewed": false
   },
   {
@@ -1130,6 +1200,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician whether free T4 and TSH should be used instead of total T4 to assess thyroid status.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
+    "evidenceQuote": "Increased thyroid-binding globulin (TBG) leading to increased circulating total thyroid hormone",
     "reviewed": false
   },
   {
@@ -1154,10 +1225,12 @@
       "pmid-42507286",
       "pmid-43050022",
       "pmid-28615996",
-      "pmid-33557850"
+      "pmid-33557850",
+      "pmc-13768353"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether cystatin C can be checked to evaluate kidney filtration independently of creatine intake.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42507286/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13768353/",
+    "evidenceQuote": "Creatine supplementation is associated with increased serum creatinine levels and reduced glomerular filtration rate estimated by creatinine-based methods",
     "reviewed": false
   },
   {
@@ -1180,10 +1253,12 @@
     "evidence": "A",
     "citationIds": [
       "pmid-42507286",
-      "pmid-43050022"
+      "pmid-43050022",
+      "pmc-13768353"
     ],
     "askDoctorIf": "Worth discussing cystatin C-based eGFR with your clinician if creatinine-based eGFR looks lower than expected while taking creatine.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42507286/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13768353/",
+    "evidenceQuote": "Creatine supplementation is associated with increased serum creatinine levels and reduced glomerular filtration rate estimated by creatinine-based methods",
     "reviewed": false
   },
   {
@@ -1206,10 +1281,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-42885829",
-      "pmid-31204514"
+      "pmid-31204514",
+      "pmc-7733275"
     ],
     "askDoctorIf": "Worth discussing with your clinician if creatinine remains elevated after rehydrating or is accompanied by low urine output.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42885829/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733275/",
+    "evidenceQuote": "significantly elevated creatinine levels among both males and females during the dry season were observed in this study.",
     "reviewed": false
   },
   {
@@ -1232,10 +1309,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-42885829",
-      "pmid-27206642"
+      "pmid-27206642",
+      "pmc-7790625"
     ],
     "askDoctorIf": "Worth discussing a repeat well-hydrated CBC with your clinician if hematocrit is unexpectedly above range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42885829/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790625/",
+    "evidenceQuote": "More rapid (<1 hr) increases in hematocrit can occur due to a reduction in blood plasma volume (hemoconcentration), which happens during exercise and dehydration",
     "reviewed": false
   },
   {
@@ -1259,10 +1338,12 @@
     "citationIds": [
       "pmid-42885829",
       "pmid-27206642",
-      "pmid-31204514"
+      "pmid-31204514",
+      "pmc-7733275"
     ],
     "askDoctorIf": "Worth discussing hydration status and repeat kidney labs with your clinician if urea is elevated.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42885829/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733275/",
+    "evidenceQuote": "creatinine, urea and potassium levels were significantly higher during the dry season than observed in the rainy season.",
     "reviewed": false
   },
   {
@@ -1282,12 +1363,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-15155420"
+      "pmid-15155420",
+      "pmc-8087567"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "evidenceQuote": "significantly reduced HDL-C and increased apo B levels",
     "reviewed": false
   },
   {
@@ -1307,13 +1390,15 @@
       "minDays": 42,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-15155420",
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -1333,12 +1418,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -1358,12 +1445,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -1383,12 +1472,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, LDL-cholesterol increased by 0.45 mmol/L compared with baseline",
     "reviewed": false
   },
   {
@@ -1408,12 +1499,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -1433,12 +1526,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-7795962"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "evidenceQuote": "elevated platelet count, platelet agonists reactivity, and platelet activation with subsequent enhanced platelet aggregation",
     "reviewed": false
   },
   {
@@ -1458,12 +1553,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "exogenously administered AAS will also exert negative feedback, thereby suppressing testicular testosterone production and spermatogenesis.",
     "reviewed": false
   },
   {
@@ -1489,6 +1586,7 @@
     ],
     "askDoctorIf": "Worth discussing alternative glycemic markers (such as HbA1c or CGM) with your clinician, as 1,5-AG is unreliable on SGLT2 inhibitors.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
+    "evidenceQuote": "Measurements of 1,5-AG are unreliable in assessing glycemic control in patients taking SGLT2 inhibitors.",
     "reviewed": false
   },
   {
@@ -1514,6 +1612,7 @@
     ],
     "askDoctorIf": "Worth reminding clinicians that a positive urine glucose test is an expected pharmacologic effect of empagliflozin rather than uncontrolled blood sugar.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
+    "evidenceQuote": "JARDIANCE increases urinary glucose excretion",
     "reviewed": false
   },
   {
@@ -1535,10 +1634,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-20807784"
+      "pmid-20807784",
+      "pmc-11945785"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above reference limits due to elevated thrombosis risk.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20807784/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945785/",
+    "evidenceQuote": "Total hemoglobin mass (tHb) increased by 6.7% to 19.7%, Hb by 8.3% to 16.2%, and Hct by 2.6% to 18.8% relative to baseline values.",
     "reviewed": false
   },
   {
@@ -1560,10 +1661,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-20807784"
+      "pmid-20807784",
+      "pmc-11945785"
     ],
     "askDoctorIf": "Worth discussing hemoglobin monitoring with your clinician during erythropoietin therapy.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20807784/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945785/",
+    "evidenceQuote": "Total hemoglobin mass (tHb) increased by 6.7% to 19.7%, Hb by 8.3% to 16.2%, and Hct by 2.6% to 18.8% relative to baseline values.",
     "reviewed": false
   },
   {
@@ -1585,10 +1688,12 @@
     },
     "evidence": "A",
     "citationIds": [
-      "hc-finasteride"
+      "hc-finasteride",
+      "dailymed-proscar"
     ],
     "askDoctorIf": "Worth confirming with your clinician that PSA results are interpreted using the 5α-reductase inhibitor adjustment (commonly doubling the measured value after 6 months).",
-    "sourceUrl": "https://pdf.hres.ca/dpd_pm/00020979.PDF",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b",
+    "evidenceQuote": "PROSCAR reduces serum prostate specific antigen (PSA) levels by approximately 50%.",
     "reviewed": false
   },
   {
@@ -1610,10 +1715,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -1635,10 +1742,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -1660,10 +1769,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "With such clinical presentations, elevated bilirubin values are also to be expected.",
     "reviewed": false
   },
   {
@@ -1683,12 +1794,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -1708,12 +1821,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -1733,12 +1848,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Oral AAS again demonstrate unfavorable changes, consistently increasing LDL-cholesterol",
     "reviewed": false
   },
   {
@@ -1760,10 +1877,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-fluoxymesterone"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09bafc2d-1893-4618-86dc-e9403407cd41",
+    "evidenceQuote": "endogenous testosterone release is inhibited through feedback inhibition of pituitary luteinizing hormone (LH).",
     "reviewed": false
   },
   {
@@ -1789,6 +1908,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if creatinine climbs noticeably during furosemide therapy.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
+    "evidenceQuote": "There are case reports of patients who developed increased BUN, serum creatinine and serum potassium",
     "reviewed": false
   },
   {
@@ -1814,6 +1934,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if magnesium is low during loop diuretic use.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
+    "evidenceQuote": "LASIX may lower serum levels of calcium (rarely cases of tetany have been reported) and magnesium.",
     "reviewed": false
   },
   {
@@ -1839,6 +1960,7 @@
     ],
     "askDoctorIf": "Worth discussing electrolyte monitoring with your clinician if serum potassium drops below the reference range.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
+    "evidenceQuote": "Hypokalemia may develop with LASIX, especially with brisk diuresis",
     "reviewed": false
   },
   {
@@ -1864,6 +1986,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if serum sodium is low or symptoms such as lightheadedness appear.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
+    "evidenceQuote": "signs or symptoms of fluid or electrolyte imbalance (hyponatremia, hypochloremic alkalosis, hypokalemia, hypomagnesemia or hypocalcemia)",
     "reviewed": false
   },
   {
@@ -1889,6 +2012,7 @@
     ],
     "askDoctorIf": "Worth discussing hydration and kidney labs with your clinician if BUN/urea climbs on furosemide.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
+    "evidenceQuote": "Reversible elevations of BUN may occur and are associated with dehydration",
     "reviewed": false
   },
   {
@@ -1915,6 +2039,7 @@
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while taking green tea extract supplements, especially alongside fatigue, nausea, or jaundice.",
     "caveats": "Associated with concentrated supplement extracts rather than brewed green tea beverages.",
     "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK547925/",
+    "evidenceQuote": "GTE was associated with ALT elevations in 6.7% of patients compared to 0.7% of controls.",
     "reviewed": false
   },
   {
@@ -1940,6 +2065,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if both AST and ALT are elevated while taking green tea extract.",
     "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK547925/",
+    "evidenceQuote": "marked elevations in serum aminotransferase levels (ALT 3131 U/L, AST 1808 U/L)",
     "reviewed": false
   },
   {
@@ -1962,10 +2088,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-17764474",
-      "pmid-10336050"
+      "pmid-10336050",
+      "pmc-13685495"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether checking GGT and repeating liver enzymes after a rest period helps clarify the source.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17764474/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685495/",
+    "evidenceQuote": "CK elevations of > 1000 IU/L led to corresponding rises in AST and ALT in 93% and 75% of patients, respectively",
     "reviewed": false
   },
   {
@@ -1987,10 +2115,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-17764474"
+      "pmid-17764474",
+      "pmc-13685495"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether checking GGT and CK helps distinguish exercise-related AST elevation from liver injury.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17764474/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685495/",
+    "evidenceQuote": "CK elevations of > 1000 IU/L led to corresponding rises in AST and ALT in 93% and 75% of patients, respectively",
     "reviewed": false
   },
   {
@@ -2013,10 +2143,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-17764474",
-      "pmid-10336050"
+      "pmid-10336050",
+      "pmc-13685495"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether repeating labs after 5–7 days without heavy training clarifies muscle vs organ causes, or seeking prompt care if dark urine or severe swelling occurs.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17764474/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685495/",
+    "evidenceQuote": "Asymptomatic CK elevations of > 2000 IU/L can occur following vigorous physical exercise.",
     "reviewed": false
   },
   {
@@ -2038,10 +2170,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-25270786"
+      "pmid-25270786",
+      "pmc-11772678"
     ],
     "askDoctorIf": "Worth discussing a repeat rested creatinine or cystatin C with your clinician if kidney function appears unexpectedly reduced after a hard workout.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25270786/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11772678/",
+    "evidenceQuote": "Serum creatinine levels remained increased up to 2 days post-race",
     "reviewed": false
   },
   {
@@ -2063,9 +2197,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-15713727"
+      "pmid-15713727",
+      "pmc-6844348"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15713727/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6844348/",
+    "evidenceQuote": "Mean testosterone improved by 49.9% from a baseline of 362 ng/dL",
     "reviewed": false
   },
   {
@@ -2091,6 +2227,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if calcium remains above the upper reference limit, as thiazides can unmask primary hyperparathyroidism.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "evidenceQuote": "Calcium excretion is decreased by thiazides, and pathologic changes in the parathyroid glands, with hypercalcemia and hypophosphatemia, have been observed",
     "reviewed": false
   },
   {
@@ -2116,6 +2253,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if fasting glucose trends upward after starting a thiazide diuretic.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "evidenceQuote": "hyperglycemia, glycosuria, hyperuricemia.",
     "reviewed": false
   },
   {
@@ -2135,12 +2273,14 @@
       "minDays": 7,
       "maxDays": 21
     },
-    "evidence": "A",
+    "evidence": "B",
     "citationIds": [
-      "dailymed-hctz"
+      "dailymed-hctz",
+      "pmc-8207690"
     ],
     "askDoctorIf": "Worth discussing magnesium levels with your clinician, especially if low potassium has been difficult to correct.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8207690/",
+    "evidenceQuote": "Thiazide diuretics cause magnesium loss and hypomagnesemia through effects on the distal renal tubule",
     "reviewed": false
   },
   {
@@ -2167,6 +2307,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if serum potassium drops below 3.5 mmol/L or if muscle cramps or palpitations occur.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "evidenceQuote": "signs and symptoms observed are those caused by electrolyte depletion (hypokalemia, hypochloremia, hyponatremia)",
     "reviewed": false
   },
   {
@@ -2192,6 +2333,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if serum sodium falls below the reference range or if dizziness or confusion develops.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "evidenceQuote": "signs and symptoms observed are those caused by electrolyte depletion (hypokalemia, hypochloremia, hyponatremia)",
     "reviewed": false
   },
   {
@@ -2217,6 +2359,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated uric acid is accompanied by joint pain or a history of gout.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "evidenceQuote": "Hyperuricemia or acute gout may be precipitated in certain patients receiving thiazide diuretics.",
     "reviewed": false
   },
   {
@@ -2238,10 +2381,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-28606865"
+      "pmid-28606865",
+      "dailymed-increlex"
     ],
     "askDoctorIf": "Worth seeking prompt medical attention if low blood glucose symptoms such as shakiness, sweating, or confusion occur.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28606865/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5b2b0e1-c523-468d-9a0b-4ae4e4a8dbce",
+    "evidenceQuote": "Severe hypoglycemia leading to hypoglycemic seizures has been observed with INCRELEX treatment.",
     "reviewed": false
   },
   {
@@ -2263,10 +2408,12 @@
     },
     "evidence": "A",
     "citationIds": [
-      "pmid-28606865"
+      "pmid-28606865",
+      "dailymed-lantus"
     ],
     "askDoctorIf": "Worth discussing any blood glucose readings below 3.9 mmol/L promptly with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28606865/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a",
+    "evidenceQuote": "Insulin and its analogs lower blood glucose by stimulating peripheral glucose uptake",
     "reviewed": false
   },
   {
@@ -2293,6 +2440,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if ALT rises more than 2–3× the upper limit of normal.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "evidenceQuote": "Increased alkaline phosphatase, SGOT (AST), SGPT (ALT), GGTP or LDH",
     "reviewed": false
   },
   {
@@ -2319,6 +2467,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician whether CK and other liver tests should be checked alongside an elevated AST.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "evidenceQuote": "Increased alkaline phosphatase, SGOT (AST), SGPT (ALT), GGTP or LDH",
     "reviewed": false
   },
   {
@@ -2344,6 +2493,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if CK is markedly elevated or accompanied by severe muscle aches or dark urine.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "evidenceQuote": "Some patients undergoing vigorous physical activity while on Accutane therapy have experienced elevated CPK levels",
     "reviewed": false
   },
   {
@@ -2369,6 +2519,7 @@
     ],
     "askDoctorIf": "Worth reviewing your complete lipid profile with your clinician during routine follow-up.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "evidenceQuote": "decrease in serum high-density lipoprotein (HDL) levels, elevations of serum cholesterol during treatment",
     "reviewed": false
   },
   {
@@ -2388,13 +2539,15 @@
       "minDays": 14,
       "maxDays": 56
     },
-    "evidence": "A",
+    "evidence": "B",
     "citationIds": [
       "dailymed-isotretinoin",
-      "pmid-16924051"
+      "pmid-16924051",
+      "pmc-13015224"
     ],
     "askDoctorIf": "Worth discussing periodic lipid monitoring with your clinician while taking isotretinoin.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015224/",
+    "evidenceQuote": "Prospective cohort studies have shown that isotretinoin causes dyslipidemia, increasing LDL and decreasing HDL levels.",
     "reviewed": false
   },
   {
@@ -2421,6 +2574,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if fasting triglycerides rise substantially during therapy, especially above 5.6 mmol/L (500 mg/dL).",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "evidenceQuote": "Marked elevations of serum triglycerides were reported in approximately 25% of patients receiving Accutane in clinical trials.",
     "reviewed": false
   },
   {
@@ -2446,6 +2600,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "Elevated alanine aminotransferase (ALT) was commonly reported in clinical trials in patients exposed to SARM",
     "reviewed": false
   },
   {
@@ -2467,10 +2622,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "doi-mohideen-2023"
+      "doi-mohideen-2023",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
-    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "The marked elevations in bilirubin levels relatively early on can be observed",
     "reviewed": false
   },
   {
@@ -2492,10 +2649,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "dose-dependent, reversible reductions in HDL were observed in many of the clinical trials, regardless of the individual SARM.",
     "reviewed": false
   },
   {
@@ -2517,9 +2676,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12510846"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "evidenceQuote": "When SARMs suppress gonadotropin release, testosterone and estradiol levels fall",
     "reviewed": false
   },
   {
@@ -2541,10 +2702,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "A decrease in total testosterone levels in male patients was also observed in the studies that reported hormonal data.",
     "reviewed": false
   },
   {
@@ -2590,9 +2753,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-26132939"
+      "pmid-26132939",
+      "pmc-7449611"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26132939/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7449611/",
+    "evidenceQuote": "improve glycemic control, with HbA1c reduction of up to 0.8-1.6%.",
     "reviewed": false
   },
   {
@@ -2614,9 +2779,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-26132939"
+      "pmid-26132939",
+      "dailymed-victoza"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26132939/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a9ef4ea-c76a-4d34-a604-27c5b505f5a4",
+    "evidenceQuote": "VICTOZA lowered blood glucose by stimulating insulin secretion and lowering glucagon secretion.",
     "reviewed": false
   },
   {
@@ -2639,10 +2806,12 @@
     "evidence": "A",
     "citationIds": [
       "pmid-22265699",
-      "dailymed-lithium"
+      "dailymed-lithium",
+      "pmc-12369994"
     ],
     "askDoctorIf": "Worth discussing calcium and PTH monitoring with your clinician if serum calcium trends above the reference range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369994/",
+    "evidenceQuote": "hypercalcemia occurs in 8-15% of patients receiving lithium for bipolar disorder",
     "reviewed": false
   },
   {
@@ -2665,10 +2834,12 @@
     "evidence": "A",
     "citationIds": [
       "pmid-22265699",
-      "dailymed-lithium"
+      "dailymed-lithium",
+      "pmc-12369994"
     ],
     "askDoctorIf": "Worth discussing parathyroid evaluation with your clinician if both PTH and calcium are elevated on lithium.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369994/",
+    "evidenceQuote": "elevated PTH levels without concurrent hypercalcemia have been reported in 15-47% of cases.",
     "reviewed": false
   },
   {
@@ -2694,7 +2865,8 @@
       "dailymed-lithium"
     ],
     "askDoctorIf": "Worth discussing routine thyroid function monitoring with your clinician during lithium therapy.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
+    "evidenceQuote": "Some reports of nephrogenic diabetes insipidus, hyperparathyroidism, and hypothyroidism which persist after lithium discontinuation have been received.",
     "reviewed": false
   },
   {
@@ -2764,12 +2936,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -2789,11 +2963,13 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -2815,10 +2991,12 @@
     },
     "evidence": "A",
     "citationIds": [
-      "dailymed-metformin"
+      "dailymed-metformin",
+      "pmc-11995175"
     ],
     "askDoctorIf": "Worth discussing periodic vitamin B12 monitoring with your clinician during long-term metformin therapy, particularly if anemia or neuropathy symptoms appear.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be023bca-511e-4801-bd2b-e30dd1408772",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995175/",
+    "evidenceQuote": "Vitamin B12 was significantly decreased in patients with T2DM receiving metformin.",
     "reviewed": false
   },
   {
@@ -2838,12 +3016,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -2863,12 +3043,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -2888,12 +3070,14 @@
       "minDays": 21,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "With such clinical presentations, elevated bilirubin values are also to be expected.",
     "reviewed": false
   },
   {
@@ -2913,12 +3097,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -2938,12 +3124,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -2963,12 +3151,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above 0.52 L/L.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -2988,12 +3178,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Oral AAS again demonstrate unfavorable changes, consistently increasing LDL-cholesterol",
     "reviewed": false
   },
   {
@@ -3013,12 +3205,14 @@
       "minDays": 21,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -3038,12 +3232,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -3063,12 +3259,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -3090,10 +3288,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-18187367"
+      "pmid-18187367",
+      "pmc-7678230"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18187367/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678230/",
+    "evidenceQuote": "extreme elevations of bilirubin associated with elevated Cr.",
     "reviewed": false
   },
   {
@@ -3115,10 +3315,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-33214235"
+      "pmid-33214235",
+      "pmc-7678230"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if creatinine rises alongside elevated bilirubin or jaundice.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33214235/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678230/",
+    "evidenceQuote": "extreme elevations of bilirubin associated with elevated Cr.",
     "reviewed": false
   },
   {
@@ -3138,12 +3340,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -3163,12 +3367,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -3188,12 +3394,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Oral AAS again demonstrate unfavorable changes, consistently increasing LDL-cholesterol",
     "reviewed": false
   },
   {
@@ -3213,12 +3421,14 @@
       "minDays": 21,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -3238,12 +3448,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-15155420"
+      "pmid-15155420",
+      "pmc-8087567"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "evidenceQuote": "significantly reduced HDL-C and increased apo B levels",
     "reviewed": false
   },
   {
@@ -3263,13 +3475,15 @@
       "minDays": 42,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-15155420",
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -3289,12 +3503,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -3314,12 +3530,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -3339,12 +3557,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, LDL-cholesterol increased by 0.45 mmol/L compared with baseline",
     "reviewed": false
   },
   {
@@ -3364,12 +3584,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -3389,12 +3611,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-7795962"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "evidenceQuote": "elevated platelet count, platelet agonists reactivity, and platelet activation with subsequent enhanced platelet aggregation",
     "reviewed": false
   },
   {
@@ -3414,12 +3638,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "exogenously administered AAS will also exert negative feedback, thereby suppressing testicular testosterone production and spermatogenesis.",
     "reviewed": false
   },
   {
@@ -3441,10 +3667,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "doi-nass-2008"
+      "doi-nass-2008",
+      "pmc-13824577"
     ],
     "askDoctorIf": "Worth discussing with your clinician if HbA1c trends upward toward prediabetic or diabetic thresholds.",
-    "sourceUrl": "https://doi.org/10.7326/0003-4819-149-9-200811040-00003",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824577/",
+    "evidenceQuote": "a two-year trial that showed increases in fasting glucose and HbA1c, with decreased insulin sensitivity",
     "reviewed": false
   },
   {
@@ -3466,10 +3694,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "doi-nass-2008"
+      "doi-nass-2008",
+      "pmc-13824577"
     ],
     "askDoctorIf": "Worth discussing glycemic monitoring with your clinician if fasting glucose climbs above normal.",
-    "sourceUrl": "https://doi.org/10.7326/0003-4819-149-9-200811040-00003",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824577/",
+    "evidenceQuote": "a two-year trial that showed increases in fasting glucose and HbA1c, with decreased insulin sensitivity",
     "reviewed": false
   },
   {
@@ -3491,9 +3721,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "doi-nass-2008"
+      "doi-nass-2008",
+      "pmc-13812417"
     ],
-    "sourceUrl": "https://doi.org/10.7326/0003-4819-149-9-200811040-00003",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812417/",
+    "evidenceQuote": "significant elevation of IGF-1 maintained throughout treatment periods.",
     "reviewed": false
   },
   {
@@ -3515,10 +3747,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-15155420"
+      "pmid-15155420",
+      "pmc-8087567"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "evidenceQuote": "Nandrolone administration (200 mg/wk) for 6 months in ageing males undergoing haemodialysis resulted in significantly reduced HDL-C and increased apo B levels",
     "reviewed": false
   },
   {
@@ -3541,10 +3775,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-15155420",
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-nandrolone"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a586b484-1b46-40b9-9508-fd28002ad383",
+    "evidenceQuote": "Anabolic steroids have been reported to increase low-density lipoproteins and decrease high-density lipoproteins.",
     "reviewed": false
   },
   {
@@ -3566,10 +3802,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-nandrolone"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a586b484-1b46-40b9-9508-fd28002ad383",
+    "evidenceQuote": "Hemoglobin and hematocrit should be checked periodically for polycythemia in patients who are receiving high doses of anabolic steroids.",
     "reviewed": false
   },
   {
@@ -3591,10 +3829,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-nandrolone"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a586b484-1b46-40b9-9508-fd28002ad383",
+    "evidenceQuote": "Nandrolone decanoate is indicated for the management of the anemia of renal insufficiency and has been shown to increase hemoglobin and red cell mass.",
     "reviewed": false
   },
   {
@@ -3616,10 +3856,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-nandrolone"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a586b484-1b46-40b9-9508-fd28002ad383",
+    "evidenceQuote": "Anabolic steroids have been reported to increase low-density lipoproteins and decrease high-density lipoproteins.",
     "reviewed": false
   },
   {
@@ -3641,10 +3883,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -3664,12 +3908,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-7795962"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "evidenceQuote": "elevated platelet count, platelet agonists reactivity, and platelet activation with subsequent enhanced platelet aggregation",
     "reviewed": false
   },
   {
@@ -3691,10 +3937,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "exogenously administered AAS will also exert negative feedback, thereby suppressing testicular testosterone production and spermatogenesis.",
     "reviewed": false
   },
   {
@@ -3716,10 +3964,12 @@
     },
     "evidence": "A",
     "citationIds": [
-      "doi-diabetes-canada-2018"
+      "doi-diabetes-canada-2018",
+      "pmc-13256425"
     ],
     "askDoctorIf": "Worth confirming with your clinician whether a glucose result was evaluated against fasting or random/non-fasting cutoffs.",
-    "sourceUrl": "https://doi.org/10.1016/j.jcjd.2017.10.003",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256425/",
+    "evidenceQuote": "Glucose metabolism and alteration under postprandial hyperglycemia.",
     "reviewed": false
   },
   {
@@ -3741,10 +3991,12 @@
     },
     "evidence": "A",
     "citationIds": [
-      "pmid-27122601"
+      "pmid-27122601",
+      "pmc-8453457"
     ],
     "askDoctorIf": "Worth discussing a fasting lipid panel with your clinician if non-fasting triglycerides exceed 4.5–5.0 mmol/L.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27122601/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453457/",
+    "evidenceQuote": "the rise in triglycerides following a meal, or postprandial lipaemia",
     "reviewed": false
   },
   {
@@ -3770,6 +4022,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if vitamin B12 trends low after multi-year daily PPI use.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
+    "evidenceQuote": "Daily long-term use (e.g., longer than 3 years) may lead to malabsorption or a deficiency of cyanocobalamin.",
     "reviewed": false
   },
   {
@@ -3795,6 +4048,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician before interpreting an elevated chromogranin A result, as labeling notes PPI use can cause false-positive neuroendocrine tumor workups.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
+    "evidenceQuote": "Serum chromogranin A (CgA) levels increase secondary to PPI-induced decreases in gastric acidity.",
     "reviewed": false
   },
   {
@@ -3820,6 +4074,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if magnesium is low during extended PPI use, especially if also taking diuretics.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
+    "evidenceQuote": "have low magnesium levels, low calcium levels and low potassium levels in your blood",
     "reviewed": false
   },
   {
@@ -3845,6 +4100,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "Elevated alanine aminotransferase (ALT) was commonly reported in clinical trials in patients exposed to SARM",
     "reviewed": false
   },
   {
@@ -3866,10 +4122,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "doi-mohideen-2023"
+      "doi-mohideen-2023",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
-    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "The marked elevations in bilirubin levels relatively early on can be observed",
     "reviewed": false
   },
   {
@@ -3891,10 +4149,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12510846"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "evidenceQuote": "HDL cholesterol, sex hormone binding globulin (SHBG), and testosterone specifically in men, decreased.",
     "reviewed": false
   },
   {
@@ -3914,11 +4174,13 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12510846"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "evidenceQuote": "When SARMs suppress gonadotropin release, testosterone and estradiol levels fall",
     "reviewed": false
   },
   {
@@ -3940,10 +4202,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12510846"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "evidenceQuote": "HDL cholesterol, sex hormone binding globulin (SHBG), and testosterone specifically in men, decreased.",
     "reviewed": false
   },
   {
@@ -3963,7 +4227,7 @@
       "minDays": 14,
       "maxDays": 42
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-22459616"
     ],
@@ -3989,10 +4253,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "dailymed-oxandrolone"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b",
+    "evidenceQuote": "greater sensitivity to drug-induced fluid retention and transaminase elevations",
     "reviewed": false
   },
   {
@@ -4014,10 +4280,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "dailymed-oxandrolone"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b",
+    "evidenceQuote": "greater sensitivity to drug-induced fluid retention and transaminase elevations",
     "reviewed": false
   },
   {
@@ -4039,10 +4307,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "With such clinical presentations, elevated bilirubin values are also to be expected.",
     "reviewed": false
   },
   {
@@ -4062,12 +4332,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -4089,10 +4361,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-oxandrolone"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b",
+    "evidenceQuote": "Anabolic steroids have been reported to increase low-density lipoproteins and decrease high-density lipoproteins.",
     "reviewed": false
   },
   {
@@ -4114,10 +4388,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "dailymed-oxandrolone"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b",
+    "evidenceQuote": "Anabolic steroids have been reported to increase low-density lipoproteins and decrease high-density lipoproteins.",
     "reviewed": false
   },
   {
@@ -4139,10 +4415,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-oxandrolone"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f622616e-4c11-4149-bf00-5ea5ce97800b",
+    "evidenceQuote": "endogenous testosterone release is inhibited through inhibition of pituitary luteinizing hormone (LH).",
     "reviewed": false
   },
   {
@@ -4164,10 +4442,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -4189,10 +4469,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -4214,10 +4496,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-13563310"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13563310/",
+    "evidenceQuote": "severe conjugated hyperbilirubinaemia and pruritus with disproportionately modest aminotransferase elevation",
     "reviewed": false
   },
   {
@@ -4237,12 +4521,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -4264,10 +4550,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -4289,10 +4577,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above 0.52 L/L.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -4312,12 +4602,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Oral AAS again demonstrate unfavorable changes, consistently increasing LDL-cholesterol",
     "reviewed": false
   },
   {
@@ -4339,10 +4631,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -4362,12 +4656,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -4387,12 +4683,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -4414,10 +4712,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-30934130"
+      "pmid-30934130",
+      "pmc-7678230"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30934130/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678230/",
+    "evidenceQuote": "extreme elevations of bilirubin associated with elevated Cr.",
     "reviewed": false
   },
   {
@@ -4437,12 +4737,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -4462,12 +4764,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -4487,12 +4791,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Oral AAS again demonstrate unfavorable changes, consistently increasing LDL-cholesterol",
     "reviewed": false
   },
   {
@@ -4512,12 +4818,14 @@
       "minDays": 21,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -4543,6 +4851,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "Elevated alanine aminotransferase (ALT) was commonly reported in clinical trials in patients exposed to SARM",
     "reviewed": false
   },
   {
@@ -4564,10 +4873,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "doi-mohideen-2023"
+      "doi-mohideen-2023",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
-    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "The marked elevations in bilirubin levels relatively early on can be observed",
     "reviewed": false
   },
   {
@@ -4587,12 +4898,14 @@
       "minDays": 14,
       "maxDays": 56
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "dose-dependent, reversible reductions in HDL were observed in many of the clinical trials, regardless of the individual SARM.",
     "reviewed": false
   },
   {
@@ -4612,11 +4925,13 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12510846"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "evidenceQuote": "When SARMs suppress gonadotropin release, testosterone and estradiol levels fall",
     "reviewed": false
   },
   {
@@ -4636,12 +4951,14 @@
       "minDays": 21,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "A decrease in total testosterone levels in male patients was also observed in the studies that reported hormonal data.",
     "reviewed": false
   },
   {
@@ -4661,7 +4978,7 @@
       "minDays": 14,
       "maxDays": 42
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-22459616"
     ],
@@ -4691,6 +5008,7 @@
     ],
     "caveats": "Expected therapeutic glycemic effect; magnitude depends on baseline blood sugar and dose.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+    "evidenceQuote": "resulted in a statistically significant reduction in HbA1c compared with placebo",
     "reviewed": false
   },
   {
@@ -4717,6 +5035,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if elevated amylase is accompanied by severe abdominal pain.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+    "evidenceQuote": "patients exposed to OZEMPIC had a mean increase from baseline in amylase of 13% and lipase of 22%.",
     "reviewed": false
   },
   {
@@ -4743,6 +5062,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if blood glucose falls below 3.9 mmol/L, especially when combined with insulin or sulfonylureas.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+    "evidenceQuote": "Semaglutide lowers fasting and postprandial blood glucose and reduces body weight.",
     "reviewed": false
   },
   {
@@ -4764,9 +5084,11 @@
     },
     "evidence": "A",
     "citationIds": [
-      "dailymed-wegovy"
+      "dailymed-wegovy",
+      "pmc-12863099"
     ],
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863099/",
+    "evidenceQuote": "HDL-C increased by 2.7 mg/dL (9%)",
     "reviewed": false
   },
   {
@@ -4788,9 +5110,11 @@
     },
     "evidence": "A",
     "citationIds": [
-      "dailymed-wegovy"
+      "dailymed-wegovy",
+      "pmc-12250273"
     ],
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250273/",
+    "evidenceQuote": "This study demonstrated a significant reduction of LDL and non-HDL cholesterol levels",
     "reviewed": false
   },
   {
@@ -4817,6 +5141,7 @@
     ],
     "askDoctorIf": "Worth seeking prompt clinical assessment if elevated lipase occurs alongside persistent severe abdominal pain, nausea, or vomiting.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+    "evidenceQuote": "patients exposed to OZEMPIC had a mean increase from baseline in amylase of 13% and lipase of 22%.",
     "reviewed": false
   },
   {
@@ -4838,9 +5163,11 @@
     },
     "evidence": "A",
     "citationIds": [
-      "dailymed-wegovy"
+      "dailymed-wegovy",
+      "pmc-12863099"
     ],
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863099/",
+    "evidenceQuote": "triglycerides decreased by 6.7%",
     "reviewed": false
   },
   {
@@ -4862,9 +5189,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-25044085"
+      "pmid-25044085",
+      "pmc-12510335"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25044085/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510335/",
+    "evidenceQuote": "adverse events included one incident (3.13%) of mildly elevated blood estradiol",
     "reviewed": false
   },
   {
@@ -4886,9 +5215,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-25044085"
+      "pmid-25044085",
+      "pmc-12510335"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25044085/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510335/",
+    "evidenceQuote": "leading to increased LH and testosterone production, thereby restoring hormone levels",
     "reviewed": false
   },
   {
@@ -4910,9 +5241,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-25044085"
+      "pmid-25044085",
+      "pmc-12510335"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25044085/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510335/",
+    "evidenceQuote": "leading to increased LH and testosterone production, thereby restoring hormone levels",
     "reviewed": false
   },
   {
@@ -4934,10 +5267,12 @@
     },
     "evidence": "A",
     "citationIds": [
-      "pmid-24423981"
+      "pmid-24423981",
+      "pmc-6878334"
     ],
     "askDoctorIf": "Worth discussing HbA1c trends with your clinician during growth hormone exposure.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24423981/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6878334/",
+    "evidenceQuote": "After one year of therapy, a significant increase in HbA1c (p=0.0042) and insulin levels",
     "reviewed": false
   },
   {
@@ -4959,10 +5294,12 @@
     },
     "evidence": "A",
     "citationIds": [
-      "pmid-24423981"
+      "pmid-24423981",
+      "dailymed-genotropin"
     ],
     "askDoctorIf": "Worth discussing glucose monitoring with your clinician if fasting blood sugar trends upward.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24423981/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ffebf88b-d257-4542-9808-74d9b7167765",
+    "evidenceQuote": "Short-term overdosage could lead initially to hypoglycemia and subsequently to hyperglycemia.",
     "reviewed": false
   },
   {
@@ -4988,6 +5325,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if magnesium is flagged low on routine electrolyte panels.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+    "evidenceQuote": "In addition to causing hyperkalemia, ALDACTONE can cause hyponatremia, hypomagnesemia, hypocalcemia, hypochloremic alkalosis, and hyperglycemia.",
     "reviewed": false
   },
   {
@@ -5013,6 +5351,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if serum potassium rises above 5.0 mmol/L.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+    "evidenceQuote": "Because it increases serum potassium, ALDACTONE may be useful for treating edema when administration of other diuretics has caused hypokalemia.",
     "reviewed": false
   },
   {
@@ -5038,6 +5377,7 @@
     ],
     "askDoctorIf": "Worth discussing electrolyte trends with your clinician if sodium falls below the reference range.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+    "evidenceQuote": "In addition to causing hyperkalemia, ALDACTONE can cause hyponatremia, hypomagnesemia, hypocalcemia, hypochloremic alkalosis, and hyperglycemia.",
     "reviewed": false
   },
   {
@@ -5059,10 +5399,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -5084,10 +5426,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -5109,10 +5453,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "With such clinical presentations, elevated bilirubin values are also to be expected.",
     "reviewed": false
   },
   {
@@ -5132,12 +5478,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -5159,10 +5507,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -5184,10 +5534,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Oral AAS again demonstrate unfavorable changes, consistently increasing LDL-cholesterol",
     "reviewed": false
   },
   {
@@ -5209,10 +5561,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -5234,10 +5588,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-18057338"
+      "pmid-18057338",
+      "dailymed-tesamorelin"
     ],
     "askDoctorIf": "Worth discussing periodic IGF-1 monitoring with your clinician during tesamorelin therapy.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18057338/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+    "evidenceQuote": "EGRIFTA WR stimulates GH production and increases serum IGF-1, a growth factor.",
     "reviewed": false
   },
   {
@@ -5259,9 +5615,11 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-18057338"
+      "pmid-18057338",
+      "pmc-4601733"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18057338/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4601733/",
+    "evidenceQuote": "Tesamorelin has been shown to improve lipid profile by reducing triglyceride levels, without clinically meaningful changes in glucose parameters.",
     "reviewed": false
   },
   {
@@ -5283,10 +5641,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-15155420"
+      "pmid-15155420",
+      "pmc-8087567"
     ],
     "askDoctorIf": "Worth discussing ApoB and overall cardiovascular risk with your clinician if ApoB climbs above desirable targets.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "evidenceQuote": "significantly reduced HDL-C and increased apo B levels",
     "reviewed": false
   },
   {
@@ -5310,10 +5670,12 @@
     "citationIds": [
       "dailymed-androgel",
       "pmid-15155420",
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel and cardiovascular risk assessment with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "treatment of hypogonadal men with testosterone therapy reduces circulating HDL-cholesterol",
     "reviewed": false
   },
   {
@@ -5341,7 +5703,8 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above 0.52–0.54 L/L (52–54%), as clinical guidelines recommend periodic monitoring.",
-    "sourceUrl": "https://doi.org/10.1210/jc.2018-00229",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "evidenceQuote": "Hematocrit or hemoglobin increased",
     "reviewed": false
   },
   {
@@ -5369,7 +5732,8 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin rises above the upper reference limit during therapy.",
-    "sourceUrl": "https://doi.org/10.1210/jc.2018-00229",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "evidenceQuote": "Hematocrit or hemoglobin increased",
     "reviewed": false
   },
   {
@@ -5391,10 +5755,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-androgel"
     ],
     "askDoctorIf": "Worth discussing lipid monitoring with your clinician if LDL rises during therapy.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "evidenceQuote": "elevated cholesterol, elevated cholesterol/LDL ratio, elevated triglycerides, or elevated serum creatinine",
     "reviewed": false
   },
   {
@@ -5417,10 +5783,12 @@
     "evidence": "A",
     "citationIds": [
       "dailymed-depo-testosterone",
-      "pmid-33038020"
+      "pmid-33038020",
+      "dailymed-androgel"
     ],
     "askDoctorIf": "Worth discussing with your clinician if low LH appears unexpectedly or if fertility preservation is a goal.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfbb53d4-b868-4a28-8436-f9112eb01c39",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "evidenceQuote": "The levels of LH and FSH decreased with testosterone treatment.",
     "reviewed": false
   },
   {
@@ -5442,10 +5810,12 @@
     },
     "evidence": "B",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-7795962"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets climb above the reference range, especially alongside high hematocrit.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "evidenceQuote": "elevated platelet count, platelet agonists reactivity, and platelet activation with subsequent enhanced platelet aggregation",
     "reviewed": false
   },
   {
@@ -5472,6 +5842,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if PSA rises sharply (for example >1.4 µg/L within a year) or exceeds age-specific thresholds.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "evidenceQuote": "Lab test abnormal**, elevated PSA, electrolyte changes",
     "reviewed": false
   },
   {
@@ -5493,10 +5864,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-33869098"
+      "pmid-33869098",
+      "pmc-10370872"
     ],
     "askDoctorIf": "Worth seeking urgent medical care if low potassium occurs with muscle weakness or heart palpitations.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33869098/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10370872/",
+    "evidenceQuote": "causing a large intracellular potassium shift leading to hypokalemia, hyperpolarization, and eventually periodic paralysis",
     "reviewed": false
   },
   {
@@ -5521,6 +5894,7 @@
       "dailymed-mounjaro"
     ],
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+    "evidenceQuote": "treatment with MOUNJARO produced a statistically significant reduction from baseline in HbA1c compared to placebo.",
     "reviewed": false
   },
   {
@@ -5547,6 +5921,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if elevated amylase occurs with abdominal pain or persistent vomiting.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+    "evidenceQuote": "treatment with MOUNJARO resulted in mean increases from baseline in pancreatic amylase of 29% and lipase of 28%.",
     "reviewed": false
   },
   {
@@ -5572,6 +5947,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if blood sugar drops below 3.9 mmol/L, especially alongside insulin or sulfonylureas.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+    "evidenceQuote": "Tirzepatide lowers fasting and postprandial glucose concentration, decreases food intake, and reduces body weight",
     "reviewed": false
   },
   {
@@ -5593,9 +5969,11 @@
     },
     "evidence": "A",
     "citationIds": [
-      "dailymed-zepbound"
+      "dailymed-zepbound",
+      "pmc-12733150"
     ],
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12733150/",
+    "evidenceQuote": "reducing the level of total cholesterol, LDL, and TG and increasing the level of HDL",
     "reviewed": false
   },
   {
@@ -5617,9 +5995,11 @@
     },
     "evidence": "A",
     "citationIds": [
-      "dailymed-zepbound"
+      "dailymed-zepbound",
+      "pmc-12733150"
     ],
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12733150/",
+    "evidenceQuote": "reducing the level of total cholesterol, LDL, and TG and increasing the level of HDL",
     "reviewed": false
   },
   {
@@ -5646,6 +6026,7 @@
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if elevated lipase is accompanied by severe, persistent abdominal pain.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+    "evidenceQuote": "treatment with MOUNJARO resulted in mean increases from baseline in pancreatic amylase of 29% and lipase of 28%.",
     "reviewed": false
   },
   {
@@ -5667,9 +6048,11 @@
     },
     "evidence": "A",
     "citationIds": [
-      "dailymed-zepbound"
+      "dailymed-zepbound",
+      "pmc-12733150"
     ],
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12733150/",
+    "evidenceQuote": "reducing the level of total cholesterol, LDL, and TG and increasing the level of HDL",
     "reviewed": false
   },
   {
@@ -5689,12 +6072,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-15155420"
+      "pmid-15155420",
+      "pmc-8087567"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "evidenceQuote": "significantly reduced HDL-C and increased apo B levels",
     "reviewed": false
   },
   {
@@ -5714,13 +6099,15 @@
       "minDays": 42,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-15155420",
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -5740,12 +6127,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -5765,12 +6154,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -5790,12 +6181,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, LDL-cholesterol increased by 0.45 mmol/L compared with baseline",
     "reviewed": false
   },
   {
@@ -5815,12 +6208,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -5840,12 +6235,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-7795962"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "evidenceQuote": "elevated platelet count, platelet agonists reactivity, and platelet activation with subsequent enhanced platelet aggregation",
     "reviewed": false
   },
   {
@@ -5865,12 +6262,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "exogenously administered AAS will also exert negative feedback, thereby suppressing testicular testosterone production and spermatogenesis.",
     "reviewed": false
   },
   {
@@ -5890,12 +6289,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-15155420"
+      "pmid-15155420",
+      "pmc-8087567"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
+    "evidenceQuote": "significantly reduced HDL-C and increased apo B levels",
     "reviewed": false
   },
   {
@@ -5915,13 +6316,15 @@
       "minDays": 42,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-15155420",
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -5941,12 +6344,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -5966,12 +6371,14 @@
       "minDays": 30,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Erythrocytosis, or polycythemia, an increase in blood hematocrit or hemoglobin levels, is a common side effect of AAS use",
     "reviewed": false
   },
   {
@@ -5991,12 +6398,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, LDL-cholesterol increased by 0.45 mmol/L compared with baseline",
     "reviewed": false
   },
   {
@@ -6016,12 +6425,14 @@
       "minDays": 30,
       "maxDays": 180
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -6041,12 +6452,14 @@
       "minDays": 30,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-7795962"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795962/",
+    "evidenceQuote": "elevated platelet count, platelet agonists reactivity, and platelet activation with subsequent enhanced platelet aggregation",
     "reviewed": false
   },
   {
@@ -6074,7 +6487,8 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician whether cystatin C or a post-course repeat creatinine is helpful to distinguish tubular blockade from true kidney injury.",
     "caveats": "FDA labeling also notes that trimethoprim-sulfamethoxazole may cause ~10% positive analytical interference in Jaffé alkaline picrate creatinine assays, and true nephrotoxicity can occasionally occur.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35545234/",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62",
+    "evidenceQuote": "Renal failure, interstitial nephritis, BUN and serum creatinine elevation, renal insufficiency",
     "reviewed": false
   },
   {
@@ -6097,10 +6511,12 @@
     "evidence": "B",
     "citationIds": [
       "pmid-35545234",
-      "pmid-33832848"
+      "pmid-33832848",
+      "pmc-12786158"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether a cystatin C check or repeat lab after finishing the antibiotic course is warranted.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35545234/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12786158/",
+    "evidenceQuote": "likely due to tubular secretion inhibition, leading to underestimation of GFR by the creatinine-based equation.",
     "reviewed": false
   },
   {
@@ -6127,6 +6543,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if serum potassium rises above the reference range during treatment.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62",
+    "evidenceQuote": "induces a progressive but reversible increase of serum potassium concentrations in a substantial number of patients.",
     "reviewed": false
   },
   {
@@ -6146,12 +6563,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -6171,12 +6590,14 @@
       "minDays": 14,
       "maxDays": 60
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -6196,12 +6617,14 @@
       "minDays": 21,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "With such clinical presentations, elevated bilirubin values are also to be expected.",
     "reviewed": false
   },
   {
@@ -6221,12 +6644,14 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "relatively small elevations of blood aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactate dehydrogenase (LDH) and gamma-glutamyl transpeptidase (GGT)",
     "reviewed": false
   },
   {
@@ -6246,12 +6671,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "In the HAARLEM study, HDL-cholesterol decreased by 0.4 mmol/L during use",
     "reviewed": false
   },
   {
@@ -6271,12 +6698,14 @@
       "minDays": 28,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-29521706"
+      "pmid-29521706",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "Oral AAS again demonstrate unfavorable changes, consistently increasing LDL-cholesterol",
     "reviewed": false
   },
   {
@@ -6296,12 +6725,14 @@
       "minDays": 21,
       "maxDays": 120
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-33038020"
+      "pmid-33038020",
+      "pmc-9837614"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837614/",
+    "evidenceQuote": "only partially suppresses LH (-66.7%) and FSH (-62.5%)",
     "reviewed": false
   },
   {
@@ -6323,11 +6754,13 @@
     },
     "evidence": "C",
     "citationIds": [
-      "livertox-turmeric"
+      "livertox-turmeric",
+      "pmc-13312837"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if liver enzymes rise while taking turmeric or curcumin supplements.",
     "caveats": "Reported with concentrated dietary supplements rather than culinary turmeric spice.",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548561/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13312837/",
+    "evidenceQuote": "elevated liver enzymes, with ALT and AST often exceeding 1000 U/L.",
     "reviewed": false
   },
   {
@@ -6349,10 +6782,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "livertox-turmeric"
+      "livertox-turmeric",
+      "pmc-13312837"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if AST and ALT are elevated during turmeric supplement use.",
-    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548561/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13312837/",
+    "evidenceQuote": "elevated liver enzymes, with ALT and AST often exceeding 1000 U/L.",
     "reviewed": false
   },
   {
@@ -6407,11 +6842,13 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-34307844"
+      "pmid-34307844",
+      "pmc-8282517"
     ],
     "askDoctorIf": "Worth alerting clinicians whenever high-dose or IV vitamin C is used so venous laboratory hexokinase glucose assays are used instead of fingerstick meters.",
     "caveats": "Standard central-lab venous hexokinase glucose assays are generally unaffected; the main risk is with high-dose IV administration and bedside glucometers.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34307844/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8282517/",
+    "evidenceQuote": "pseudohyperglycemia diagnosed and treated as diabetic ketoacidosis (DKA), due to interference of high dose intravenous (IV) vitamin C with POC blood glucose",
     "reviewed": false
   },
   {
@@ -6436,10 +6873,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-16259800"
+      "pmid-16259800",
+      "pmc-13406413"
     ],
     "askDoctorIf": "Worth discussing with your clinician if serum uric acid appears unusually low during high-dose vitamin C supplementation or infusions.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16259800/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406413/",
+    "evidenceQuote": "Unsaturated bonds of vitamin C reduce the intermediate product of hydrogen peroxide, which results in a decrease in the measured UA concentration",
     "reviewed": false
   },
   {
@@ -6465,6 +6904,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "Elevated alanine aminotransferase (ALT) was commonly reported in clinical trials in patients exposed to SARM",
     "reviewed": false
   },
   {
@@ -6486,10 +6926,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "doi-mohideen-2023"
+      "doi-mohideen-2023",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
-    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "The marked elevations in bilirubin levels relatively early on can be observed",
     "reviewed": false
   },
   {
@@ -6509,12 +6951,14 @@
       "minDays": 14,
       "maxDays": 56
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "dose-dependent, reversible reductions in HDL were observed in many of the clinical trials, regardless of the individual SARM.",
     "reviewed": false
   },
   {
@@ -6534,11 +6978,13 @@
       "minDays": 14,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12510846"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510846/",
+    "evidenceQuote": "When SARMs suppress gonadotropin release, testosterone and estradiol levels fall",
     "reviewed": false
   },
   {
@@ -6558,12 +7004,14 @@
       "minDays": 21,
       "maxDays": 90
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "evidenceQuote": "A decrease in total testosterone levels in male patients was also observed in the studies that reported hormonal data.",
     "reviewed": false
   },
   {
@@ -6583,7 +7031,7 @@
       "minDays": 14,
       "maxDays": 42
     },
-    "evidence": "B",
+    "evidence": "C",
     "citationIds": [
       "pmid-22459616"
     ],
