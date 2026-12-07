@@ -21,6 +21,20 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-actemra",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e5365ff-cb2a-4b16-b2c7-e35c6bf2de13",
+    "title": "DailyMed: Actemra (tocilizumab) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-acyclovir",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0e41bf9-e141-404e-9952-aeeb705958b4",
+    "title": "DailyMed: Acyclovir Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-albuterol",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bdda27b-e123-4f33-87e2-63f33b2b061e",
     "title": "DailyMed: ProAir HFA (albuterol sulfate) Inhalation Aerosol Prescribing Information",
@@ -59,6 +73,20 @@
     "id": "dailymed-amlodipine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f74ed2b-4712-4026-ac2c-9239a211dde3",
     "title": "DailyMed: Amlodipine Besylate Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-amoxicillin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2772a745-1276-405b-b229-95edf5534b2a",
+    "title": "DailyMed: Amoxicillin Capsules (amoxicillin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-amoxicillin-clavulanate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=52ab3500-d088-4693-acea-9b83c0843f66",
+    "title": "DailyMed: Amoxicillin and Clavulanate Potassium Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -103,6 +131,27 @@
     "title": "DailyMed: Lipitor (atorvastatin calcium) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-axycis",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93edf309-993c-48ec-be90-27d89c86b62b",
+    "title": "DailyMed: Axycis (cisplatin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-azathioprine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4d62b6e4-a9d4-4818-e063-6394a90aa208",
+    "title": "DailyMed: Imuran (azathioprine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-azithromycin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12e39d3d-de16-4735-8897-cbf82148a3f5",
+    "title": "DailyMed: Azithromycin Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-baclofen",
@@ -196,6 +245,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-casodex",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfee4fe7-8478-4a3e-925d-00be3cd0ab67",
+    "title": "DailyMed: Casodex (bicalutamide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-ceftriaxone",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
     "title": "DailyMed: Ceftriaxone Sodium for Injection Prescribing Information",
@@ -206,6 +262,20 @@
     "id": "dailymed-celecoxib",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d6675e4-5859-4be2-8037-a20ce9f707aa",
     "title": "DailyMed: Celebrex (celecoxib) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-cellcept",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37241e87-4af4-4dc3-a1aa-ea6f20d8dc40",
+    "title": "DailyMed: CellCept (mycophenolate mofetil) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-cephalexin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88a744d8-a95e-4c63-8b25-52f5039b6ba1",
+    "title": "DailyMed: Cephalexin Capsules Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -231,9 +301,23 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-ciprofloxacin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2491e6a9-3415-43b9-b31b-67331f52806a",
+    "title": "DailyMed: Ciprofloxacin Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-citalopram",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177",
     "title": "DailyMed: Celexa (citalopram) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-clarithromycin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1cb8a78a-0f07-49e8-a23e-a77628006209",
+    "title": "DailyMed: Clarithromycin Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -276,6 +360,13 @@
     "id": "dailymed-cyclobenzaprine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6018b6e9-938d-4fc9-86d7-1fd1d7bfcc58",
     "title": "DailyMed: Cyclobenzaprine Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-cyclophosphamide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b75d72ab-861c-4463-884b-d499d306bbd2",
+    "title": "DailyMed: Cyclophosphamide Capsules Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -343,6 +434,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-dolutegravir",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922",
+    "title": "DailyMed: Tivicay (dolutegravir) Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-donepezil",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975",
     "title": "DailyMed: Aricept (donepezil) Prescribing Information",
@@ -357,6 +455,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-doxycycline",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe8dd6d2-46b6-4987-8441-1b5a16b15bb4",
+    "title": "DailyMed: Doxycycline Capsules Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-dulaglutide",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=463050bd-2b1c-40f5-b3c3-0a04bb433309",
     "title": "DailyMed: Trulicity (dulaglutide) Prescribing Information",
@@ -367,6 +472,20 @@
     "id": "dailymed-duloxetine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00acd9e9-b26a-4626-949e-112ecd2f27e6",
     "title": "DailyMed: Cymbalta (duloxetine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-dupixent",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780",
+    "title": "DailyMed: Dupixent (dupilumab) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-efavirenz",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04b5c345-c446-43a4-83f0-509bc287e10b",
+    "title": "DailyMed: Sustiva (efavirenz) Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -388,6 +507,20 @@
     "id": "dailymed-enalapril",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebd2a62d-a704-4f8a-a104-749a5296502f",
     "title": "DailyMed: Enalapril Maleate Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-enbrel",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f",
+    "title": "DailyMed: Enbrel (etanercept) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-epidiolex",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bf27097-4870-43fb-94f0-f3d0871d1eec",
+    "title": "DailyMed: Epidiolex (cannabidiol) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -455,6 +588,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-fluconazole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91adb548-9875-47e9-8054-578ed8c7572e",
+    "title": "DailyMed: Fluconazole Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-fludrocortisone",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=933e28ef-05e8-419e-a786-21eab67f33a2",
     "title": "DailyMed: Fludrocortisone Acetate Tablets Prescribing Information",
@@ -511,6 +651,20 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-gentamicin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84f6eb1c-a287-489a-8c3e-aa5954cf1992",
+    "title": "DailyMed: Gentamicin Sulfate Injection Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-gleevec",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b",
+    "title": "DailyMed: Gleevec (imatinib mesylate) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-glimepiride",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b74fbac-9e04-4927-9981-1e3dace89c6d",
     "title": "DailyMed: Glimepiride Tablets Prescribing Information",
@@ -553,6 +707,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-humira",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=608d4f0d-b19f-46d3-749a-7159aa5f933d",
+    "title": "DailyMed: Humira (adalimumab) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-hydralazine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7f9bd0-6c0a-4521-b77a-3582faa96874",
     "title": "DailyMed: Hydralazine Hydrochloride Tablets Prescribing Information",
@@ -570,6 +731,13 @@
     "id": "dailymed-hydrocortisone",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5bb0854-a477-4e59-914b-eeeaef92a596",
     "title": "DailyMed: Solu-Cortef (hydrocortisone sodium succinate) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-hydroxychloroquine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96f613f3-bc73-45e9-8327-cabb54a40c0f",
+    "title": "DailyMed: Hydroxychloroquine Sulfate Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -602,6 +770,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-injectafer",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=517b4a19-45b3-4286-9f6a-ced4e10447de",
+    "title": "DailyMed: Injectafer (ferric carboxymaltose) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-iohexol",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff9456ef-c45a-450d-9004-a684af2bcc59",
     "title": "DailyMed: Omnipaque (iohexol) Injection Prescribing Information",
@@ -616,11 +791,32 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-isoniazid",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=312cd403-b211-64ef-e063-6394a90aab88",
+    "title": "DailyMed: Isoniazid Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-isotretinoin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "title": "DailyMed: Accutane (isotretinoin) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-itraconazole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ab38a8a-3708-4b97-9f7f-8e554a15348d",
+    "title": "DailyMed: Itraconazole Capsules Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-ivermectin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd",
+    "title": "DailyMed: Stromectol (ivermectin) Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-jantoven",
@@ -630,9 +826,23 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-ketoconazole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d598696-c6f3-4b7c-ad73-949d2089df35",
+    "title": "DailyMed: Ketoconazole Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-ketorolac",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eda4b884-527c-42d3-971b-4d1678e5adbf",
     "title": "DailyMed: Ketorolac Tromethamine Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-keytruda",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+    "title": "DailyMed: Keytruda (pembrolizumab) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -672,6 +882,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-leflunomide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=320f63f2-fac3-4aee-aff8-85724e00ef52",
+    "title": "DailyMed: Arava (leflunomide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-leqvio",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44",
     "title": "DailyMed: Leqvio (inclisiran) Prescribing Information",
@@ -693,6 +910,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-levofloxacin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5",
+    "title": "DailyMed: Levofloxacin Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-levonest",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
     "title": "DailyMed: Levonest (levonorgestrel and ethinyl estradiol) Prescribing Information",
@@ -710,6 +934,13 @@
     "id": "dailymed-linagliptin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe327e8-f6ab-41e5-bdef-d520118cd83a",
     "title": "DailyMed: Tradjenta (linagliptin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-linezolid",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e0d868d-f419-47e8-a3bc-41ececac468b",
+    "title": "DailyMed: Linezolid Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -749,9 +980,23 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-lovaza",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75",
+    "title": "DailyMed: Lovaza (omega-3-acid ethyl esters) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-lovenox",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59",
     "title": "DailyMed: Lovenox (enoxaparin sodium) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-lupron-depot",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc8f94e-7330-4465-05ad-16d64493a5dd",
+    "title": "DailyMed: Lupron Depot (leuprolide acetate) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -777,6 +1022,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-mercaptopurine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4bae5ffb-a535-3fa0-e063-6294a90aa90a",
+    "title": "DailyMed: Mercaptopurine Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-metformin",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be023bca-511e-4801-bd2b-e30dd1408772",
     "title": "DailyMed: Metformin Hydrochloride Tablets Prescribing Information",
@@ -794,6 +1046,13 @@
     "id": "dailymed-methimazole",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f69edfa9-0efb-4fe8-aeab-50f7baeebb6a",
     "title": "DailyMed: Methimazole Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-methotrexate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e942f8db-510f-44d6-acb5-b822196f5e8c",
+    "title": "DailyMed: Trexall (methotrexate) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -819,6 +1078,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-minocycline",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9013ca48-15f2-43cd-a51d-91cf65c72a7c",
+    "title": "DailyMed: Minocycline Hydrochloride Capsules Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-mirtazapine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887",
     "title": "DailyMed: Remeron (mirtazapine) Prescribing Information",
@@ -838,6 +1104,13 @@
     "title": "DailyMed: Mounjaro (tirzepatide) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-moxifloxacin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=815d71cf-02de-4190-9bd1-3fdc67ef0f06",
+    "title": "DailyMed: Moxifloxacin Hydrochloride Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-multaq",
@@ -868,6 +1141,20 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-neoral",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94461af3-11f1-4670-95d4-2965b9538ae3",
+    "title": "DailyMed: Neoral (cyclosporine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-neupogen",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97cc73cc-b5b7-458a-a933-77b00523e193",
+    "title": "DailyMed: Neupogen (filgrastim) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-nexletol",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88d06d89-a3da-40b4-b273-8f4f7d56c4c9",
     "title": "DailyMed: Nexletol (bempedoic acid) Prescribing Information",
@@ -889,6 +1176,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-nirmatrelvir-ritonavir",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a99d6d6-fd9e-45bb-b1bf-48c7f761232a",
+    "title": "DailyMed: Paxlovid (nirmatrelvir and ritonavir) Kit Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-olanzapine",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b418946a-1ab4-4d89-a012-d94fc361a3c4",
     "title": "DailyMed: Zyprexa (olanzapine) Prescribing Information",
@@ -903,6 +1197,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-olumiant",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf",
+    "title": "DailyMed: Olumiant (baricitinib) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-omeprazole",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
     "title": "DailyMed: Prilosec (omeprazole magnesium) Prescribing Information",
@@ -913,6 +1214,13 @@
     "id": "dailymed-ondansetron",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dafe875e-391f-47a2-97b7-89840a760e44",
     "title": "DailyMed: Ondansetron Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-opdivo",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+    "title": "DailyMed: Opdivo (nivolumab) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -987,6 +1295,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-pegasys",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916",
+    "title": "DailyMed: Pegasys (peginterferon alfa-2a) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-perindopril",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
     "title": "DailyMed: Perindopril Erbumine Tablets Prescribing Information",
@@ -1011,6 +1326,13 @@
     "id": "dailymed-pioglitazone",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c",
     "title": "DailyMed: Actos (pioglitazone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-potassium-chloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9d68a40-75e3-4c5c-b5d7-1d6160527fa7",
+    "title": "DailyMed: Potassium Chloride Extended-Release Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -1078,6 +1400,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-prograf",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f667de1-9dfa-4bd6-8ba0-15ee2d78873b",
+    "title": "DailyMed: Prograf (tacrolimus) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-propranolol",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=554c7446-8407-460e-b157-f860c5afbf12",
     "title": "DailyMed: Propranolol Hydrochloride Tablets Prescribing Information",
@@ -1097,6 +1426,13 @@
     "title": "DailyMed: Proscar (finasteride) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-pyrazinamide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=262d8829-728c-48db-b89b-88d13b87e684",
+    "title": "DailyMed: Pyrazinamide Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
   },
   {
     "id": "dailymed-quetiapine",
@@ -1127,9 +1463,30 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-remicade",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257",
+    "title": "DailyMed: Remicade (infliximab) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-repatha",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e",
     "title": "DailyMed: Repatha (evolocumab) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-revlimid",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be",
+    "title": "DailyMed: Revlimid (lenalidomide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-rifampin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50f706f9-5003-4e15-bece-85b6213b1f5c",
+    "title": "DailyMed: Rifampin Capsules Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -1141,9 +1498,30 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-rinvoq",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095",
+    "title": "DailyMed: Rinvoq (upadacitinib) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-risperidone",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0",
     "title": "DailyMed: Risperdal (risperidone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-ritonavir",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2f8c6ba-5e06-4b03-8ca5-b4fd7e5a8925",
+    "title": "DailyMed: Ritonavir Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-rituxan",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b172773b-3905-4a1c-ad95-bab4b6126563",
+    "title": "DailyMed: Rituxan (rituximab) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -1179,6 +1557,13 @@
     "id": "dailymed-sevelamer",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c13532a7-4c56-4084-839d-3dcfd4dc30f8",
     "title": "DailyMed: Sevelamer Hydrochloride Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-sirolimus",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bef7d8f-524b-4218-8fef-6c3f3628d33e",
+    "title": "DailyMed: Sirolimus Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -1228,6 +1613,27 @@
     "id": "dailymed-telmisartan",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd2b0604-f887-40d9-9109-dafcc9987e4e",
     "title": "DailyMed: Telmisartan Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-tenofovir-alafenamide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06f66e98-e6ee-4538-9506-6c1282cc14c1",
+    "title": "DailyMed: Descovy (emtricitabine and tenofovir alafenamide) Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-tenofovir-disoproxil",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a75c6be8-3719-4bb3-8a9e-06e5254d2a82",
+    "title": "DailyMed: Tenofovir Disoproxil Fumarate Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-terbinafine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2df111dc-ecac-4161-9e22-38436eb37c1f",
+    "title": "DailyMed: Terbinafine Hydrochloride Tablets Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -1323,6 +1729,13 @@
     "accessed": "2026-12-07"
   },
   {
+    "id": "dailymed-venofer",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=626dc9e5-c6b4-4f9c-9bf4-774fd3ae619a",
+    "title": "DailyMed: Venofer (iron sucrose) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-verapamil",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c",
     "title": "DailyMed: Verapamil Hydrochloride Tablets Prescribing Information",
@@ -1337,6 +1750,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "dailymed-voriconazole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce3ef5cf-3087-4d92-9d94-9eb8287228db",
+    "title": "DailyMed: Vfend (voriconazole) Tablets and Injection Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "dailymed-wegovy",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
     "title": "DailyMed: Wegovy (semaglutide) Prescribing Information",
@@ -1347,6 +1767,27 @@
     "id": "dailymed-xarelto",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610",
     "title": "DailyMed: Xarelto (rivaroxaban) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-xeljanz",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68e3d6b2-7838-4d2d-a417-09d919b43e13",
+    "title": "DailyMed: Xeljanz (tofacitinib) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-xeloda",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5",
+    "title": "DailyMed: Xeloda (capecitabine) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-xtandi",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf",
+    "title": "DailyMed: Xtandi (enzalutamide) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -1396,6 +1837,13 @@
     "id": "dailymed-zonisamide",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb",
     "title": "DailyMed: Zonegran (zonisamide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "dailymed-zytiga",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e338e89-3cf2-48eb-b6e2-a06c608c6513",
+    "title": "DailyMed: Zytiga (abiraterone acetate) Prescribing Information",
     "sourceType": "label",
     "accessed": "2026-12-07"
   },
@@ -1463,6 +1911,20 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-10195747",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10195747/",
+    "title": "Zittermann A, et al. Long-term supplementation with 3200 to 4000 IU of vitamin D daily and adverse events: a systematic review and meta-analysis of randomized controlled trials. Eur J Nutr. 2023.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-10253418",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10253418/",
+    "title": "Belkin, et al. Impact of Heated Tobacco Products, E-Cigarettes, and Cigarettes on Inflammation and Endothelial Dysfunction. International Journal of Molecular Sciences. 2023.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-10299204",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299204/",
     "title": "Rukstela A, et al. Bodybuilding Coaching Strategies Meet Evidence-Based Recommendations: A Qualitative Approach. J Funct Morphol Kinesiol. 2023.",
@@ -1484,11 +1946,95 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-10537880",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10537880/",
+    "title": "Rupprecht M, et al. Meta-Analysis of European Clinical Trials Characterizing the Healthy-Adult Serum 25-hydroxyvitamin D Response to Vitamin D Supplementation. Nutrients. 2023.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-10784204",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10784204/",
+    "title": "McAlpine, et al. Impact of potassium test sample rejections on routine laboratory service, South Africa. African Journal of Laboratory Medicine. 2023.",
+    "sourceType": "other",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-10851571",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10851571/",
+    "title": "Chuah, et al. Interaction of genetic variation at ADH1B and MLXIPL with alcohol consumption for elevated serum urate level and gout among people of European ethnicity. Arthritis Research & Therapy. 2024.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-10908013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10908013/",
+    "title": "Nie Q, et al. The clinical efficacy and safety of berberine in the treatment of non-alcoholic fatty liver disease: a meta-analysis and systematic review. J Transl Med. 2024.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-10920057",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10920057/",
+    "title": "Schubert, et al. Prior acute exercise restores postprandial fat oxidation in active cannabis users. Physiological Reports. 2024.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-10951571",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10951571/",
+    "title": "Huwiler VV, et al. Selenium Supplementation in Patients with Hashimoto Thyroiditis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials. Thyroid. 2024.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-11217721",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11217721/",
     "title": "Fadhil EB, et al. Impact of coenzyme Q10 as an adjuvant therapy to letrozole on spermiogram results and sex hormone levels in Iraqi men with infertility; randomized open label comparative study. F1000Res. 2024.",
     "sourceType": "rct",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-11384946",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384946/",
+    "title": "Hengist, et al. Ketogenic diet but not free-sugar restriction alters glucose tolerance, lipid metabolism, peripheral tissue phenotype, and gut microbiome: RCT. Cell Reports Medicine. 2024.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-11453282",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11453282/",
+    "title": "Bhat, et al. The Paradox of Hyperkalaemia: When Treatment Isn't the Answer. Cureus. 2024.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-11478079",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11478079/",
+    "title": "Gür M, et al. Determining the Levels of Cortisol, Testosterone, Lactic Acid and Anaerobic Performance in Athletes Using Various Forms of Coffee. Nutrients. 2024.",
+    "sourceType": "other",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-11547873",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547873/",
+    "title": "Wu T, et al. Effects of Licorice Functional Components Intakes on Blood Pressure: A Systematic Review with Meta-Analysis and NETWORK Toxicology. Nutrients. 2024.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-11609243",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11609243/",
+    "title": "Mohammed, et al. The impact of methamphetamine on liver injury in Iraqi male addicts. Toxicology Reports. 2024.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-11617981",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617981/",
+    "title": "Wang J, et al. Effects of administering berberine alone or in combination on type 2 diabetes mellitus: a systematic review and meta-analysis. Front Pharmacol. 2024.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-11772678",
@@ -1561,6 +2107,20 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-12636546",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12636546/",
+    "title": "van Breemen RB, et al. Hepatotoxicity of dietary supplements containing Garcinia gummi-gutta (L.) N. Robson. Pharm Biol. 2025.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-12681887",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12681887/",
+    "title": "Aguree, et al. Cyclical fluctuations of iron biomarkers in women: Diagnostic implications for iron deficiency. Practical Laboratory Medicine. 2025.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-12733150",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12733150/",
     "title": "Rzepiński Ł, et al. Beyond Diabetes: The Vasculoprotective Effects and Anti-Atherosclerotic Potential of Tirzepatide. Int J Mol Sci. 2025.",
@@ -1575,11 +2135,25 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-12787795",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787795/",
+    "title": "Mohammadi S, et al. Comprehensive Effects of Melatonin Supplementation on Cardiometabolic Risk Factors: A Systematic Review and Dose-Response Meta-Analysis. Nutrients. 2025.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-12863099",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863099/",
     "title": "Tilici D, et al. Modulation of metabolic syndrome components by oral semaglutide in hypothyroid-T2DM patients: a retrospective analysis. J Med Life. 2025.",
     "sourceType": "cohort",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12883194",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12883194/",
+    "title": "Adiat, et al. Cocaine-Induced Rhabdomyolysis With Acute Kidney Injury in the Absence of Serotonin Syndrome: A Case Report. Cureus. 2026.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-12986965",
@@ -1589,11 +2163,25 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-12994800",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994800/",
+    "title": "Kawamata, et al. Characteristics of transferrin saturation and anemia-related biomarkers in patients with uterine adenomyosis. PLOS One. 2026.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-13015224",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015224/",
     "title": "Islam AW, et al. Electrocardiogram abnormalities in patients with acne undergoing isotretinoin therapy: a focused review. An Bras Dermatol. 2026.",
     "sourceType": "review",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13244071",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13244071/",
+    "title": "Alghofaili, et al. Comparative Effects of Cigarette and Hookah Smoking on Oral Microbiota Composition and Blood Indices in Young Adult Males. FASEB BioAdvances. 2026.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-13256425",
@@ -1610,11 +2198,39 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-13330923",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13330923/",
+    "title": "Davis, et al. Microbiome-derived cancer: the catabolism of bilirubin to urobilin in the liver–gut axis and its consequences. Gastroenterology Report. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-13350060",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13350060/",
+    "title": "Li, et al. Excessive erythrocytosis and the hypertensive phenotype at high altitude: emerging evidence and unresolved questions. Frontiers in Cardiovascular Medicine. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-13406413",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406413/",
     "title": "Jin Y, et al. IgM-C4d Complex Causes the Inaccurate Measurement of Serum Uric Acid Levels via the Uricase Method. Curr Issues Mol Biol. 2026.",
     "sourceType": "other",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13429751",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13429751/",
+    "title": "Qiao, et al. High-altitude exposure and ischemic stroke: pathophysiological mechanisms and current perspectives. Frontiers in Neurology. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-13434783",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13434783/",
+    "title": "Pikó, et al. Dose‑dependent association of smoking exposure with HDL subfraction cholesterol content. Scientific Reports. 2026.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-13563310",
@@ -1638,6 +2254,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-13609769",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609769/",
+    "title": "Dobrijević, et al. When Hemolysis Misleads: Implications for the Clinical Interpretation of Enzyme Activities in Pediatric Samples. Medicina. 2026.",
+    "sourceType": "other",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-13685495",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685495/",
     "title": "Chirchir C, et al. Beware the Muscle: Silent Exercise-Induced Aminotransferase Elevation as a Diagnostic Pitfall in Hepatology and Pretreatment Screening. Case Rep Gastrointest Med. 2026.",
@@ -1645,11 +2268,32 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-13744750",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744750/",
+    "title": "Gupta, et al. Time-Dependent Analysis of Blood Glucose Stability in Sodium Fluoride Versus Plain Blood Collection Tubes. Cureus. 2026.",
+    "sourceType": "other",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-13765275",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13765275/",
+    "title": "Lee HY, et al. Silymarin-Based Therapies in Chronic Liver Disease: A Systematic Review of Biochemical, Cardiometabolic, Steatosis, and Fibrosis-Related Outcomes. Nutrients. 2026.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-13768353",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13768353/",
     "title": "de Souza Almeida A, et al. Impact of creatine supplementation on kidney health: a systematic review and meta-analysis. Int Urol Nephrol. 2026.",
     "sourceType": "meta-analysis",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13801618",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13801618/",
+    "title": "Nishikawa, et al. Alcohol-Related Health Disorders: A Narrative Review. Clinics and Practice. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-13812417",
@@ -1666,11 +2310,81 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-13830986",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830986/",
+    "title": "Seike, et al. Genetic modulation of ALT leads to underestimation of liver injury in male ALDH2⁎2 drinkers. JHEP Reports. 2027.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-2814377",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2814377/",
+    "title": "Guzman G, et al. Liver Injury with Features Mimicking Autoimmune Hepatitis following the Use of Black Cohosh. Case Rep Med. 2009.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-3033340",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033340/",
+    "title": "Favrat B, et al. Oral vitamin B12 for patients suspected of subtle cobalamin deficiency: a multicentre pragmatic randomised controlled trial. BMC Fam Pract. 2011.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-3156603",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156603/",
+    "title": "Weiss EP, et al. Dehydroepiandrosterone (DHEA) replacement decreases insulin resistance and lowers inflammatory cytokines in aging humans. Aging (Albany NY). 2011.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-3568739",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568739/",
     "title": "Kibirige D, et al. Spectrum of lithium induced thyroid abnormalities: a current perspective. Thyroid Res. 2013.",
     "sourceType": "review",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-3708334",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3708334/",
+    "title": "Zappacosta B, et al. Homocysteine Lowering by Folate-Rich Diet or Pharmacological Supplementations in Subjects with Moderate Hyperhomocysteinemia. Nutrients. 2013.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-3726474",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726474/",
+    "title": "Verhoeven V, et al. Red yeast rice lowers cholesterol in physicians - a double blind, placebo controlled randomized trial. BMC Complement Altern Med. 2013.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-3751442",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3751442/",
+    "title": "Nasr, et al. Neonatal infections in Saudi Arabia: association with C-reactive protein, CRP -286 (C>T>A) gene polymorphism and IgG antibodies. BMC Immunology. 2013.",
+    "sourceType": "other",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-3875933",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3875933/",
+    "title": "Patel AM, et al. Calcium-alkali syndrome in the modern era. Nutrients. 2013.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-4046034",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046034/",
+    "title": "Toxqui, et al. A simple and feasible questionnaire to estimate menstrual blood loss: relationship with hematological and gynecological parameters in young women. BMC Women's Health. 2014.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-4578949",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4578949/",
+    "title": "Darton, et al. Rapidly Escalating Hepcidin and Associated Serum Iron Starvation Are Features of the Acute Response to Typhoid Infection in Humans. PLoS Neglected Tropical Diseases. 2015.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-4601733",
@@ -1680,6 +2394,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-4849036",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4849036/",
+    "title": "Pantano F, et al. Hepatotoxicity Induced by “the 3Ks”: Kava, Kratom and Khat. Int J Mol Sci. 2016.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-4870856",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870856/",
     "title": "Gibb FW, et al. Aromatase Inhibition Reduces Insulin Sensitivity in Healthy Men. J Clin Endocrinol Metab. 2016.",
@@ -1687,11 +2408,32 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-5639581",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5639581/",
+    "title": "Prasad, et al. Unhealthy smokers: scopes for prophylactic intervention and clinical treatment. BMC Neuroscience. 2017.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-5965169",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965169/",
     "title": "Griswold MK, et al. Unsuspected Clenbuterol Toxicity in a Patient Using Intramuscular Testosterone. Clin Pract Cases Emerg Med. 2017.",
     "sourceType": "case-report",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-6314618",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314618/",
+    "title": "Wilhelmi de Toledo, et al. Safety, health improvement and well-being during a 4 to 21-day fasting period in an observational study including 1422 subjects. PLoS ONE. 2019.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-6350132",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6350132/",
+    "title": "Osborne CS, et al. Drug-Induced Liver Injury Caused by Kratom Use as an Alternative Pain Treatment Amid an Ongoing Opioid Epidemic. J Investig Med High Impact Case Rep. 2019.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-6834327",
@@ -1715,11 +2457,32 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-7289408",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7289408/",
+    "title": "Leong Bin Abdullah MFI, et al. Lipid profile of regular kratom (Mitragyna speciosa Korth.) users in the community setting. PLoS One. 2020.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-7306146",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7306146/",
+    "title": "Khodja, et al. Ethanol-mediated upregulation of APOA1 gene expression in HepG2 cells is independent of de novo lipid biosynthesis. Lipids in Health and Disease. 2020.",
+    "sourceType": "other",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-7449611",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7449611/",
     "title": "Zameer R, et al. Effectiveness, Safety, and Patient Satisfaction of Liraglutide in Type 2 Diabetic Patients. Cureus. 2020.",
     "sourceType": "cohort",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7503477",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503477/",
+    "title": "Kaleta-Duss, et al. Myocardial Injury and Overload among Amateur Marathoners as Indicated by Changes in Concentrations of Cardiovascular Biomarkers. International Journal of Environmental Research and Public Health. 2020.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-7663738",
@@ -1734,6 +2497,13 @@
     "title": "Abeles RD, et al. Androgenic anabolic steroid-induced liver injury: two case reports assessed for causality by the updated Roussel Uclaf Causality Assessment Method (RUCAM) score and a comprehensive review of the literature. BMJ Open Gastroenterol. 2020.",
     "sourceType": "review",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-7697291",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7697291/",
+    "title": "Aakre I, et al. Iodine Status and Thyroid Function in a Group of Seaweed Consumers in Norway. Nutrients. 2020.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-7733275",
@@ -1757,6 +2527,20 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-7911806",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7911806/",
+    "title": "Mori H, et al. Magnesium Oxide in Constipation. Nutrients. 2021.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-8001988",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8001988/",
+    "title": "Burén, et al. A Ketogenic Low-Carbohydrate High-Fat Diet Increases LDL Cholesterol in Healthy, Young, Normal-Weight Women: A Randomized Controlled Feeding Trial. Nutrients. 2021.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-8087567",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8087567/",
     "title": "McCullough D, et al. How the love of muscle can break a heart: Impact of anabolic androgenic steroids on skeletal muscle hypertrophy, metabolic and cardiovascular health. Rev Endocr Metab Disord. 2020.",
@@ -1778,11 +2562,46 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-8308323",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8308323/",
+    "title": "Lorinczova HT, et al. Acute Administration of Bioavailable Curcumin Alongside Ferrous Sulphate Supplements Does Not Impair Iron Absorption in Healthy Adults in a Randomised Trial. Nutrients. 2021.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
     "id": "pmc-8453457",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453457/",
     "title": "Keirns BH, et al. Fasting, non-fasting and postprandial triglycerides for screening cardiometabolic risk. J Nutr Sci. 2021.",
     "sourceType": "review",
     "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-8639540",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8639540/",
+    "title": "van Amsterdam, et al. Hard Boiled: Alcohol Use as a Risk Factor for MDMA-Induced Hyperthermia: a Systematic Review. Neurotoxicity Research. 2021.",
+    "sourceType": "review",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-8918951",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918951/",
+    "title": "Hernando, et al. Renal Function Recovery Strategies Following Marathon in Amateur Runners. Frontiers in Physiology. 2022.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-8955388",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8955388/",
+    "title": "Nakamura, et al. Ketogenic Effects of Multiple Doses of a Medium Chain Triglycerides Enriched Ketogenic Formula in Healthy Men under the Ketogenic Diet: A Randomized, Double-Blinded, Placebo-Controlled Study. Nutrients. 2022.",
+    "sourceType": "rct",
+    "accessed": "2026-12-07"
+  },
+  {
+    "id": "pmc-9408028",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408028/",
+    "title": "Zhou, et al. Ketogenic Diet Benefits to Weight Loss, Glycemic Control, and Lipid Profiles in Overweight Patients with Type 2 Diabetes Mellitus: A Meta-Analysis of Randomized Controlled Trails. International Journal of Environmental Research and Public Health. 2022.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-07"
   },
   {
     "id": "pmc-9463328",
