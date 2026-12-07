@@ -1,0 +1,436 @@
+[
+  {
+    "id": "andarine",
+    "name": "Andarine (S4)",
+    "class": "steroid"
+  },
+  {
+    "id": "aod-9604",
+    "name": "AOD-9604",
+    "class": "peptide"
+  },
+  {
+    "id": "aromatase-inhibitor",
+    "name": "Aromatase inhibitor (anastrozole / letrozole / exemestane)",
+    "class": "rx"
+  },
+  {
+    "id": "ashwagandha",
+    "name": "Ashwagandha",
+    "class": "supplement"
+  },
+  {
+    "id": "atorvastatin",
+    "name": "Atorvastatin",
+    "class": "rx",
+    "rxcui": "83367",
+    "halfLifeNote": "Terminal half-life ~14 hours; active metabolites 20–30 hours."
+  },
+  {
+    "id": "biotin",
+    "name": "Biotin (Vitamin B7)",
+    "class": "supplement",
+    "rxcui": "1588",
+    "halfLifeNote": "Elimination half-life ~8–19 hours; high doses may affect susceptible immunoassays for 24–72+ hours."
+  },
+  {
+    "id": "boldenone",
+    "name": "Boldenone",
+    "class": "steroid",
+    "rxcui": "2289408",
+    "halfLifeNote": "Undecylenate ester has a long depot half-life (~14 days)."
+  },
+  {
+    "id": "bpc-157",
+    "name": "BPC-157",
+    "class": "peptide"
+  },
+  {
+    "id": "bremelanotide",
+    "name": "Bremelanotide (PT-141)",
+    "class": "peptide",
+    "rxcui": "2176312"
+  },
+  {
+    "id": "cagrilintide",
+    "name": "Cagrilintide",
+    "class": "peptide"
+  },
+  {
+    "id": "cardarine",
+    "name": "Cardarine (GW501516)",
+    "class": "supplement"
+  },
+  {
+    "id": "ceftriaxone",
+    "name": "Ceftriaxone",
+    "class": "rx",
+    "rxcui": "2193",
+    "halfLifeNote": "Elimination half-life ~6–9 hours in adults with normal kidney function."
+  },
+  {
+    "id": "clenbuterol",
+    "name": "Clenbuterol",
+    "class": "rx",
+    "rxcui": "2580",
+    "halfLifeNote": "Long elimination half-life (~25–39 hours)."
+  },
+  {
+    "id": "combined-oral-contraceptives",
+    "name": "Combined oral contraceptives (estrogen-progestin)",
+    "class": "rx",
+    "halfLifeNote": "Hepatic binding protein elevations persist for weeks after ending therapy."
+  },
+  {
+    "id": "creatine",
+    "name": "Creatine monohydrate",
+    "class": "supplement",
+    "rxcui": "2907",
+    "halfLifeNote": "Intramuscular creatine stores return toward baseline over 2–4 weeks after cessation."
+  },
+  {
+    "id": "dehydrated",
+    "name": "Dehydration / low fluid intake",
+    "class": "context",
+    "halfLifeNote": "Fluid-volume lab shifts typically resolve within 24–48 hours of adequate rehydration."
+  },
+  {
+    "id": "dinitrophenol",
+    "name": "2,4-Dinitrophenol (DNP)",
+    "class": "supplement"
+  },
+  {
+    "id": "drostanolone",
+    "name": "Drostanolone (Masteron)",
+    "class": "steroid",
+    "rxcui": "23678"
+  },
+  {
+    "id": "ecdysterone",
+    "name": "Ecdysterone / turkesterone",
+    "class": "supplement"
+  },
+  {
+    "id": "empagliflozin",
+    "name": "Empagliflozin",
+    "class": "rx",
+    "rxcui": "1545653",
+    "halfLifeNote": "Elimination half-life ~12.4 hours; glucosuria typically clears within 2–4 days of ending therapy."
+  },
+  {
+    "id": "ephedrine",
+    "name": "Ephedrine / ECA stack",
+    "class": "otc",
+    "rxcui": "3966"
+  },
+  {
+    "id": "erythropoietin",
+    "name": "Erythropoietin (EPO)",
+    "class": "rx",
+    "rxcui": "105694",
+    "halfLifeNote": "Red blood cell elevations persist for weeks due to ~120-day erythrocyte lifespan."
+  },
+  {
+    "id": "finasteride-dutasteride",
+    "name": "Finasteride / dutasteride",
+    "class": "rx",
+    "halfLifeNote": "Finasteride half-life ~6–8 hours; dutasteride half-life ~5 weeks; PSA recovery takes months."
+  },
+  {
+    "id": "fluoxymesterone",
+    "name": "Fluoxymesterone",
+    "class": "steroid",
+    "rxcui": "4494"
+  },
+  {
+    "id": "furosemide",
+    "name": "Furosemide",
+    "class": "rx",
+    "rxcui": "4603",
+    "halfLifeNote": "Plasma half-life ~1–2 hours; diuretic effect lasts ~6 hours."
+  },
+  {
+    "id": "ghk-cu",
+    "name": "GHK-Cu",
+    "class": "peptide"
+  },
+  {
+    "id": "ghrp-peptides",
+    "name": "GHRP-2 / GHRP-6 / hexarelin",
+    "class": "peptide"
+  },
+  {
+    "id": "green-tea-extract",
+    "name": "Green tea extract",
+    "class": "supplement",
+    "rxcui": "659476"
+  },
+  {
+    "id": "hard-training-48h",
+    "name": "Intense exercise (within 48 hours)",
+    "class": "context",
+    "halfLifeNote": "Muscle enzymes (CK, AST, ALT) can remain elevated for 5–7+ days after unaccustomed or heavy resistance training."
+  },
+  {
+    "id": "hcg",
+    "name": "Human chorionic gonadotropin (hCG)",
+    "class": "rx"
+  },
+  {
+    "id": "high-protein-diet",
+    "name": "High-protein diet / whey protein",
+    "class": "context"
+  },
+  {
+    "id": "hydrochlorothiazide",
+    "name": "Hydrochlorothiazide",
+    "class": "rx",
+    "rxcui": "5487",
+    "halfLifeNote": "Plasma half-life ~6–15 hours."
+  },
+  {
+    "id": "igf-1-lr3",
+    "name": "IGF-1 LR3",
+    "class": "peptide"
+  },
+  {
+    "id": "insulin",
+    "name": "Insulin",
+    "class": "rx",
+    "rxcui": "253182"
+  },
+  {
+    "id": "ipamorelin-cjc-1295",
+    "name": "Ipamorelin / CJC-1295",
+    "class": "peptide"
+  },
+  {
+    "id": "isotretinoin",
+    "name": "Isotretinoin",
+    "class": "rx",
+    "rxcui": "6064",
+    "halfLifeNote": "Elimination half-life ~21 hours; lipid and enzyme shifts generally reverse within 2–8 weeks after ending therapy."
+  },
+  {
+    "id": "lgd-4033",
+    "name": "LGD-4033 (Ligandrol)",
+    "class": "steroid",
+    "halfLifeNote": "Elimination half-life ~24–36 hours."
+  },
+  {
+    "id": "liraglutide",
+    "name": "Liraglutide",
+    "class": "rx",
+    "rxcui": "475968",
+    "halfLifeNote": "Elimination half-life ~13 hours."
+  },
+  {
+    "id": "lithium",
+    "name": "Lithium",
+    "class": "rx",
+    "rxcui": "6448",
+    "halfLifeNote": "Elimination half-life ~18–24 hours; thyroid and parathyroid changes develop over months to years."
+  },
+  {
+    "id": "melanotan-ii",
+    "name": "Melanotan II",
+    "class": "peptide"
+  },
+  {
+    "id": "mesterolone",
+    "name": "Mesterolone (Proviron)",
+    "class": "steroid",
+    "rxcui": "6781"
+  },
+  {
+    "id": "metformin",
+    "name": "Metformin",
+    "class": "rx",
+    "rxcui": "6809",
+    "halfLifeNote": "Plasma half-life ~6.2 hours; B12 depletion develops gradually over years of use."
+  },
+  {
+    "id": "methandrostenolone",
+    "name": "Methandrostenolone (Dianabol)",
+    "class": "steroid",
+    "rxcui": "6818"
+  },
+  {
+    "id": "methasterone",
+    "name": "Methasterone (Superdrol)",
+    "class": "steroid"
+  },
+  {
+    "id": "methenolone",
+    "name": "Methenolone (Primobolan)",
+    "class": "steroid",
+    "rxcui": "6833"
+  },
+  {
+    "id": "mk-677",
+    "name": "MK-677 (Ibutamoren)",
+    "class": "supplement"
+  },
+  {
+    "id": "mots-c",
+    "name": "MOTS-c",
+    "class": "peptide"
+  },
+  {
+    "id": "nandrolone",
+    "name": "Nandrolone",
+    "class": "steroid",
+    "rxcui": "7244",
+    "halfLifeNote": "Decanoate ester half-life ~6–12 days; phenylpropionate ~2–4 days."
+  },
+  {
+    "id": "non-fasting",
+    "name": "Non-fasting blood draw",
+    "class": "context",
+    "halfLifeNote": "Post-meal glucose typically peaks at 1–2 hours; triglycerides peak at 3–6 hours."
+  },
+  {
+    "id": "omeprazole",
+    "name": "Omeprazole (and PPIs)",
+    "class": "rx",
+    "rxcui": "7646",
+    "halfLifeNote": "Plasma half-life ~1 hour, but acid suppression lasts 24–72 hours; Chromogranin A typically normalizes ~14 days after cessation."
+  },
+  {
+    "id": "ostarine",
+    "name": "Ostarine (MK-2866)",
+    "class": "steroid"
+  },
+  {
+    "id": "oxandrolone",
+    "name": "Oxandrolone",
+    "class": "steroid",
+    "rxcui": "7779"
+  },
+  {
+    "id": "oxymetholone",
+    "name": "Oxymetholone",
+    "class": "steroid",
+    "rxcui": "7813"
+  },
+  {
+    "id": "prohormone-supplement",
+    "name": "Prohormone / designer steroid supplement",
+    "class": "steroid"
+  },
+  {
+    "id": "rad-140",
+    "name": "RAD-140 (Testolone)",
+    "class": "steroid"
+  },
+  {
+    "id": "retatrutide",
+    "name": "Retatrutide",
+    "class": "peptide",
+    "rxcui": "2722410",
+    "halfLifeNote": "Investigational weekly triple agonist (~6-day half-life)."
+  },
+  {
+    "id": "semaglutide",
+    "name": "Semaglutide",
+    "class": "rx",
+    "rxcui": "1991302",
+    "halfLifeNote": "Elimination half-life ~7 days; takes ~5 weeks to clear after the final dose."
+  },
+  {
+    "id": "serm",
+    "name": "SERM (clomiphene / enclomiphene / tamoxifen)",
+    "class": "rx"
+  },
+  {
+    "id": "somatropin",
+    "name": "Growth hormone (somatropin)",
+    "class": "peptide",
+    "rxcui": "61148"
+  },
+  {
+    "id": "spironolactone",
+    "name": "Spironolactone",
+    "class": "rx",
+    "rxcui": "9997",
+    "halfLifeNote": "Active metabolites (canrenone) have half-lives of ~14–16 hours."
+  },
+  {
+    "id": "stanozolol",
+    "name": "Stanozolol",
+    "class": "steroid",
+    "rxcui": "10032"
+  },
+  {
+    "id": "tb-500",
+    "name": "TB-500 (Thymosin beta-4)",
+    "class": "peptide"
+  },
+  {
+    "id": "tesamorelin",
+    "name": "Tesamorelin",
+    "class": "peptide",
+    "rxcui": "1044584"
+  },
+  {
+    "id": "testosterone",
+    "name": "Testosterone",
+    "class": "rx",
+    "rxcui": "10379",
+    "halfLifeNote": "Gel half-life is short (daily); cypionate/enanthate depot half-life is ~5–8 days."
+  },
+  {
+    "id": "thyroid-hormone",
+    "name": "Thyroid hormone (T3 / T4)",
+    "class": "rx",
+    "halfLifeNote": "Liothyronine (T3) half-life ~1–2 days; levothyroxine (T4) half-life ~6–7 days."
+  },
+  {
+    "id": "tirzepatide",
+    "name": "Tirzepatide",
+    "class": "rx",
+    "rxcui": "2601723",
+    "halfLifeNote": "Elimination half-life ~5 days; takes ~4 weeks to clear after the final dose."
+  },
+  {
+    "id": "trenbolone",
+    "name": "Trenbolone",
+    "class": "steroid",
+    "rxcui": "1484278"
+  },
+  {
+    "id": "trestolone",
+    "name": "Trestolone (MENT)",
+    "class": "steroid"
+  },
+  {
+    "id": "trimethoprim-sulfamethoxazole",
+    "name": "Trimethoprim-sulfamethoxazole",
+    "class": "rx",
+    "rxcui": "10831",
+    "halfLifeNote": "Elimination half-life ~8–11 hours; creatinine shifts generally resolve within days of finishing a course."
+  },
+  {
+    "id": "turinabol",
+    "name": "Turinabol (4-chlorodehydromethyltestosterone)",
+    "class": "steroid"
+  },
+  {
+    "id": "turmeric",
+    "name": "Turmeric / curcumin",
+    "class": "supplement",
+    "rxcui": "2955"
+  },
+  {
+    "id": "vitamin-c",
+    "name": "High-dose vitamin C (ascorbic acid)",
+    "class": "supplement",
+    "rxcui": "1151",
+    "halfLifeNote": "Excess plasma ascorbic acid clears renally within hours to 1–2 days depending on dose and route."
+  },
+  {
+    "id": "yk-11",
+    "name": "YK-11",
+    "class": "steroid"
+  }
+]

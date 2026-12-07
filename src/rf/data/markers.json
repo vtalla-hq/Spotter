@@ -1,0 +1,1526 @@
+[
+  {
+    "id": "15-ag",
+    "name": "1,5-Anhydroglucitol",
+    "loinc": [
+      "53835-5"
+    ],
+    "reportNames": [
+      "1,5-AG",
+      "1,5-Anhydroglucitol",
+      "GlycoMark"
+    ],
+    "canonicalUnit": "µmol/L",
+    "conversions": [
+      {
+        "unit": "µg/mL",
+        "factor": 6.092
+      },
+      {
+        "unit": "ug/mL",
+        "factor": 6.092
+      },
+      {
+        "unit": "mg/L",
+        "factor": 6.092
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          65,
+          195
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          41,
+          178
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1c",
+    "name": "Hemoglobin A1c",
+    "loinc": [
+      "4548-4",
+      "17856-6"
+    ],
+    "reportNames": [
+      "HbA1c",
+      "A1c",
+      "Hemoglobin A1c",
+      "Glycated hemoglobin"
+    ],
+    "canonicalUnit": "%",
+    "conversions": [],
+    "defaultRanges": [
+      {
+        "range": [
+          4.3,
+          5.9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alp",
+    "name": "Alkaline phosphatase",
+    "loinc": [
+      "6768-6"
+    ],
+    "reportNames": [
+      "ALP",
+      "Alk Phos",
+      "Alkaline phosphatase",
+      "ALKP"
+    ],
+    "canonicalUnit": "U/L",
+    "conversions": [
+      {
+        "unit": "IU/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          40,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alt",
+    "name": "ALT",
+    "loinc": [
+      "1742-6",
+      "1743-4",
+      "1744-2"
+    ],
+    "reportNames": [
+      "ALT",
+      "SGPT",
+      "Alanine aminotransferase",
+      "Alanine transaminase"
+    ],
+    "canonicalUnit": "U/L",
+    "conversions": [
+      {
+        "unit": "IU/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          10,
+          50
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          7,
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amylase",
+    "name": "Amylase",
+    "loinc": [
+      "1798-8"
+    ],
+    "reportNames": [
+      "Amylase",
+      "Serum amylase",
+      "AMY"
+    ],
+    "canonicalUnit": "U/L",
+    "conversions": [
+      {
+        "unit": "IU/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          25,
+          115
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apob",
+    "name": "Apolipoprotein B",
+    "loinc": [
+      "1884-6",
+      "1871-3"
+    ],
+    "reportNames": [
+      "ApoB",
+      "Apo B",
+      "Apolipoprotein B"
+    ],
+    "canonicalUnit": "g/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.01
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          0.5,
+          1.4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ast",
+    "name": "AST",
+    "loinc": [
+      "1920-8",
+      "30239-8"
+    ],
+    "reportNames": [
+      "AST",
+      "SGOT",
+      "Aspartate aminotransferase",
+      "Aspartate transaminase"
+    ],
+    "canonicalUnit": "U/L",
+    "conversions": [
+      {
+        "unit": "IU/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          10,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b12",
+    "name": "Vitamin B12",
+    "loinc": [
+      "14685-2",
+      "2132-9"
+    ],
+    "reportNames": [
+      "Vitamin B12",
+      "B12",
+      "Cobalamin",
+      "Cyanocobalamin"
+    ],
+    "canonicalUnit": "pmol/L",
+    "conversions": [
+      {
+        "unit": "pg/mL",
+        "factor": 0.7378
+      },
+      {
+        "unit": "ng/L",
+        "factor": 0.7378
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          150,
+          660
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bili",
+    "name": "Total bilirubin",
+    "loinc": [
+      "14631-6",
+      "1975-2"
+    ],
+    "reportNames": [
+      "Total bilirubin",
+      "Bilirubin",
+      "Bili",
+      "TBIL",
+      "Bilirubin, Total"
+    ],
+    "canonicalUnit": "µmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 17.1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          3,
+          21
+        ]
+      }
+    ],
+    "critical": {
+      "high": 256
+    }
+  },
+  {
+    "id": "calcium",
+    "name": "Calcium",
+    "loinc": [
+      "2000-8",
+      "17861-6"
+    ],
+    "reportNames": [
+      "Calcium",
+      "Ca",
+      "Total calcium",
+      "Serum calcium"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.2495
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          2.15,
+          2.55
+        ]
+      }
+    ],
+    "critical": {
+      "low": 1.65,
+      "high": 3.25
+    }
+  },
+  {
+    "id": "chromogranin-a",
+    "name": "Chromogranin A",
+    "loinc": [
+      "9811-1"
+    ],
+    "reportNames": [
+      "Chromogranin A",
+      "CgA",
+      "CGA"
+    ],
+    "canonicalUnit": "µg/L",
+    "conversions": [
+      {
+        "unit": "ng/mL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          0,
+          93
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ck",
+    "name": "Creatine kinase",
+    "loinc": [
+      "2157-6"
+    ],
+    "reportNames": [
+      "CK",
+      "CPK",
+      "Creatine kinase",
+      "Creatine phosphokinase"
+    ],
+    "canonicalUnit": "U/L",
+    "conversions": [
+      {
+        "unit": "IU/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          40,
+          320
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          25,
+          200
+        ]
+      }
+    ],
+    "critical": {
+      "high": 5000
+    }
+  },
+  {
+    "id": "creatinine",
+    "name": "Creatinine",
+    "loinc": [
+      "14682-9",
+      "2160-0"
+    ],
+    "reportNames": [
+      "Creatinine",
+      "Creat",
+      "Cr",
+      "SCr",
+      "Serum creatinine"
+    ],
+    "canonicalUnit": "µmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 88.4
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          60,
+          110
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          45,
+          90
+        ]
+      }
+    ],
+    "critical": {
+      "high": 442
+    }
+  },
+  {
+    "id": "cystatin",
+    "name": "Cystatin C",
+    "loinc": [
+      "33863-2"
+    ],
+    "reportNames": [
+      "Cystatin C",
+      "CysC",
+      "Cystatin"
+    ],
+    "canonicalUnit": "mg/L",
+    "conversions": [],
+    "defaultRanges": [
+      {
+        "range": [
+          0.6,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "egfr",
+    "name": "Estimated GFR (eGFR)",
+    "loinc": [
+      "98979-8",
+      "62238-1"
+    ],
+    "reportNames": [
+      "eGFR",
+      "Estimated GFR",
+      "GFR",
+      "Glomerular filtration rate"
+    ],
+    "canonicalUnit": "mL/min/1.73m²",
+    "conversions": [
+      {
+        "unit": "mL/min/1.73 m2",
+        "factor": 1
+      },
+      {
+        "unit": "mL/min",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          60,
+          120
+        ]
+      }
+    ],
+    "critical": {
+      "low": 15
+    }
+  },
+  {
+    "id": "estradiol",
+    "name": "Estradiol",
+    "loinc": [
+      "14715-7",
+      "2243-4"
+    ],
+    "reportNames": [
+      "Estradiol",
+      "Oestradiol",
+      "E2",
+      "Estradiol (E2)"
+    ],
+    "canonicalUnit": "pmol/L",
+    "conversions": [
+      {
+        "unit": "pg/mL",
+        "factor": 3.671
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          40,
+          160
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          70,
+          1300
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ferritin",
+    "name": "Ferritin",
+    "loinc": [
+      "2276-4"
+    ],
+    "reportNames": [
+      "Ferritin",
+      "Serum ferritin"
+    ],
+    "canonicalUnit": "µg/L",
+    "conversions": [
+      {
+        "unit": "ng/mL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          30,
+          400
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          15,
+          200
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ft3",
+    "name": "Free T3",
+    "loinc": [
+      "14928-6",
+      "3051-0"
+    ],
+    "reportNames": [
+      "Free T3",
+      "fT3",
+      "FT3",
+      "Free triiodothyronine"
+    ],
+    "canonicalUnit": "pmol/L",
+    "conversions": [
+      {
+        "unit": "pg/mL",
+        "factor": 1.536
+      },
+      {
+        "unit": "ng/dL",
+        "factor": 15.36
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          3.1,
+          6.8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ft4",
+    "name": "Free T4",
+    "loinc": [
+      "14920-3",
+      "3024-7"
+    ],
+    "reportNames": [
+      "Free T4",
+      "fT4",
+      "FT4",
+      "Free thyroxine"
+    ],
+    "canonicalUnit": "pmol/L",
+    "conversions": [
+      {
+        "unit": "ng/dL",
+        "factor": 12.87
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          10,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ggt",
+    "name": "GGT",
+    "loinc": [
+      "2324-2"
+    ],
+    "reportNames": [
+      "GGT",
+      "Gamma GT",
+      "Gamma-glutamyl transferase",
+      "GGTP"
+    ],
+    "canonicalUnit": "U/L",
+    "conversions": [
+      {
+        "unit": "IU/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          10,
+          70
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          6,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "glucose",
+    "name": "Glucose",
+    "loinc": [
+      "14749-6",
+      "2345-7",
+      "14771-0",
+      "1558-6"
+    ],
+    "reportNames": [
+      "Glucose",
+      "Fasting glucose",
+      "Blood glucose",
+      "FBG",
+      "Serum glucose"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.05551
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          3.9,
+          6
+        ]
+      }
+    ],
+    "critical": {
+      "low": 2.8,
+      "high": 22.2
+    }
+  },
+  {
+    "id": "hdl",
+    "name": "HDL cholesterol",
+    "loinc": [
+      "14646-4",
+      "2085-9"
+    ],
+    "reportNames": [
+      "HDL",
+      "HDL-C",
+      "HDL cholesterol",
+      "High-density lipoprotein"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.02586
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          0.8,
+          2
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          1,
+          2.5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hematocrit",
+    "name": "Hematocrit",
+    "loinc": [
+      "4544-3",
+      "20570-8",
+      "4545-0"
+    ],
+    "reportNames": [
+      "Hematocrit",
+      "Haematocrit",
+      "Hct",
+      "HCT",
+      "PCV"
+    ],
+    "canonicalUnit": "L/L",
+    "conversions": [
+      {
+        "unit": "%",
+        "factor": 0.01
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          0.4,
+          0.52
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          0.36,
+          0.47
+        ]
+      }
+    ],
+    "critical": {
+      "low": 0.2,
+      "high": 0.6
+    }
+  },
+  {
+    "id": "hemoglobin",
+    "name": "Hemoglobin",
+    "loinc": [
+      "718-7"
+    ],
+    "reportNames": [
+      "Hemoglobin",
+      "Haemoglobin",
+      "Hgb",
+      "Hb",
+      "HGB"
+    ],
+    "canonicalUnit": "g/L",
+    "conversions": [
+      {
+        "unit": "g/dL",
+        "factor": 10
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          135,
+          175
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          120,
+          160
+        ]
+      }
+    ],
+    "critical": {
+      "low": 70,
+      "high": 200
+    }
+  },
+  {
+    "id": "igf1",
+    "name": "IGF-1",
+    "loinc": [
+      "2484-4"
+    ],
+    "reportNames": [
+      "IGF-1",
+      "IGF1",
+      "Insulin-like growth factor 1",
+      "Somatomedin C"
+    ],
+    "canonicalUnit": "µg/L",
+    "conversions": [
+      {
+        "unit": "ng/mL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          100,
+          350
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ldl",
+    "name": "LDL cholesterol",
+    "loinc": [
+      "22748-8",
+      "2089-1",
+      "13457-7"
+    ],
+    "reportNames": [
+      "LDL",
+      "LDL-C",
+      "LDL cholesterol",
+      "Low-density lipoprotein"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.02586
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          1.5,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lh",
+    "name": "LH",
+    "loinc": [
+      "10501-5"
+    ],
+    "reportNames": [
+      "LH",
+      "Luteinizing hormone",
+      "Luteinising hormone",
+      "Lutropin"
+    ],
+    "canonicalUnit": "IU/L",
+    "conversions": [
+      {
+        "unit": "mIU/mL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          1.5,
+          9.3
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          2,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lipase",
+    "name": "Lipase",
+    "loinc": [
+      "3040-3"
+    ],
+    "reportNames": [
+      "Lipase",
+      "Serum lipase",
+      "LIP"
+    ],
+    "canonicalUnit": "U/L",
+    "conversions": [
+      {
+        "unit": "IU/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          10,
+          60
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magnesium",
+    "name": "Magnesium",
+    "loinc": [
+      "2601-3",
+      "19123-9"
+    ],
+    "reportNames": [
+      "Magnesium",
+      "Mg",
+      "Serum magnesium"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.4114
+      },
+      {
+        "unit": "mEq/L",
+        "factor": 0.5
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          0.7,
+          1.05
+        ]
+      }
+    ],
+    "critical": {
+      "low": 0.45,
+      "high": 2
+    }
+  },
+  {
+    "id": "nt-probnp",
+    "name": "NT-proBNP",
+    "loinc": [
+      "33762-6",
+      "83107-3"
+    ],
+    "reportNames": [
+      "NT-proBNP",
+      "ProBNP",
+      "N-terminal pro-B-type natriuretic peptide"
+    ],
+    "canonicalUnit": "ng/L",
+    "conversions": [
+      {
+        "unit": "pg/mL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "age": [
+          18,
+          74
+        ],
+        "range": [
+          0,
+          125
+        ]
+      },
+      {
+        "age": [
+          75,
+          120
+        ],
+        "range": [
+          0,
+          450
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plt",
+    "name": "Platelets",
+    "loinc": [
+      "777-3"
+    ],
+    "reportNames": [
+      "Platelets",
+      "Platelet count",
+      "Plt",
+      "PLT"
+    ],
+    "canonicalUnit": "×10⁹/L",
+    "conversions": [
+      {
+        "unit": "×10³/µL",
+        "factor": 1
+      },
+      {
+        "unit": "K/µL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          150,
+          400
+        ]
+      }
+    ],
+    "critical": {
+      "low": 50,
+      "high": 1000
+    }
+  },
+  {
+    "id": "potassium",
+    "name": "Potassium",
+    "loinc": [
+      "2823-3"
+    ],
+    "reportNames": [
+      "Potassium",
+      "K",
+      "K+",
+      "Serum potassium"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mEq/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          3.5,
+          5
+        ]
+      }
+    ],
+    "critical": {
+      "low": 2.8,
+      "high": 6
+    }
+  },
+  {
+    "id": "psa",
+    "name": "PSA",
+    "loinc": [
+      "2857-1"
+    ],
+    "reportNames": [
+      "PSA",
+      "Total PSA",
+      "Prostate-specific antigen",
+      "Prostate specific antigen"
+    ],
+    "canonicalUnit": "µg/L",
+    "conversions": [
+      {
+        "unit": "ng/mL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          0,
+          4
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          0,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pth",
+    "name": "Parathyroid hormone (PTH)",
+    "loinc": [
+      "14866-8",
+      "2731-8"
+    ],
+    "reportNames": [
+      "PTH",
+      "Intact PTH",
+      "Parathyroid hormone",
+      "Parathyrin"
+    ],
+    "canonicalUnit": "pmol/L",
+    "conversions": [
+      {
+        "unit": "pg/mL",
+        "factor": 0.1061
+      },
+      {
+        "unit": "ng/L",
+        "factor": 0.1061
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          1.6,
+          6.9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shbg",
+    "name": "Sex hormone-binding globulin (SHBG)",
+    "loinc": [
+      "13967-5"
+    ],
+    "reportNames": [
+      "SHBG",
+      "Sex hormone-binding globulin",
+      "Sex hormone binding globulin"
+    ],
+    "canonicalUnit": "nmol/L",
+    "conversions": [],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          10,
+          57
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          18,
+          144
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sodium",
+    "name": "Sodium",
+    "loinc": [
+      "2951-2"
+    ],
+    "reportNames": [
+      "Sodium",
+      "Na",
+      "Na+",
+      "Serum sodium"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mEq/L",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          135,
+          145
+        ]
+      }
+    ],
+    "critical": {
+      "low": 120,
+      "high": 160
+    }
+  },
+  {
+    "id": "tbg",
+    "name": "Thyroxine-binding globulin (TBG)",
+    "loinc": [
+      "3021-3"
+    ],
+    "reportNames": [
+      "TBG",
+      "Thyroxine-binding globulin",
+      "Thyroid-binding globulin"
+    ],
+    "canonicalUnit": "mg/L",
+    "conversions": [
+      {
+        "unit": "µg/mL",
+        "factor": 1
+      },
+      {
+        "unit": "ug/mL",
+        "factor": 1
+      },
+      {
+        "unit": "mg/dL",
+        "factor": 10
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          13,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "id": "testo",
+    "name": "Total testosterone",
+    "loinc": [
+      "14913-8",
+      "2986-8"
+    ],
+    "reportNames": [
+      "Total testosterone",
+      "Testosterone",
+      "Serum testosterone",
+      "TT"
+    ],
+    "canonicalUnit": "nmol/L",
+    "conversions": [
+      {
+        "unit": "ng/dL",
+        "factor": 0.03467
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          8.6,
+          29
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          0.3,
+          2.4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tg",
+    "name": "Triglycerides",
+    "loinc": [
+      "14927-8",
+      "2571-8",
+      "3048-6"
+    ],
+    "reportNames": [
+      "Triglycerides",
+      "Trig",
+      "TG",
+      "TRIG"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.01129
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          0.5,
+          3
+        ]
+      }
+    ],
+    "critical": {
+      "high": 11.3
+    }
+  },
+  {
+    "id": "total-t4",
+    "name": "Total T4",
+    "loinc": [
+      "14921-1",
+      "3026-2"
+    ],
+    "reportNames": [
+      "Total T4",
+      "T4",
+      "Thyroxine",
+      "Total thyroxine"
+    ],
+    "canonicalUnit": "nmol/L",
+    "conversions": [
+      {
+        "unit": "µg/dL",
+        "factor": 12.87
+      },
+      {
+        "unit": "ug/dL",
+        "factor": 12.87
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          60,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "id": "troponin",
+    "name": "High-sensitivity cardiac troponin (hs-cTn; assay-specific)",
+    "loinc": [
+      "89579-7",
+      "67151-1"
+    ],
+    "reportNames": [
+      "Troponin",
+      "hs-cTnI",
+      "hs-cTnT",
+      "High-sensitivity troponin",
+      "Cardiac troponin"
+    ],
+    "canonicalUnit": "ng/L",
+    "conversions": [
+      {
+        "unit": "pg/mL",
+        "factor": 1
+      },
+      {
+        "unit": "ng/mL",
+        "factor": 1000
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          0,
+          20
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          0,
+          14
+        ]
+      }
+    ],
+    "critical": {
+      "high": 50
+    }
+  },
+  {
+    "id": "tsh",
+    "name": "TSH",
+    "loinc": [
+      "3016-3"
+    ],
+    "reportNames": [
+      "TSH",
+      "Thyroid-stimulating hormone",
+      "Thyroid stimulating hormone",
+      "Thyrotropin"
+    ],
+    "canonicalUnit": "mIU/L",
+    "conversions": [
+      {
+        "unit": "µIU/mL",
+        "factor": 1
+      },
+      {
+        "unit": "uIU/mL",
+        "factor": 1
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          0.4,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "urea",
+    "name": "Urea (BUN)",
+    "loinc": [
+      "22664-7",
+      "3094-0",
+      "14937-7"
+    ],
+    "reportNames": [
+      "Urea",
+      "BUN",
+      "Blood urea nitrogen",
+      "Serum urea"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.357
+      },
+      {
+        "unit": "mg/dL BUN",
+        "factor": 0.357
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          2.5,
+          7.1
+        ]
+      }
+    ],
+    "critical": {
+      "high": 35.7
+    }
+  },
+  {
+    "id": "uric-acid",
+    "name": "Uric acid",
+    "loinc": [
+      "14933-6",
+      "3084-1"
+    ],
+    "reportNames": [
+      "Uric acid",
+      "Urate",
+      "Serum urate",
+      "UA"
+    ],
+    "canonicalUnit": "µmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 59.48
+      }
+    ],
+    "defaultRanges": [
+      {
+        "sex": "m",
+        "range": [
+          200,
+          430
+        ]
+      },
+      {
+        "sex": "f",
+        "range": [
+          140,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "id": "urine-glucose",
+    "name": "Urine glucose",
+    "loinc": [
+      "2350-7",
+      "2349-9",
+      "25428-4"
+    ],
+    "reportNames": [
+      "Urine glucose",
+      "Glucose, Urine",
+      "Urinalysis glucose",
+      "Glycosuria"
+    ],
+    "canonicalUnit": "mmol/L",
+    "conversions": [
+      {
+        "unit": "mg/dL",
+        "factor": 0.05551
+      }
+    ],
+    "defaultRanges": [
+      {
+        "range": [
+          0,
+          0.8
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,541 @@
+[
+  {
+    "id": "dailymed-androgel",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
+    "title": "DailyMed: AndroGel (testosterone gel) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-atorvastatin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
+    "title": "DailyMed: Lipitor (atorvastatin calcium) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-bactrim",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62",
+    "title": "DailyMed: Bactrim (sulfamethoxazole and trimethoprim) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-ceftriaxone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "title": "DailyMed: Ceftriaxone Sodium for Injection Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-depo-testosterone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfbb53d4-b868-4a28-8436-f9112eb01c39",
+    "title": "DailyMed: Depo-Testosterone (testosterone cypionate) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-empagliflozin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
+    "title": "DailyMed: Jardiance (empagliflozin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-furosemide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
+    "title": "DailyMed: Lasix (furosemide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-hctz",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
+    "title": "DailyMed: Hydrochlorothiazide Capsules Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-isotretinoin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
+    "title": "DailyMed: Accutane (isotretinoin) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-levonest",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
+    "title": "DailyMed: Levonest (levonorgestrel and ethinyl estradiol) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-lithium",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
+    "title": "DailyMed: Lithobid (lithium carbonate) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-metformin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be023bca-511e-4801-bd2b-e30dd1408772",
+    "title": "DailyMed: Metformin Hydrochloride Tablets Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-mounjaro",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
+    "title": "DailyMed: Mounjaro (tirzepatide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-omeprazole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
+    "title": "DailyMed: Prilosec (omeprazole magnesium) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-ozempic",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+    "title": "DailyMed: Ozempic (semaglutide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-spironolactone",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
+    "title": "DailyMed: Aldactone (spironolactone) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-wegovy",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
+    "title": "DailyMed: Wegovy (semaglutide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-yasmin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7ea6a60-5a56-4f81-b206-9b27b7e58875",
+    "title": "DailyMed: Yasmin (drospirenone and ethinyl estradiol) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "dailymed-zepbound",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
+    "title": "DailyMed: Zepbound (tirzepatide) Prescribing Information",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "doi-bhasin-2018",
+    "url": "https://doi.org/10.1210/jc.2018-00229",
+    "title": "Bhasin S, et al. Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2018.",
+    "sourceType": "guideline",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "doi-diabetes-canada-2018",
+    "url": "https://doi.org/10.1016/j.jcjd.2017.10.003",
+    "title": "Punthakee Z, et al. Definition, Classification and Diagnosis of Diabetes, Prediabetes and Metabolic Syndrome (Diabetes Canada 2018). Can J Diabetes. 2018.",
+    "sourceType": "guideline",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "doi-mohideen-2023",
+    "url": "https://doi.org/10.14218/JCTH.2022.00207",
+    "title": "Mohideen H, et al. Selective Androgen Receptor Modulators: An Emerging Liver Toxin. J Clin Transl Hepatol. 2023.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "doi-nass-2008",
+    "url": "https://doi.org/10.7326/0003-4819-149-9-200811040-00003",
+    "title": "Nass R, et al. Effects of an Oral Ghrelin Mimetic (MK-677) on Body Composition and Clinical Outcomes in Healthy Older Adults. Ann Intern Med. 2008.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "fda-biotin-troponin",
+    "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
+    "title": "FDA: Biotin Interference with Troponin Lab Tests - Assays Subject to Biotin Interference",
+    "sourceType": "government",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "hc-finasteride",
+    "url": "https://pdf.hres.ca/dpd_pm/00020979.PDF",
+    "title": "Health Canada: Finasteride Product Monograph (Effects on PSA)",
+    "sourceType": "label",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "livertox-ashwagandha",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+    "title": "LiverTox (NIDDK): Ashwagandha",
+    "sourceType": "government",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "livertox-green-tea",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK547925/",
+    "title": "LiverTox (NIDDK): Green Tea",
+    "sourceType": "government",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "livertox-turmeric",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548561/",
+    "title": "LiverTox (NIDDK): Turmeric",
+    "sourceType": "government",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-sarm-review-2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
+    "title": "Systematic Review of Selective Androgen Receptor Modulators in Healthy Adults. J Xenobiot. 2023.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-10336050",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10336050/",
+    "title": "Dickerman RD, et al. Anabolic steroid-induced hepatotoxicity: is it overstated?. Clin J Sport Med. 1999.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-15001605",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15001605/",
+    "title": "Leder BZ, et al. Effects of aromatase inhibition in elderly men with low or borderline-low serum testosterone levels. J Clin Endocrinol Metab. 2004.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-15155420",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
+    "title": "Hartgens F, et al. Effects of androgenic-anabolic steroids on apolipoproteins and lipoprotein (a). Br J Sports Med. 2004.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-15713727",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15713727/",
+    "title": "Coviello AD, et al. Low-dose human chorionic gonadotropin maintains intratesticular testosterone in normal men with testosterone-induced gonadotropin suppression. J Clin Endocrinol Metab. 2005.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-16259800",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16259800/",
+    "title": "Meng QH, et al. Interference of ascorbic acid with chemical analytes. Ann Clin Biochem. 2005.",
+    "sourceType": "other",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-16924051",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16924051/",
+    "title": "Zane LT, et al. A population-based analysis of laboratory abnormalities during isotretinoin therapy for acne vulgaris. Arch Dermatol. 2006.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-16982228",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16982228/",
+    "title": "White T, et al. Effects of transdermal and oral contraceptives on estrogen-sensitive hepatic proteins. Contraception. 2006.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-17764474",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17764474/",
+    "title": "Pettersson J, et al. Muscular exercise can cause highly pathological liver function tests in healthy men. Br J Clin Pharmacol. 2008.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-18024853",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18024853/",
+    "title": "Risérus U, et al. Activation of peroxisome proliferator-activated receptor (PPAR)delta promotes reversal of multiple metabolic abnormalities, reduces oxidative stress, and increases fatty acid oxidation in moderately obese men. Diabetes. 2008.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-18057338",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18057338/",
+    "title": "Falutz J, et al. Metabolic effects of a growth hormone-releasing factor in patients with HIV. N Engl J Med. 2007.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-18187367",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18187367/",
+    "title": "Shah NL, et al. Methasteron-associated cholestatic liver injury: clinicopathologic findings in 5 cases. Clin Gastroenterol Hepatol. 2008.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-18477491",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18477491/",
+    "title": "Sänger N, et al. Effects of an oral contraceptive containing 30 mcg ethinyl estradiol and 2 mg dienogest on thyroid hormones and androgen parameters: conventional vs. extended-cycle use. Contraception. 2008.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-20807784",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20807784/",
+    "title": "Lundby C, et al. Effects of recombinant human erythropoietin in normal humans. J Physiol. 2011.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-22265699",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
+    "title": "McKnight RF, et al. Lithium toxicity profile: a systematic review and meta-analysis. Lancet. 2012.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-22459616",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "title": "Basaria S, et al. The safety, pharmacokinetics, and effects of LGD-4033, a novel nonsteroidal oral, selective androgen receptor modulator, in healthy young men. J Gerontol A Biol Sci Med Sci. 2013.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-23121206",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23121206/",
+    "title": "Nelson ME, et al. Melanotan II injection resulting in systemic toxicity and rhabdomyolysis. Clin Toxicol (Phila). 2012.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-23844963",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23844963/",
+    "title": "Spiller HA, et al. A descriptive study of adverse events from clenbuterol misuse and abuse for weight loss and bodybuilding. Subst Abus. 2013.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-24423981",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24423981/",
+    "title": "Pope HG Jr, et al. Adverse health consequences of performance-enhancing drugs: an Endocrine Society scientific statement. Endocr Rev. 2014.",
+    "sourceType": "guideline",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-24580525",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24580525/",
+    "title": "Brett J, et al. Clenbuterol toxicity: a NSW poisons information centre experience. Med J Aust. 2014.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-25044085",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25044085/",
+    "title": "Wiehle RD, et al. Enclomiphene citrate stimulates testosterone production while preventing oligospermia: a randomized phase II clinical trial comparing topical testosterone. Fertil Steril. 2014.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-25270786",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25270786/",
+    "title": "Colombini A, et al. Modifications of biochemical parameters related to protein metabolism and renal function in male soccer players after a match. J Sports Med Phys Fitness. 2014.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-26132939",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26132939/",
+    "title": "Pi-Sunyer X, et al. A Randomized, Controlled Trial of 3.0 mg of Liraglutide in Weight Management. N Engl J Med. 2015.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-27122601",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27122601/",
+    "title": "Nordestgaard BG, et al. Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points-a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine. Eur Heart J. 2016.",
+    "sourceType": "guideline",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-27206642",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27206642/",
+    "title": "Elias S, et al. Dehydration as a Possible Cause of Monthly Variation in the Incidence of Venous Thromboembolism. Clin Appl Thromb Hemost. 2016.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-28606865",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28606865/",
+    "title": "Anderson LJ, et al. Use of growth hormone, IGF-I, and insulin for anabolic purpose: Pharmacological basis, methods of detection, and adverse effects. Mol Cell Endocrinol. 2018.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-28615996",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/",
+    "title": "Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017.",
+    "sourceType": "guideline",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-28973622",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
+    "title": "Li D, et al. Association of Biotin Ingestion With Performance of Hormone and Nonhormone Assays in Healthy Adults. JAMA. 2017.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-29521706",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
+    "title": "Niedfeldt MW. Anabolic Steroid Effect on the Liver. Curr Sports Med Rep. 2018.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-30854916",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30854916/",
+    "title": "Lopresti AL, et al. A Randomized, Double-Blind, Placebo-Controlled, Crossover Study Examining the Hormonal and Vitality Effects of Ashwagandha ( Withania somnifera) in Aging, Overweight Males. Am J Mens Health. 2019.",
+    "sourceType": "rct",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-30934130",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30934130/",
+    "title": "Stolz A, et al. Severe and protracted cholestasis in 44 young men taking bodybuilding supplements: assessment of genetic, clinical and chemical risk factors. Aliment Pharmacol Ther. 2019.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-31204514",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31204514/",
+    "title": "Lacey J, et al. A multidisciplinary consensus on dehydration: definitions, diagnostic methods and clinical implications. Ann Med. 2019.",
+    "sourceType": "guideline",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-31473202",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31473202/",
+    "title": "Bowen R, et al. Best practices in mitigating the risk of biotin interference with laboratory testing. Clin Biochem. 2019.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-31770156",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31770156/",
+    "title": "Pfisterer N, et al. Severe Acquired Hypokalemic Paralysis in a Bodybuilder After Self-Medication With Triamterene/Hydrochlorothiazide. Clin J Sport Med. 2020.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-31953620",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31953620/",
+    "title": "Peters B, et al. Melanotan II: a possible cause of renal infarction: review of the literature and case report. CEN Case Rep. 2020.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-31991029",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31991029/",
+    "title": "Björnsson HK, et al. Ashwagandha-induced liver injury: A case series from Iceland and the US Drug-Induced Liver Injury Network. Liver Int. 2020.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-32219692",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32219692/",
+    "title": "Torre F, et al. Effects of oral contraceptives on thyroid function and vice versa. J Endocrinol Invest. 2020.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-33038020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
+    "title": "Smit DL, et al. Positive and negative side effects of androgen abuse. The HAARLEM study: A one-year prospective cohort study in 100 men. Scand J Med Sci Sports. 2021.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-33214235",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33214235/",
+    "title": "Abeles RD, et al. Androgenic anabolic steroid-induced liver injury: two case reports assessed for causality by the updated Roussel Uclaf Causality Assessment Method (RUCAM) score and a comprehensive review of the literature. BMJ Open Gastroenterol. 2020.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-33557850",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33557850/",
+    "title": "Antonio J, et al. Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show?. J Int Soc Sports Nutr. 2021.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-33832848",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33832848/",
+    "title": "Urakami T, et al. Is trimethoprim/sulfamethoxazole-associated increase in serum creatinine a pseudo-elevation or true nephrotoxicity?. J Infect Chemother. 2021.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-33869098",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33869098/",
+    "title": "van Bokhorst QNE, et al. A 29-year-old Bodybuilder with Liothyronine-induced Thyrotoxic Hypokalaemic Periodic Paralysis. Eur J Case Rep Intern Med. 2021.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-34307844",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34307844/",
+    "title": "Orija IB, et al. Pseudohyperglycemia Secondary to High-Dose Intravenous Vitamin C Managed as Diabetic Ketoacidosis: An Endocrinological Catastrophe. AACE Clin Case Rep. 2021.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-35545234",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35545234/",
+    "title": "Yokoyama S, et al. Impact of trimethoprim on serum creatinine, sodium, and potassium concentrations in patients taking trimethoprim-sulfamethoxazole without changes in glomerular filtration rate. J Clin Pharm Ther. 2022.",
+    "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-42507286",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42507286/",
+    "title": "de Souza Almeida A, et al. Impact of creatine supplementation on kidney health: a systematic review and meta-analysis. Int Urol Nephrol. 2026.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-42660537",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42660537/",
+    "title": "Chirumamilla V, et al. Is It Hepatotoxicity? Isolated AST Elevation During Isotretinoin Therapy in an Adolescent. Pediatr Dermatol. 2026.",
+    "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-42885829",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42885829/",
+    "title": "Wróbel M, et al. [Dehydration in elderly: causes, prophylaxis and treatment]. Med Pr. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-42933321",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42933321/",
+    "title": "Bhimireddy N, et al. The implications of biotin supplementation on multiple sclerosis, hair loss conditions, and thyroid disorders. Mult Scler Relat Disord. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmid-43050022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43050022/",
+    "title": "Raihan FA, et al. Creatine supplementation and kidney function in healthy, physically active adults: a systematic review and meta-analysis and the evidence gap in directly measured glomerular filtration. Int Urol Nephrol. 2026.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-06"
+  }
+]
