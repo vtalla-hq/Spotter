@@ -3,6 +3,14 @@
  * plus bot-challenge detection and PMC license validation.
  */
 
+export const LIVERTOX_ROUTE_PREFIX = "livertox://";
+
+export function parseLivertoxRoute(route: string): string | null {
+  if (!route.startsWith(LIVERTOX_ROUTE_PREFIX)) return null;
+  const nbk = route.slice(LIVERTOX_ROUTE_PREFIX.length);
+  return /^NBK\d+$/i.test(nbk) ? nbk.toUpperCase() : null;
+}
+
 export function officialRoute(url: string): string | null {
   let parsed: URL;
   try {
@@ -47,10 +55,11 @@ export function officialRoute(url: string): string | null {
       return `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=${pmcMatch[1]}`;
     }
     // NCBI Bookshelf / LiverTox (/books/NBK<n>/):
-    // - Direct page serves Google reCAPTCHA challenge.
-    // - E-utilities efetch?db=books returns only <IdList> without full text.
-    // - NCBI litarch bulk archive (livertox_NBK547852.tar.gz) is ~188 MB, too large to fetch on demand.
-    // Therefore no lightweight official full-text route exists -> return null.
+    // Resolved locally from NCBI's official litarch bulk archive (livertox_NBK547852.tar.gz).
+    const booksMatch = path.match(/^\/books\/(NBK\d+)\/?$/i);
+    if (booksMatch) {
+      return `${LIVERTOX_ROUTE_PREFIX}${booksMatch[1].toUpperCase()}`;
+    }
     return null;
   }
 

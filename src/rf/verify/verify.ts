@@ -5,12 +5,18 @@ import { loadData, type RangefinderData } from "../data/validate.ts";
 import type { Direction, Effect, LabMarker } from "../engine/types.ts";
 import { createCachedFetcher, type Fetcher, type FetchResult } from "./fetch.ts";
 import {
+  collectNeededNbkIds,
+  createLivertoxLoader,
+  type LivertoxLoader,
+} from "./livertox.ts";
+import {
   checkPmcLicense,
   isBotChallenge,
   isPmcUrl,
   isValidOfficialDocument,
   officialLinkFallback,
   officialRoute,
+  parseLivertoxRoute,
 } from "./routes.ts";
 import {
   checkClaim,
@@ -34,7 +40,7 @@ export {
   normalizeText,
   officialRoute,
 };
-export type { Fetcher, FetchResult };
+export type { Fetcher, FetchResult, LivertoxLoader };
 
 export interface BlindOpinionMarker {
   markerId: string;
@@ -118,7 +124,7 @@ export async function checkLink(sourceUrl: string, fetcher: Fetcher): Promise<Li
   const challenged = isBotChallenge(res.status, res.body) || res.status === 403 || res.status === 203;
   if (challenged) {
     const apiRoute = officialRoute(sourceUrl);
-    if (apiRoute && apiRoute !== sourceUrl) {
+    if (apiRoute && apiRoute !== sourceUrl && parseLivertoxRoute(apiRoute) === null) {
       const apiRes = await fetcher(apiRoute);
       if (isValidOfficialDocument(sourceUrl, apiRes.status, apiRes.body)) {
         return {
@@ -173,6 +179,7 @@ export async function checkLink(sourceUrl: string, fetcher: Fetcher): Promise<Li
 export async function fetchOfficialSource(
   sourceUrl: string,
   fetcher: Fetcher,
+  livertox?: LivertoxLoader,
 ): Promise<OfficialSourceResult> {
   const route = officialRoute(sourceUrl);
   if (route === null) {
@@ -182,6 +189,47 @@ export async function fetchOfficialSource(
       nonQuotableReason: "not a quotable FDA/NIH/CC BY source",
       normalizedText: null,
       sourceHash: null,
+      fetchError: null,
+    };
+  }
+
+  const livertoxNbk = parseLivertoxRoute(route);
+  if (livertoxNbk !== null) {
+    const loader =
+      livertox ??
+      createLivertoxLoader({
+        neededNbks: [livertoxNbk],
+        fetcher,
+      });
+    const chapter = await loader.getChapter(livertoxNbk);
+    if (chapter.notLivertox) {
+      return {
+        route: null,
+        quotable: false,
+        nonQuotableReason: "not a quotable FDA/NIH/CC BY source",
+        normalizedText: null,
+        sourceHash: null,
+        fetchError: null,
+      };
+    }
+    if (!chapter.ok || !chapter.xml || chapter.xml.trim().length === 0) {
+      return {
+        route,
+        quotable: false,
+        nonQuotableReason: null,
+        normalizedText: null,
+        sourceHash: null,
+        fetchError: chapter.error ?? `official LiverTox route failed (${livertoxNbk})`,
+      };
+    }
+    const normalizedText = normalizeText(chapter.xml);
+    const sourceHash = hashNormalized(normalizedText);
+    return {
+      route,
+      quotable: true,
+      nonQuotableReason: null,
+      normalizedText,
+      sourceHash,
       fetchError: null,
     };
   }
@@ -335,6 +383,7 @@ export interface VerifyOptions {
   fetcher: Fetcher;
   blindOpinions?: BlindOpinion[];
   today?: string;
+  livertox?: LivertoxLoader;
 }
 
 export async function verifyEffects(
@@ -343,6 +392,12 @@ export async function verifyEffects(
 ): Promise<VerifyReport> {
   const { fetcher, blindOpinions = [] } = options;
   const date = options.today ?? new Date().toISOString().slice(0, 10);
+  const livertox =
+    options.livertox ??
+    createLivertoxLoader({
+      neededNbks: collectNeededNbkIds(data.citations.map((c) => c.url)),
+      fetcher,
+    });
 
   const substancesById = new Map(data.substances.map((s) => [s.id, s]));
   const markersById = new Map(data.markers.map((m) => [m.id, m]));
@@ -368,7 +423,7 @@ export async function verifyEffects(
   async function getSource(url: string): Promise<OfficialSourceResult> {
     const existing = sourceCache.get(url);
     if (existing) return existing;
-    const res = await fetchOfficialSource(url, fetcher);
+    const res = await fetchOfficialSource(url, fetcher, livertox);
     sourceCache.set(url, res);
     return res;
   }
@@ -525,8 +580,18 @@ export async function verifyEffects(
   };
 }
 
-export async function verifyCi(data: RangefinderData, fetcher: Fetcher): Promise<CiResult> {
+export async function verifyCi(
+  data: RangefinderData,
+  fetcher: Fetcher,
+  livertox?: LivertoxLoader,
+): Promise<CiResult> {
   const reviewed = data.effects.filter((e) => e.reviewed);
+  const livertoxLoader =
+    livertox ??
+    createLivertoxLoader({
+      neededNbks: collectNeededNbkIds(data.citations.map((c) => c.url)),
+      fetcher,
+    });
   const linkCache = new Map<string, LinkCheckResult>();
   const sourceCache = new Map<string, OfficialSourceResult>();
   const failures: CiFailure[] = [];
@@ -547,7 +612,7 @@ export async function verifyCi(data: RangefinderData, fetcher: Fetcher): Promise
     if (hasQuote) {
       let source = sourceCache.get(effect.sourceUrl);
       if (!source) {
-        source = await fetchOfficialSource(effect.sourceUrl, fetcher);
+        source = await fetchOfficialSource(effect.sourceUrl, fetcher, livertoxLoader);
         sourceCache.set(effect.sourceUrl, source);
       }
       if (source.route !== null) {
@@ -690,6 +755,7 @@ function isDirectRun(): boolean {
 
 if (isDirectRun()) {
   const ciMode = process.argv.includes("--ci");
+  const refreshLivertox = process.argv.includes("--refresh-livertox");
   let data: RangefinderData;
   try {
     data = loadData();
@@ -701,9 +767,14 @@ if (isDirectRun()) {
   }
 
   const fetcher = createCachedFetcher();
+  const livertox = createLivertoxLoader({
+    neededNbks: collectNeededNbkIds(data.citations.map((c) => c.url)),
+    fetcher,
+    forceRefresh: refreshLivertox,
+  });
 
   if (ciMode) {
-    const result = await verifyCi(data, fetcher);
+    const result = await verifyCi(data, fetcher, livertox);
     if (result.failures.length > 0) {
       const detail = result.failures
         .map((f) => `${f.effectId} (${f.reasons.join("; ")})`)
@@ -716,7 +787,7 @@ if (isDirectRun()) {
     console.log(`CI verify OK: ${result.checkedCount} reviewed effects checked, 0 failed`);
   } else {
     const blindOpinions = loadBlindOpinions();
-    const report = await verifyEffects(data, { fetcher, blindOpinions });
+    const report = await verifyEffects(data, { fetcher, blindOpinions, livertox });
 
     // Update autoVerified / autoVerifiedAt on checked (reviewed:false) effects only.
     const verifiedById = new Map(report.results.map((r) => [r.effect.id, r.group === "pass"]));

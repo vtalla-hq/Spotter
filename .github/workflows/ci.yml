@@ -13,6 +13,12 @@ jobs:
         with:
           node-version: 26
           cache: npm
+      - id: livertox-month
+        run: echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: .cache/rf-verify/livertox
+          key: livertox-${{ hashFiles('src/rf/data/citations.json') }}-${{ steps.livertox-month.outputs.month }}
       - run: npm ci
       - run: npm run typecheck
       - run: npm run lint

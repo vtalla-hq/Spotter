@@ -1,6 +1,23 @@
+import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { Readable } from "node:stream";
+import { createGunzip, gzipSync } from "node:zlib";
 import { describe, expect, it } from "vitest";
 import type { RangefinderData } from "../data/validate.ts";
 import type { Effect, LabMarker } from "../engine/types.ts";
+import {
+  collectNeededNbkIds,
+  extractBookPartId,
+  extractLivertoxChaptersFromStream,
+  extractNbkId,
+  LIVERTOX_CACHE_TTL_MS,
+  parseBookshelfChapterPartId,
+  parseLitarchFileList,
+  shouldRefreshLivertox,
+  streamTarEntries,
+  type LivertoxIndex,
+} from "./livertox.ts";
 import {
   checkClaim,
   checkPmcLicense,
@@ -17,6 +34,7 @@ import {
   type BlindOpinion,
   type Fetcher,
   type FetchResult,
+  type LivertoxLoader,
 } from "./verify.ts";
 
 function ok(body: string, contentType = "text/html"): FetchResult {
@@ -147,8 +165,16 @@ describe("officialRoute", () => {
     expect(officialRoute(fda)).toBe(fda);
   });
 
-  it("returns null for LiverTox/Books, PubMed, DOI, PDF, and unknown hosts", () => {
-    expect(officialRoute("https://www.ncbi.nlm.nih.gov/books/NBK547925/")).toBeNull();
+  it("maps NCBI Bookshelf / LiverTox URLs to local livertox:// routes", () => {
+    expect(officialRoute("https://www.ncbi.nlm.nih.gov/books/NBK547925/")).toBe(
+      "livertox://NBK547925",
+    );
+    expect(officialRoute("https://www.ncbi.nlm.nih.gov/books/nbk548536")).toBe(
+      "livertox://NBK548536",
+    );
+  });
+
+  it("returns null for PubMed, DOI, PDF, and unknown hosts", () => {
     expect(officialRoute("https://pubmed.ncbi.nlm.nih.gov/22459616/")).toBeNull();
     expect(officialRoute("https://doi.org/10.14218/JCTH.2022.00207")).toBeNull();
     expect(officialRoute("https://pdf.hres.ca/dpd_pm/00020979.PDF")).toBeNull();
@@ -540,6 +566,360 @@ describe("verifyCi", () => {
     expect(res.failures[0].effectId).toBe("atorvastatin:alt");
     expect(res.failures[1].effectId).toBe("biotin:tsh");
     expect(res.failures[1].reasons).toContain("evidenceQuote no longer matches source");
+  });
+
+  it("loads LiverTox lazily in CI: skips bulk loader when no reviewed LiverTox effect has a quote", async () => {
+    const nbkUrl = "https://www.ncbi.nlm.nih.gov/books/NBK548536/";
+    const nbkSearch =
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=books&term=NBK548536&retmode=json";
+    let loaderCalls = 0;
+    const stubLoader: LivertoxLoader = {
+      async getChapter() {
+        loaderCalls++;
+        return { ok: true, xml: "<book-part><p>ALT elevated.</p></book-part>" };
+      },
+    };
+
+    const reviewedNoQuote = makeEffect({
+      id: "atorvastatin:alt",
+      sourceUrl: nbkUrl,
+      evidenceQuote: undefined,
+      reviewed: true,
+      reviewedBy: "md",
+      lastReviewed: "2026-12-01",
+    });
+
+    const fetcher = makeStubFetcher({
+      [nbkUrl]: ok('<!doctype html><head><base href="https://www.google.com/recaptcha/challengepage/"></head>'),
+      [nbkSearch]: ok(JSON.stringify({ esearchresult: { count: "6", idlist: ["5709654"] } }), "application/json"),
+    });
+
+    const res = await verifyCi(makeFixtureData([reviewedNoQuote]), fetcher, stubLoader);
+    expect(res).toEqual({ checkedCount: 1, failures: [] });
+    expect(loaderCalls).toBe(0);
+  });
+
+  it("verifies reviewed LiverTox quote via local loader and link via esearch fallback", async () => {
+    const nbkUrl = "https://www.ncbi.nlm.nih.gov/books/NBK548536/";
+    const nbkSearch =
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=books&term=NBK548536&retmode=json";
+    let loaderCalls = 0;
+    const stubLoader: LivertoxLoader = {
+      async getChapter(nbk) {
+        loaderCalls++;
+        expect(nbk).toBe("NBK548536");
+        return {
+          ok: true,
+          xml: `<book-part-wrapper id="Ashwagandha"><body><p>Ashwagandha has been linked to rare instances of liver injury with elevated serum ALT levels.</p></body></book-part-wrapper>`,
+        };
+      },
+    };
+
+    const reviewedLivertox = makeEffect({
+      id: "atorvastatin:alt",
+      sourceUrl: nbkUrl,
+      evidenceQuote: "Ashwagandha has been linked to rare instances of liver injury with elevated serum ALT levels.",
+      reviewed: true,
+      reviewedBy: "md",
+      lastReviewed: "2026-12-01",
+    });
+
+    const fetcher = makeStubFetcher({
+      [nbkUrl]: ok('<!doctype html><head><base href="https://www.google.com/recaptcha/challengepage/"></head>'),
+      [nbkSearch]: ok(JSON.stringify({ esearchresult: { count: "6", idlist: ["5709654"] } }), "application/json"),
+    });
+
+    const res = await verifyCi(makeFixtureData([reviewedLivertox]), fetcher, stubLoader);
+    expect(res).toEqual({ checkedCount: 1, failures: [] });
+    expect(loaderCalls).toBe(1);
+  });
+});
+
+function buildTarHeader(options: {
+  name: string;
+  size: number;
+  type?: string;
+  prefix?: string;
+}): Buffer {
+  const hdr = Buffer.alloc(512, 0);
+  Buffer.from(options.name, "utf8").copy(hdr, 0, 0, Math.min(100, Buffer.byteLength(options.name)));
+  Buffer.from("0000644\0", "ascii").copy(hdr, 100);
+  Buffer.from("0000000\0", "ascii").copy(hdr, 108);
+  Buffer.from("0000000\0", "ascii").copy(hdr, 116);
+  Buffer.from(`${options.size.toString(8).padStart(11, "0")}\0`, "ascii").copy(hdr, 124);
+  Buffer.from("00000000000\0", "ascii").copy(hdr, 136);
+  // Checksum field filled with spaces during computation.
+  hdr.fill(0x20, 148, 156);
+  hdr[156] = (options.type ?? "0").charCodeAt(0);
+  Buffer.from("ustar\0", "ascii").copy(hdr, 257);
+  Buffer.from("00", "ascii").copy(hdr, 263);
+  if (options.prefix) {
+    Buffer.from(options.prefix, "utf8").copy(
+      hdr,
+      345,
+      0,
+      Math.min(155, Buffer.byteLength(options.prefix)),
+    );
+  }
+  let checksum = 0;
+  for (let i = 0; i < 512; i++) checksum += hdr[i];
+  Buffer.from(`${checksum.toString(8).padStart(6, "0")}\0 `, "ascii").copy(hdr, 148);
+  return hdr;
+}
+
+function buildTarEntry(options: {
+  name: string;
+  content: Buffer | string;
+  type?: string;
+  prefix?: string;
+  gnuLongName?: string;
+}): Buffer {
+  const parts: Buffer[] = [];
+  if (options.gnuLongName) {
+    const longBuf = Buffer.from(`${options.gnuLongName}\0`, "utf8");
+    parts.push(buildTarHeader({ name: "././@LongLink", size: longBuf.length, type: "L" }));
+    parts.push(longBuf);
+    const longPad = (512 - (longBuf.length % 512)) % 512;
+    if (longPad > 0) parts.push(Buffer.alloc(longPad, 0));
+  }
+  const body = typeof options.content === "string" ? Buffer.from(options.content, "utf8") : options.content;
+  parts.push(
+    buildTarHeader({
+      name: options.name,
+      size: body.length,
+      type: options.type,
+      prefix: options.prefix,
+    }),
+  );
+  parts.push(body);
+  const pad = (512 - (body.length % 512)) % 512;
+  if (pad > 0) parts.push(Buffer.alloc(pad, 0));
+  return Buffer.concat(parts);
+}
+
+async function* chunkBuffer(buf: Buffer, chunkSize: number): AsyncGenerator<Buffer> {
+  for (let offset = 0; offset < buf.length; offset += chunkSize) {
+    yield buf.subarray(offset, Math.min(buf.length, offset + chunkSize));
+  }
+}
+
+describe("LiverTox tar streaming, NBK extraction, and refresh policy", () => {
+  it("streams tar entries across arbitrary chunk boundaries, handling ustar prefix and GNU long names ('L')", async () => {
+    const longPath =
+      "livertox_NBK547852/very_long_directory_name_exceeding_one_hundred_characters_for_gnu_longlink_testing/TurmericChapter.nxml";
+    const tar = Buffer.concat([
+      buildTarEntry({ name: "livertox_NBK547852/", content: "", type: "5" }),
+      buildTarEntry({ name: "livertox_NBK547852/Ashwagandha.nxml", content: "<book-part id=\"NBK548536\"><p>Ashwa</p></book-part>" }),
+      buildTarEntry({
+        prefix: "livertox_NBK547852/nested",
+        name: "GreenTea.nxml",
+        content: "<book-part><book-part-meta><book-part-id>NBK547925</book-part-id></book-part-meta></book-part>",
+      }),
+      buildTarEntry({
+        name: "truncated.nxml",
+        gnuLongName: longPath,
+        content: "<book-part-wrapper id=\"Turmeric\"><p>Curcumin</p></book-part-wrapper>",
+      }),
+      buildTarEntry({ name: "livertox_NBK547852/Ignored.pdf", content: "PDF-BINARY-DATA" }),
+      Buffer.alloc(1024, 0),
+    ]);
+
+    const entries: { name: string; text: string }[] = [];
+    await streamTarEntries(
+      chunkBuffer(tar, 137),
+      (entry) => {
+        entries.push({ name: entry.name, text: entry.content.toString("utf8") });
+      },
+      (name) => name.endsWith(".nxml"),
+    );
+
+    expect(entries).toEqual([
+      {
+        name: "livertox_NBK547852/Ashwagandha.nxml",
+        text: '<book-part id="NBK548536"><p>Ashwa</p></book-part>',
+      },
+      {
+        name: "livertox_NBK547852/nested/GreenTea.nxml",
+        text: "<book-part><book-part-meta><book-part-id>NBK547925</book-part-id></book-part-meta></book-part>",
+      },
+      {
+        name: longPath,
+        text: '<book-part-wrapper id="Turmeric"><p>Curcumin</p></book-part-wrapper>',
+      },
+      {
+        name: "livertox_NBK547852/Ignored.pdf",
+        text: "",
+      },
+    ]);
+  });
+
+  it("extracts only needed .nxml chapters from a gzipped tar stream and writes index.json", async () => {
+    const tar = Buffer.concat([
+      buildTarEntry({
+        name: "livertox_NBK547852/Ashwagandha.nxml",
+        content: `<book-part-wrapper id="Ashwagandha"><book-part-meta><book-part-id book-part-id-type="pmcid">Ashwagandha</book-part-id></book-part-meta><body><p>Ashwagandha chapter text.</p></body></book-part-wrapper>`,
+      }),
+      buildTarEntry({
+        name: "livertox_NBK547852/Direct.nxml",
+        content: `<book-part id="NBK547925"><body><p>Green Tea chapter text.</p></body></book-part>`,
+      }),
+      buildTarEntry({
+        name: "livertox_NBK547852/Unneeded.nxml",
+        content: `<book-part-wrapper id="Acetaminophen"><book-part-meta><book-part-id>Acetaminophen</book-part-id></book-part-meta><body><p>Not needed.</p></body></book-part-wrapper>`,
+      }),
+      Buffer.alloc(1024, 0),
+    ]);
+    const gz = gzipSync(tar);
+    const tmpDir = mkdtempSync(join(tmpdir(), "rf-livertox-test-"));
+
+    try {
+      const gunzip = createGunzip();
+      const stream = Readable.from([gz]).pipe(gunzip);
+      const index = await extractLivertoxChaptersFromStream(stream, {
+        neededNbks: ["NBK548536", "NBK547925"],
+        partIdToNbk: new Map([["ashwagandha", "NBK548536"]]),
+        cacheDir: tmpDir,
+        sourceUrl: "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+        now: Date.parse("2026-12-06T12:00:00.000Z"),
+      });
+
+      expect(index).toEqual({
+        fetchedAt: "2026-12-06T12:00:00.000Z",
+        sourceUrl: "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+        chapters: {
+          NBK548536: "NBK548536.nxml",
+          NBK547925: "NBK547925.nxml",
+        },
+      });
+      expect(readFileSync(join(tmpDir, "NBK548536.nxml"), "utf8")).toContain("Ashwagandha chapter text.");
+      expect(readFileSync(join(tmpDir, "NBK547925.nxml"), "utf8")).toContain("Green Tea chapter text.");
+      expect(existsSync(join(tmpDir, "Acetaminophen.nxml"))).toBe(false);
+      expect(JSON.parse(readFileSync(join(tmpDir, "index.json"), "utf8"))).toEqual(index);
+    } finally {
+      rmSync(tmpDir, { recursive: true, force: true });
+    }
+  });
+
+  it("extracts NBK IDs and BITS book-part IDs accurately without prose false positives", () => {
+    expect(
+      extractNbkId(`<book-part><book-part-meta><book-part-id>NBK548536</book-part-id></book-part-meta></book-part>`),
+    ).toBe("NBK548536");
+    expect(extractNbkId(`<book-part-wrapper id="nbk547925"><body></body></book-part-wrapper>`)).toBe(
+      "NBK547925",
+    );
+    expect(extractNbkId(`<book-part><p>Accession NBK548561</p></book-part>`)).toBe("NBK548561");
+    // Real LiverTox XML with pmcid book-part-id and incidental NBK reference in prose -> null
+    expect(
+      extractNbkId(
+        `<book-part-wrapper id="Venlafaxine"><book-part-meta><book-part-id book-part-id-type="pmcid">Venlafaxine</book-part-id></book-part-meta><body><p>See NBK548536 for comparison.</p></body></book-part-wrapper>`,
+      ),
+    ).toBeNull();
+    expect(extractNbkId(`<book-part><p>No accession here</p></book-part>`)).toBeNull();
+
+    expect(
+      extractBookPartId(
+        `<book-part-wrapper id="GreenTea"><book-part-meta><book-part-id book-part-id-type="pmcid">GreenTea</book-part-id></book-part-meta></book-part-wrapper>`,
+      ),
+    ).toBe("GreenTea");
+    expect(extractBookPartId(`<book-part><p>Body</p></book-part>`, "livertox_NBK547852/Turmeric.nxml")).toBe(
+      "Turmeric",
+    );
+  });
+
+  it("parses litarch file_list.txt, Bookshelf esummary records, and citation NBK URLs", () => {
+    const fileList = [
+      "2026-12-01 02:43:18",
+      "03/56/styleguide_NBK988.tar.gz\tThe NCBI Style Guide\tNCBI\t2004\tNBK988\t2026-11-08 03:53:45",
+      "29/31/livertox_NBK547852.tar.gz\tLiverTox\tNIDDK\t2012\tNBK547852\t2026-12-01 02:41:02",
+    ].join("\n");
+    expect(parseLitarchFileList(fileList)).toBe(
+      "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+    );
+    expect(parseLitarchFileList("03/56/styleguide_NBK988.tar.gz\tStyle\tNCBI\t2004\tNBK988\t2026-11-08")).toBeNull();
+
+    expect(
+      parseBookshelfChapterPartId({
+        book: "livertox",
+        bookaccessionid: "NBK547852",
+        id: "livertox/Ashwagandha/table/Ashwagandha.Tc/PMC",
+        bookinfo: `<Info><Path><Parent id="Ashwagandha" role="document" type="chapter" uid="4855778"><Title>Ashwagandha</Title></Parent></Path></Info>`,
+      }),
+    ).toEqual({ isLivertox: true, partId: "Ashwagandha" });
+    expect(
+      parseBookshelfChapterPartId({
+        book: "styleguide",
+        bookaccessionid: "NBK988",
+        id: "styleguide/PMC",
+      }),
+    ).toEqual({ isLivertox: false, partId: null });
+
+    expect(
+      collectNeededNbkIds([
+        "https://www.ncbi.nlm.nih.gov/books/NBK548561/",
+        "https://www.ncbi.nlm.nih.gov/books/nbk547925/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+        "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+      ]),
+    ).toEqual(["NBK547925", "NBK548536", "NBK548561"]);
+  });
+
+  it("enforces the 30-day + completeness + forceRefresh LiverTox cache policy", () => {
+    const now = Date.parse("2026-12-06T00:00:00.000Z");
+    const freshIndex: LivertoxIndex = {
+      fetchedAt: new Date(now - 10 * 24 * 60 * 60 * 1000).toISOString(),
+      sourceUrl: "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+      chapters: {
+        NBK548536: "NBK548536.nxml",
+        NBK547925: "NBK547925.nxml",
+      },
+    };
+    const needed = ["NBK548536", "NBK547925"];
+
+    // Fresh + all needed chapters present -> reuse
+    expect(
+      shouldRefreshLivertox(freshIndex, needed, { now, chapterExists: () => true }),
+    ).toBe(false);
+
+    // Missing index -> refresh
+    expect(shouldRefreshLivertox(null, needed, { now })).toBe(true);
+
+    // >= 30 days old -> refresh
+    const staleIndex: LivertoxIndex = {
+      ...freshIndex,
+      fetchedAt: new Date(now - LIVERTOX_CACHE_TTL_MS).toISOString(),
+    };
+    expect(
+      shouldRefreshLivertox(staleIndex, needed, { now, chapterExists: () => true }),
+    ).toBe(true);
+
+    // Missing a needed NBK in index -> refresh
+    expect(
+      shouldRefreshLivertox(freshIndex, [...needed, "NBK548561"], {
+        now,
+        chapterExists: () => true,
+      }),
+    ).toBe(true);
+
+    // Chapter listed in index but file missing on disk -> refresh
+    expect(
+      shouldRefreshLivertox(freshIndex, needed, {
+        now,
+        chapterExists: (nbk) => nbk !== "NBK547925",
+      }),
+    ).toBe(true);
+
+    // --refresh-livertox forces refresh even when fresh and complete
+    expect(
+      shouldRefreshLivertox(freshIndex, needed, {
+        now,
+        forceRefresh: true,
+        chapterExists: () => true,
+      }),
+    ).toBe(true);
+
+    // Nothing needed -> no refresh
+    expect(shouldRefreshLivertox(null, [], { now })).toBe(false);
   });
 });
 
