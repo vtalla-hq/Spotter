@@ -266,6 +266,13 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-10299204",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299204/",
+    "title": "Rukstela A, et al. Bodybuilding Coaching Strategies Meet Evidence-Based Recommendations: A Qualitative Approach. J Funct Morphol Kinesiol. 2023.",
+    "sourceType": "other",
+    "accessed": "2026-12-06"
+  },
+  {
     "id": "pmc-10304644",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10304644/",
     "title": "James A, et al. Biotin induced biochemical hyperthyroidism: a case report and review of the literature. J Med Case Rep. 2023.",
@@ -277,6 +284,13 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10370872/",
     "title": "Rave TE, et al. Hypokalemic Hypophosphatemic Thyrotoxic Periodic Paralysis Associated with Bipolar Disorder Therapy. Cureus. 2023.",
     "sourceType": "case-report",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-11217721",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11217721/",
+    "title": "Fadhil EB, et al. Impact of coenzyme Q10 as an adjuvant therapy to letrozole on spermiogram results and sex hormone levels in Iraqi men with infertility; randomized open label comparative study. F1000Res. 2024.",
+    "sourceType": "rct",
     "accessed": "2026-12-06"
   },
   {
@@ -312,6 +326,13 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250273/",
     "title": "Tóth LI, et al. Semaglutide Improves Lipid Subfraction Profiles in Type 2 Diabetes: Insights from a One-Year Follow-Up Study. Int J Mol Sci. 2025.",
     "sourceType": "cohort",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-12311314",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12311314/",
+    "title": "Wen J, et al. The Potential of SARMs and Antimyostatin Agents in Addressing Lean Body Mass Loss From GLP‐1 Agonists: A Literature Review. J Diabetes. 2025.",
+    "sourceType": "review",
     "accessed": "2026-12-06"
   },
   {
@@ -406,6 +427,20 @@
     "accessed": "2026-12-06"
   },
   {
+    "id": "pmc-13573689",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573689/",
+    "title": "Chen JJ, et al. Diagnostic accuracy of the blood urea-to-creatinine ratio for differentiating AKI etiologies and dialysis prediction in adults: A systematic review and meta-analysis. Clinics (Sao Paulo). 2026.",
+    "sourceType": "meta-analysis",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-13608918",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13608918/",
+    "title": "Phongphithakchai A, et al. Point-of-Care Assessment of Kidney Function in Chronic Kidney Disease: Current Technologies and Future Perspectives. Med Sci (Basel). 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
     "id": "pmc-13685495",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685495/",
     "title": "Chirchir C, et al. Beware the Muscle: Silent Exercise-Induced Aminotransferase Elevation as a Diagnostic Pitfall in Hepatology and Pretreatment Screening. Case Rep Gastrointest Med. 2026.",
@@ -430,6 +465,13 @@
     "id": "pmc-13824577",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824577/",
     "title": "Liberto R, et al. Popularity Without Proof: A Narrative Review of Peptide Adjuncts to Testosterone Therapy in Body Composition and Functional-Driven Use. Am J Mens Health. 2026.",
+    "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-3568739",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568739/",
+    "title": "Kibirige D, et al. Spectrum of lithium induced thyroid abnormalities: a current perspective. Thyroid Res. 2013.",
     "sourceType": "review",
     "accessed": "2026-12-06"
   },
@@ -543,6 +585,13 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453457/",
     "title": "Keirns BH, et al. Fasting, non-fasting and postprandial triglycerides for screening cardiometabolic risk. J Nutr Sci. 2021.",
     "sourceType": "review",
+    "accessed": "2026-12-06"
+  },
+  {
+    "id": "pmc-9463328",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9463328/",
+    "title": "Connor J, et al. Effect of rapid weight loss incorporating hot salt water immersion on changes in body mass, blood markers, and indices of performance in male mixed martial arts athletes. Eur J Appl Physiol. 2022.",
+    "sourceType": "rct",
     "accessed": "2026-12-06"
   },
   {

@@ -203,10 +203,11 @@
     "evidence": "B",
     "citationIds": [
       "pmid-15001605",
-      "pmc-4870856"
+      "pmc-4870856",
+      "pmc-11217721"
     ],
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870856/",
-    "evidenceQuote": "Aromatase inhibition resulted in a 20.5% increase in plasma total T",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11217721/",
+    "evidenceQuote": "Administration of letrozole can lead to increased testosterone and decreased estradiol production.",
     "reviewed": false
   },
   {
@@ -1031,10 +1032,12 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-23844963"
+      "pmid-23844963",
+      "pmc-10299204"
     ],
     "askDoctorIf": "Worth seeking prompt clinical assessment if elevated CK is accompanied by chest pain, palpitations, or severe muscle cramps.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23844963/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299204/",
+    "evidenceQuote": "recreational usage of clenbuterol due to adverse reactions such as tachycardia, widened pulse pressure, tachypnea, hypokalemia, hyperglycemia, increases in troponin and creatine phosphokinase",
     "reviewed": false
   },
   {
@@ -1200,7 +1203,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician whether free T4 and TSH should be used instead of total T4 to assess thyroid status.",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
-    "evidenceQuote": "Increased thyroid-binding globulin (TBG) leading to increased circulating total thyroid hormone",
+    "evidenceQuote": "Increased thyroid-binding globulin (TBG) leading to increased circulating total thyroid hormone, as measured by protein-bound iodine (PBI), T4 by column or by radioimmunoassay.",
     "reviewed": false
   },
   {
@@ -1282,11 +1285,12 @@
     "citationIds": [
       "pmid-42885829",
       "pmid-31204514",
-      "pmc-7733275"
+      "pmc-7733275",
+      "pmc-13573689"
     ],
     "askDoctorIf": "Worth discussing with your clinician if creatinine remains elevated after rehydrating or is accompanied by low urine output.",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733275/",
-    "evidenceQuote": "significantly elevated creatinine levels among both males and females during the dry season were observed in this study.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573689/",
+    "evidenceQuote": "Pre-renal AKI, also referred to as pre-renal azotemia, is characterized by a potentially reversible increase in serum creatinine due to reduced renal perfusion.",
     "reviewed": false
   },
   {
@@ -1310,11 +1314,12 @@
     "citationIds": [
       "pmid-42885829",
       "pmid-27206642",
-      "pmc-7790625"
+      "pmc-7790625",
+      "pmc-9463328"
     ],
     "askDoctorIf": "Worth discussing a repeat well-hydrated CBC with your clinician if hematocrit is unexpectedly above range.",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790625/",
-    "evidenceQuote": "More rapid (<1 hr) increases in hematocrit can occur due to a reduction in blood plasma volume (hemoconcentration), which happens during exercise and dehydration",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9463328/",
+    "evidenceQuote": "Blood urea nitrogen, creatinine, sodium, chloride, hemoglobin, and hematocrit were increased (all P < 0.05), and plasma volume was decreased",
     "reviewed": false
   },
   {
@@ -1339,11 +1344,12 @@
       "pmid-42885829",
       "pmid-27206642",
       "pmid-31204514",
-      "pmc-7733275"
+      "pmc-7733275",
+      "pmc-13573689"
     ],
     "askDoctorIf": "Worth discussing hydration status and repeat kidney labs with your clinician if urea is elevated.",
-    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733275/",
-    "evidenceQuote": "creatinine, urea and potassium levels were significantly higher during the dry season than observed in the rainy season.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573689/",
+    "evidenceQuote": "In pre-renal AKI status, the renal perfusion is reduced, which enhances tubular urea reabsorption, leading to a disproportionately elevated BUN relative to creatinine",
     "reviewed": false
   },
   {
@@ -2201,7 +2207,7 @@
       "pmc-6844348"
     ],
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6844348/",
-    "evidenceQuote": "Mean testosterone improved by 49.9% from a baseline of 362 ng/dL",
+    "evidenceQuote": "We observed significant increases in testosterone over an average therapy duration of 6 months.",
     "reviewed": false
   },
   {
@@ -2862,11 +2868,12 @@
     "evidence": "A",
     "citationIds": [
       "pmid-22265699",
-      "dailymed-lithium"
+      "dailymed-lithium",
+      "pmc-3568739"
     ],
     "askDoctorIf": "Worth discussing routine thyroid function monitoring with your clinician during lithium therapy.",
-    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7f5b69a-c2a1-4586-a189-1475d41387c0",
-    "evidenceQuote": "Some reports of nephrogenic diabetes insipidus, hyperparathyroidism, and hypothyroidism which persist after lithium discontinuation have been received.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568739/",
+    "evidenceQuote": "The initial inhibition of thyroid hormone synthesis and release by lithium results into increased TSH concentrations leading to thyroid enlargement.",
     "reviewed": false
   },
   {
@@ -4229,9 +4236,11 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-22459616"
+      "pmid-22459616",
+      "pmc-12311314"
     ],
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12311314/",
+    "evidenceQuote": "Decreases in serum triglycerides, total cholesterol, and high‐density lipoprotein were found as well",
     "reviewed": false
   },
   {
@@ -6812,11 +6821,13 @@
     },
     "evidence": "C",
     "citationIds": [
-      "pmid-16259800"
+      "pmid-16259800",
+      "pmc-13608918"
     ],
     "askDoctorIf": "Worth mentioning very high-dose vitamin C intake to your clinician or lab if serum creatinine is unexpectedly elevated.",
     "caveats": "Clinically noticeable primarily at very high serum concentrations (such as high-dose IV infusions); susceptibility varies by analyzer.",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16259800/",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13608918/",
+    "evidenceQuote": "Certain medications, including cephalosporins, dopamine, dobutamine, ascorbic acid, and acetaminophen, may interfere analytically with selected creatinine methodologies",
     "reviewed": false
   },
   {
