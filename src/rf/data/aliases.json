@@ -24,6 +24,24 @@
     "region": "US"
   },
   {
+    "text": "Abstral",
+    "substanceId": "fentanyl",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "acarbos",
+    "substanceId": "acarbose",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Acarbose",
+    "substanceId": "acarbose",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "Accutane",
     "substanceId": "isotretinoin",
     "type": "brand",
@@ -36,6 +54,72 @@
     "region": "US"
   },
   {
+    "text": "acetaminofen",
+    "substanceId": "acetaminophen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Acetaminophen",
+    "substanceId": "acetaminophen",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "acetazolamide",
+    "substanceId": "acetazolamide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "acetazolimide",
+    "substanceId": "acetazolamide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "acetominophen",
+    "substanceId": "acetaminophen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Aciphex",
+    "substanceId": "rabeprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Aciphex Sprinkle",
+    "substanceId": "rabeprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Aclasta",
+    "substanceId": "zoledronic-acid",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Actigall",
+    "substanceId": "ursodiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Actiq",
+    "substanceId": "fentanyl",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Actos",
+    "substanceId": "pioglitazone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "acutane",
     "substanceId": "isotretinoin",
     "type": "misspelling",
@@ -46,6 +130,12 @@
     "substanceId": "nifedipine",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Adcirca",
+    "substanceId": "tadalafil",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "adderal",
@@ -78,9 +168,57 @@
     "region": "any"
   },
   {
+    "text": "Adenuric",
+    "substanceId": "febuxostat",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Advil",
+    "substanceId": "ibuprofen",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "albuteral",
+    "substanceId": "albuterol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "albuterol",
+    "substanceId": "albuterol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "albuterol sulfate",
+    "substanceId": "albuterol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "Aldactone",
     "substanceId": "spironolactone",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "alendronat",
+    "substanceId": "alendronate",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Alendronate",
+    "substanceId": "alendronate",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "alendronate sodium",
+    "substanceId": "alendronate",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -90,8 +228,74 @@
     "region": "CA"
   },
   {
+    "text": "Aleve",
+    "substanceId": "naproxen",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Alirocumab",
+    "substanceId": "alirocumab",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Alkindi Sprinkle",
+    "substanceId": "hydrocortisone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Alli",
+    "substanceId": "orlistat",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "allopurinal",
+    "substanceId": "allopurinol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "allopurinol",
+    "substanceId": "allopurinol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "allopurinole",
+    "substanceId": "allopurinol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Aloprim",
+    "substanceId": "allopurinol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Altace",
     "substanceId": "ramipril",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Altoprev",
+    "substanceId": "lovastatin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Alyq",
+    "substanceId": "tadalafil",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Amaryl",
+    "substanceId": "glimepiride",
     "type": "brand",
     "region": "any"
   },
@@ -117,6 +321,24 @@
     "text": "amiloride",
     "substanceId": "amiloride",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "amiodarome",
+    "substanceId": "amiodarone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Amiodarone",
+    "substanceId": "amiodarone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "amiodorone",
+    "substanceId": "amiodarone",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -162,6 +384,12 @@
     "region": "any"
   },
   {
+    "text": "Amrix",
+    "substanceId": "cyclobenzaprine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "amylin analog",
     "substanceId": "cagrilintide",
     "type": "generic",
@@ -176,6 +404,12 @@
   {
     "text": "Anafranil",
     "substanceId": "clomipramine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Anaprox",
+    "substanceId": "naproxen",
     "type": "brand",
     "region": "any"
   },
@@ -198,9 +432,39 @@
     "region": "any"
   },
   {
+    "text": "Antara",
+    "substanceId": "fenofibrate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "AOD9604",
     "substanceId": "aod-9604",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "APAP",
+    "substanceId": "acetaminophen",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Apixaban",
+    "substanceId": "apixaban",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "apixaben",
+    "substanceId": "apixaban",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "apixiban",
+    "substanceId": "apixaban",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -210,8 +474,38 @@
     "region": "US"
   },
   {
+    "text": "Apo-Clopidogrel",
+    "substanceId": "clopidogrel",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Apo-Gemfibrozil",
+    "substanceId": "gemfibrozil",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Apresoline",
     "substanceId": "hydralazine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Apriso",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Aptiom",
+    "substanceId": "eslicarbazepine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Aricept",
+    "substanceId": "donepezil",
     "type": "brand",
     "region": "any"
   },
@@ -240,10 +534,28 @@
     "region": "any"
   },
   {
+    "text": "Arnuity Ellipta",
+    "substanceId": "fluticasone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Aromasin",
     "substanceId": "aromatase-inhibitor",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Asacol",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Asacol HD",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "ascorbic acid",
@@ -256,6 +568,18 @@
     "substanceId": "ashwagandha",
     "type": "misspelling",
     "region": "any"
+  },
+  {
+    "text": "Aspirin 81 mg",
+    "substanceId": "aspirin-low-dose",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Aspruzyo Sprinkle",
+    "substanceId": "ranolazine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Atacand",
@@ -336,6 +660,42 @@
     "region": "any"
   },
   {
+    "text": "Azulfidine",
+    "substanceId": "sulfasalazine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Azulfidine EN-tabs",
+    "substanceId": "sulfasalazine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Baby aspirin",
+    "substanceId": "aspirin-low-dose",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Baclofen",
+    "substanceId": "baclofen",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "baclofin",
+    "substanceId": "baclofen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "baclophen",
+    "substanceId": "baclofen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Bactrim",
     "substanceId": "trimethoprim-sulfamethoxazole",
     "type": "brand",
@@ -348,10 +708,40 @@
     "region": "US"
   },
   {
+    "text": "baking soda",
+    "substanceId": "sodium-bicarbonate",
+    "type": "slang",
+    "region": "any"
+  },
+  {
     "text": "baktrim",
     "substanceId": "trimethoprim-sulfamethoxazole",
     "type": "misspelling",
     "region": "any"
+  },
+  {
+    "text": "Bayer Aspirin",
+    "substanceId": "aspirin-low-dose",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Belbuca",
+    "substanceId": "buprenorphine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Bempedoic acid",
+    "substanceId": "bempedoic-acid",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Benemid",
+    "substanceId": "probenecid",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Benicar",
@@ -364,6 +754,36 @@
     "substanceId": "metoprolol",
     "type": "brand",
     "region": "CA"
+  },
+  {
+    "text": "Betapace",
+    "substanceId": "sotalol",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Betapace AF",
+    "substanceId": "sotalol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "bicarb",
+    "substanceId": "sodium-bicarbonate",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "bicarbonate of soda",
+    "substanceId": "sodium-bicarbonate",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Binosto",
+    "substanceId": "alendronate",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "bioten",
@@ -420,9 +840,57 @@
     "region": "any"
   },
   {
+    "text": "Bonsity",
+    "substanceId": "teriparatide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "BPC157",
     "substanceId": "bpc-157",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Brilinta",
+    "substanceId": "ticagrelor",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Brilique",
+    "substanceId": "ticagrelor",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Brixadi",
+    "substanceId": "buprenorphine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "bromocriptin",
+    "substanceId": "bromocriptine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Bromocriptine",
+    "substanceId": "bromocriptine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "budesinide",
+    "substanceId": "budesonide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "budesonide",
+    "substanceId": "budesonide",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -444,9 +912,27 @@
     "region": "US"
   },
   {
+    "text": "bupenorphine",
+    "substanceId": "buprenorphine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "bupirone",
     "substanceId": "buspirone",
     "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "buprenorfine",
+    "substanceId": "buprenorphine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Buprenorphine",
+    "substanceId": "buprenorphine",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -492,6 +978,42 @@
     "region": "any"
   },
   {
+    "text": "Butrans",
+    "substanceId": "buprenorphine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Bydureon",
+    "substanceId": "exenatide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Bydureon BCise",
+    "substanceId": "exenatide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Byetta",
+    "substanceId": "exenatide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "cabergolin",
+    "substanceId": "cabergoline",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Cabergoline",
+    "substanceId": "cabergoline",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "CagriSema",
     "substanceId": "cagrilintide",
     "type": "brand",
@@ -504,9 +1026,33 @@
     "region": "US"
   },
   {
+    "text": "calcium acetate",
+    "substanceId": "calcium-acetate",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "calcium acetate phosphate binder",
+    "substanceId": "calcium-acetate",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "Camellia sinensis",
     "substanceId": "green-tea-extract",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Canagliflozin",
+    "substanceId": "canagliflozin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "canaglifozin",
+    "substanceId": "canagliflozin",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -518,6 +1064,48 @@
   {
     "text": "candesartan",
     "substanceId": "candesartan",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "carbadopa",
+    "substanceId": "levodopa-carbidopa",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "carbamazapine",
+    "substanceId": "carbamazepine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Carbamazepine",
+    "substanceId": "carbamazepine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Carbatrol",
+    "substanceId": "carbamazepine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "carbemazepine",
+    "substanceId": "carbamazepine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "carbidopa-levodopa",
+    "substanceId": "levodopa-carbidopa",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "carbidopa/levodopa",
+    "substanceId": "levodopa-carbidopa",
     "type": "generic",
     "region": "any"
   },
@@ -570,6 +1158,12 @@
     "region": "any"
   },
   {
+    "text": "Cataflam",
+    "substanceId": "diclofenac",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Catapres",
     "substanceId": "clonidine",
     "type": "brand",
@@ -588,9 +1182,27 @@
     "region": "any"
   },
   {
+    "text": "Celebrex",
+    "substanceId": "celecoxib",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Celecoxib",
+    "substanceId": "celecoxib",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "Celexa",
     "substanceId": "citalopram",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "celicoxib",
+    "substanceId": "celecoxib",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -630,6 +1242,30 @@
     "region": "any"
   },
   {
+    "text": "Cialis",
+    "substanceId": "tadalafil",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "cinacalcet",
+    "substanceId": "cinacalcet",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "cinacalcet hydrochloride",
+    "substanceId": "cinacalcet",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "cinacalset",
+    "substanceId": "cinacalcet",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Cipralex",
     "substanceId": "escitalopram",
     "type": "brand",
@@ -664,6 +1300,12 @@
     "substanceId": "clenbuterol",
     "type": "slang",
     "region": "any"
+  },
+  {
+    "text": "Climara",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Clomid",
@@ -726,6 +1368,24 @@
     "region": "any"
   },
   {
+    "text": "clopidigrel",
+    "substanceId": "clopidogrel",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Clopidogrel",
+    "substanceId": "clopidogrel",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "clopidogril",
+    "substanceId": "clopidogrel",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "clorthalidone",
     "substanceId": "chlorthalidone",
     "type": "misspelling",
@@ -768,10 +1428,52 @@
     "region": "any"
   },
   {
+    "text": "colchicene",
+    "substanceId": "colchicine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "colchicin",
+    "substanceId": "colchicine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Colchicine",
+    "substanceId": "colchicine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Colcrys",
+    "substanceId": "colchicine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Concerta",
     "substanceId": "methylphenidate",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Constulose",
+    "substanceId": "lactulose",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "contrast dye",
+    "substanceId": "iodinated-contrast-media",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "ConZip",
+    "substanceId": "tramadol",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "copper peptide",
@@ -780,8 +1482,38 @@
     "region": "any"
   },
   {
+    "text": "Cordarone",
+    "substanceId": "amiodarone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "Coreg",
     "substanceId": "carvedilol",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Cortef",
+    "substanceId": "hydrocortisone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Cortiment",
+    "substanceId": "budesonide",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "coumaden",
+    "substanceId": "warfarin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Coumadin",
+    "substanceId": "warfarin",
     "type": "brand",
     "region": "any"
   },
@@ -816,6 +1548,18 @@
     "region": "any"
   },
   {
+    "text": "Crestor",
+    "substanceId": "rosuvastatin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "CT contrast",
+    "substanceId": "iodinated-contrast-media",
+    "type": "slang",
+    "region": "any"
+  },
+  {
     "text": "Curcuma longa",
     "substanceId": "turmeric",
     "type": "generic",
@@ -826,6 +1570,30 @@
     "substanceId": "turmeric",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "cyclobenzaprin",
+    "substanceId": "cyclobenzaprine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Cyclobenzaprine",
+    "substanceId": "cyclobenzaprine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "cyclobenzeprine",
+    "substanceId": "cyclobenzaprine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Cycloset",
+    "substanceId": "bromocriptine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Cymbalta",
@@ -840,9 +1608,69 @@
     "region": "any"
   },
   {
+    "text": "Dabigatran",
+    "substanceId": "dabigatran",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "dabigatren",
+    "substanceId": "dabigatran",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "dabigitran",
+    "substanceId": "dabigatran",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Dantrium",
+    "substanceId": "dantrolene",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "dantrolein",
+    "substanceId": "dantrolene",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "dantrolen",
+    "substanceId": "dantrolene",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Dantrolene",
+    "substanceId": "dantrolene",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Dapagliflozin",
+    "substanceId": "dapagliflozin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "dapaglifozin",
+    "substanceId": "dapagliflozin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "dbol",
     "substanceId": "methandrostenolone",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "DDAVP",
+    "substanceId": "desmopressin",
+    "type": "brand",
     "region": "any"
   },
   {
@@ -858,10 +1686,28 @@
     "region": "any"
   },
   {
+    "text": "Decadron",
+    "substanceId": "dexamethasone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "dehydration",
     "substanceId": "dehydrated",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "Deltasone",
+    "substanceId": "prednisone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Delzicol",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Demadex",
@@ -870,8 +1716,26 @@
     "region": "US"
   },
   {
+    "text": "Denosumab",
+    "substanceId": "denosumab",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "denosumib",
+    "substanceId": "denosumab",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Depacon",
     "substanceId": "valproate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Depade",
+    "substanceId": "naltrexone",
     "type": "brand",
     "region": "US"
   },
@@ -894,6 +1758,24 @@
     "region": "US"
   },
   {
+    "text": "Depo-Medrol",
+    "substanceId": "methylprednisolone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Depo-Provera",
+    "substanceId": "medroxyprogesterone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Depo-SubQ Provera 104",
+    "substanceId": "medroxyprogesterone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Depo-Testosterone",
     "substanceId": "testosterone",
     "type": "brand",
@@ -903,6 +1785,24 @@
     "text": "designer steroid",
     "substanceId": "prohormone-supplement",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "desmopresin",
+    "substanceId": "desmopressin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Desmopressin",
+    "substanceId": "desmopressin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "desmopressin acetate",
+    "substanceId": "desmopressin",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -924,8 +1824,134 @@
     "region": "any"
   },
   {
+    "text": "dexametasone",
+    "substanceId": "dexamethasone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Dexamethasone",
+    "substanceId": "dexamethasone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Dexamethasone Intensol",
+    "substanceId": "dexamethasone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "dexamethazone",
+    "substanceId": "dexamethasone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Dexasone",
+    "substanceId": "dexamethasone",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Dhivy",
+    "substanceId": "levodopa-carbidopa",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "DiaBeta",
+    "substanceId": "glyburide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Diamicron",
+    "substanceId": "gliclazide",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Diamicron MR",
+    "substanceId": "gliclazide",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Diamox",
+    "substanceId": "acetazolamide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Diamox Sequels",
+    "substanceId": "acetazolamide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "Dianabol",
     "substanceId": "methandrostenolone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "diclofanac",
+    "substanceId": "diclofenac",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Diclofenac",
+    "substanceId": "diclofenac",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "diclofenac potassium",
+    "substanceId": "diclofenac",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "diclofenac sodium",
+    "substanceId": "diclofenac",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "diclofenic",
+    "substanceId": "diclofenac",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "digaxin",
+    "substanceId": "digoxin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Digitek",
+    "substanceId": "digoxin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "digoxen",
+    "substanceId": "digoxin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Digoxin",
+    "substanceId": "digoxin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Dilantin",
+    "substanceId": "phenytoin",
     "type": "brand",
     "region": "any"
   },
@@ -948,6 +1974,18 @@
     "region": "any"
   },
   {
+    "text": "Ditropan",
+    "substanceId": "oxybutynin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Ditropan XL",
+    "substanceId": "oxybutynin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "divalproex",
     "substanceId": "valproate",
     "type": "misspelling",
@@ -960,9 +1998,45 @@
     "region": "any"
   },
   {
+    "text": "Divigel",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "DNP",
     "substanceId": "dinitrophenol",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Dolophine",
+    "substanceId": "methadone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "donepazil",
+    "substanceId": "donepezil",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Donepezil",
+    "substanceId": "donepezil",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "donepizil",
+    "substanceId": "donepezil",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Dostinex",
+    "substanceId": "cabergoline",
+    "type": "brand",
     "region": "any"
   },
   {
@@ -990,9 +2064,33 @@
     "region": "any"
   },
   {
+    "text": "Dronedarone",
+    "substanceId": "dronedarone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "dronedirone",
+    "substanceId": "dronedarone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "dry before blood test",
     "substanceId": "dehydrated",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "dulaglutid",
+    "substanceId": "dulaglutide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Dulaglutide",
+    "substanceId": "dulaglutide",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -1014,6 +2112,30 @@
     "region": "any"
   },
   {
+    "text": "Duopa",
+    "substanceId": "levodopa-carbidopa",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Duphalac",
+    "substanceId": "lactulose",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Duragesic",
+    "substanceId": "fentanyl",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Durlaza",
+    "substanceId": "aspirin-low-dose",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "dutasteride",
     "substanceId": "finasteride-dutasteride",
     "type": "generic",
@@ -1022,6 +2144,18 @@
   {
     "text": "Dyrenium",
     "substanceId": "triamterene",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Ebixa",
+    "substanceId": "memantine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "EC-Naprosyn",
+    "substanceId": "naproxen",
     "type": "brand",
     "region": "any"
   },
@@ -1044,10 +2178,28 @@
     "region": "any"
   },
   {
+    "text": "Ecotrin",
+    "substanceId": "aspirin-low-dose",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Edluar",
     "substanceId": "zolpidem",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Edoxaban",
+    "substanceId": "edoxaban",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "edoxiban",
+    "substanceId": "edoxaban",
+    "type": "misspelling",
+    "region": "any"
   },
   {
     "text": "Effexor",
@@ -1058,6 +2210,12 @@
   {
     "text": "Effexor XR",
     "substanceId": "venlafaxine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Effient",
+    "substanceId": "prasugrel",
     "type": "brand",
     "region": "any"
   },
@@ -1078,6 +2236,36 @@
     "substanceId": "amitriptyline",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Elepsia XR",
+    "substanceId": "levetiracetam",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Eliphos",
+    "substanceId": "calcium-acetate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Eliquis",
+    "substanceId": "apixaban",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Elixophyllin",
+    "substanceId": "theophylline",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Eltroxin",
+    "substanceId": "levothyroxine",
+    "type": "brand",
+    "region": "CA"
   },
   {
     "text": "Emergen-C",
@@ -1122,6 +2310,36 @@
     "region": "any"
   },
   {
+    "text": "Enoxaparin",
+    "substanceId": "enoxaparin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "enoxaparine",
+    "substanceId": "enoxaparin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "enoxiparin",
+    "substanceId": "enoxaparin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Entocort",
+    "substanceId": "budesonide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Entocort EC",
+    "substanceId": "budesonide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "Entresto",
     "substanceId": "sacubitril-valsartan",
     "type": "brand",
@@ -1134,6 +2352,12 @@
     "region": "any"
   },
   {
+    "text": "Enulose",
+    "substanceId": "lactulose",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Epaned",
     "substanceId": "enalapril",
     "type": "brand",
@@ -1144,6 +2368,12 @@
     "substanceId": "ephedrine",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "Epitol",
+    "substanceId": "carbamazepine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Epival",
@@ -1188,6 +2418,12 @@
     "region": "CA"
   },
   {
+    "text": "Eprontia",
+    "substanceId": "topiramate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Epuris",
     "substanceId": "isotretinoin",
     "type": "brand",
@@ -1200,9 +2436,21 @@
     "region": "any"
   },
   {
+    "text": "Equetro",
+    "substanceId": "carbamazepine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Equipoise",
     "substanceId": "boldenone",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Ertugliflozin",
+    "substanceId": "ertugliflozin",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -1230,6 +2478,90 @@
     "region": "US"
   },
   {
+    "text": "eslicarbazapine",
+    "substanceId": "eslicarbazepine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Eslicarbazepine",
+    "substanceId": "eslicarbazepine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "eslicarbazepine acetate",
+    "substanceId": "eslicarbazepine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "esomaprazole",
+    "substanceId": "esomeprazole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "esomeprazole",
+    "substanceId": "esomeprazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "esomeprazole magnesium",
+    "substanceId": "esomeprazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Estrace",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Estradiol",
+    "substanceId": "estradiol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "estradiol patch",
+    "substanceId": "estradiol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "estradiol valerate",
+    "substanceId": "estradiol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "estradoil",
+    "substanceId": "estradiol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Estradot",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Estring",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "EstroGel",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "estrogen",
     "substanceId": "combined-oral-contraceptives",
     "type": "generic",
@@ -1242,15 +2574,111 @@
     "region": "any"
   },
   {
+    "text": "Euthyrox",
+    "substanceId": "levothyroxine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Evamist",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Evekeo",
     "substanceId": "amphetamine",
     "type": "brand",
     "region": "US"
   },
   {
+    "text": "evolocamab",
+    "substanceId": "evolocumab",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Evolocumab",
+    "substanceId": "evolocumab",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "exemestane",
     "substanceId": "aromatase-inhibitor",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "exenatid",
+    "substanceId": "exenatide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Exenatide",
+    "substanceId": "exenatide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Ezallor Sprinkle",
+    "substanceId": "rosuvastatin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "ezetemibe",
+    "substanceId": "ezetimibe",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Ezetimibe",
+    "substanceId": "ezetimibe",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Ezetrol",
+    "substanceId": "ezetimibe",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "ezitimibe",
+    "substanceId": "ezetimibe",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "famotadine",
+    "substanceId": "famotidine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "famotidine",
+    "substanceId": "famotidine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Farxiga",
+    "substanceId": "dapagliflozin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "febuxostat",
+    "substanceId": "febuxostat",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "febuxostate",
+    "substanceId": "febuxostat",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -1260,14 +2688,146 @@
     "region": "any"
   },
   {
+    "text": "fenofibrat",
+    "substanceId": "fenofibrate",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Fenofibrate",
+    "substanceId": "fenofibrate",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "fenofibrite",
+    "substanceId": "fenofibrate",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Fenoglide",
+    "substanceId": "fenofibrate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "fentanil",
+    "substanceId": "fentanyl",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Fentanyl",
+    "substanceId": "fentanyl",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "fentenyl",
+    "substanceId": "fentanyl",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Fentora",
+    "substanceId": "fentanyl",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Fexmid",
+    "substanceId": "cyclobenzaprine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "finasteride",
     "substanceId": "finasteride-dutasteride",
     "type": "generic",
     "region": "any"
   },
   {
+    "text": "Fleqsuvy",
+    "substanceId": "baclofen",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Flexeril",
+    "substanceId": "cyclobenzaprine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Flolipid",
+    "substanceId": "simvastatin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Flomax",
+    "substanceId": "tamsulosin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "flomaxx",
+    "substanceId": "tamsulosin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Flonase",
+    "substanceId": "fluticasone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Florinef",
+    "substanceId": "fludrocortisone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Flovent",
+    "substanceId": "fluticasone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Flovent Diskus",
+    "substanceId": "fluticasone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Flovent HFA",
+    "substanceId": "fluticasone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "floxetine",
     "substanceId": "fluoxetine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Fludrocortisone",
+    "substanceId": "fludrocortisone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "fludrocortisone acetate",
+    "substanceId": "fludrocortisone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "fludrocortizone",
+    "substanceId": "fludrocortisone",
     "type": "misspelling",
     "region": "any"
   },
@@ -1280,6 +2840,30 @@
   {
     "text": "fluoxitine",
     "substanceId": "fluoxetine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "fluticasone",
+    "substanceId": "fluticasone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "fluticasone furoate",
+    "substanceId": "fluticasone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "fluticasone propionate",
+    "substanceId": "fluticasone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "fluticazone",
+    "substanceId": "fluticasone",
     "type": "misspelling",
     "region": "any"
   },
@@ -1308,10 +2892,88 @@
     "region": "US"
   },
   {
+    "text": "Forteo",
+    "substanceId": "teriparatide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Forxiga",
+    "substanceId": "dapagliflozin",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Fosamax",
+    "substanceId": "alendronate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Fosamax Plus D",
+    "substanceId": "alendronate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Fosavance",
+    "substanceId": "alendronate",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "furosemid",
     "substanceId": "furosemide",
     "type": "misspelling",
     "region": "any"
+  },
+  {
+    "text": "gabapenten",
+    "substanceId": "gabapentin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Gabapentin",
+    "substanceId": "gabapentin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "gabapentine",
+    "substanceId": "gabapentin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Gablofen",
+    "substanceId": "baclofen",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Gelnique",
+    "substanceId": "oxybutynin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Gemfibrozil",
+    "substanceId": "gemfibrozil",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "gemfibrozole",
+    "substanceId": "gemfibrozil",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Generlac",
+    "substanceId": "lactulose",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Geodon",
@@ -1344,16 +3006,106 @@
     "region": "any"
   },
   {
+    "text": "glibenclamide",
+    "substanceId": "glyburide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "gliclazid",
+    "substanceId": "gliclazide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Gliclazide",
+    "substanceId": "gliclazide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "glimepirid",
+    "substanceId": "glimepiride",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Glimepiride",
+    "substanceId": "glimepiride",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "glipizid",
+    "substanceId": "glipizide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Glipizide",
+    "substanceId": "glipizide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Gloperba",
+    "substanceId": "colchicine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Glucobay",
+    "substanceId": "acarbose",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Glucophage",
     "substanceId": "metformin",
     "type": "brand",
     "region": "any"
   },
   {
+    "text": "Glucotrol",
+    "substanceId": "glipizide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Glucotrol XL",
+    "substanceId": "glipizide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Glumetza",
     "substanceId": "metformin",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "glyburid",
+    "substanceId": "glyburide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Glyburide",
+    "substanceId": "glyburide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Glynase",
+    "substanceId": "glyburide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Gralise",
+    "substanceId": "gabapentin",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "green tea",
@@ -1446,10 +3198,28 @@
     "region": "any"
   },
   {
+    "text": "Hemady",
+    "substanceId": "dexamethasone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Hemangeol",
     "substanceId": "propranolol",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Heparin",
+    "substanceId": "heparin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "heperin",
+    "substanceId": "heparin",
+    "type": "misspelling",
+    "region": "any"
   },
   {
     "text": "hexarelin",
@@ -1488,6 +3258,12 @@
     "region": "any"
   },
   {
+    "text": "hydracodone",
+    "substanceId": "hydrocodone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "hydralazine",
     "substanceId": "hydralazine",
     "type": "generic",
@@ -1512,6 +3288,42 @@
     "region": "any"
   },
   {
+    "text": "hydrocodon",
+    "substanceId": "hydrocodone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Hydrocodone",
+    "substanceId": "hydrocodone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "hydrocodone bitartrate",
+    "substanceId": "hydrocodone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Hydrocortisone",
+    "substanceId": "hydrocortisone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "hydrocortizone",
+    "substanceId": "hydrocortisone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Hydrocortone",
+    "substanceId": "hydrocortisone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "HydroDiuril",
     "substanceId": "hydrochlorothiazide",
     "type": "brand",
@@ -1524,8 +3336,38 @@
     "region": "CA"
   },
   {
+    "text": "Hysingla ER",
+    "substanceId": "hydrocodone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Ibuprofen",
+    "substanceId": "ibuprofen",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ibuprofin",
+    "substanceId": "ibuprofen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "ibuprophen",
+    "substanceId": "ibuprofen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Ibutamoren",
     "substanceId": "mk-677",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Icosapent ethyl",
+    "substanceId": "icosapent-ethyl",
     "type": "generic",
     "region": "any"
   },
@@ -1538,6 +3380,30 @@
   {
     "text": "IGF-1 LR3",
     "substanceId": "igf-1-lr3",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Imigran",
+    "substanceId": "sumatriptan",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Imitrex",
+    "substanceId": "sumatriptan",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "inclisaran",
+    "substanceId": "inclisiran",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Inclisiran",
+    "substanceId": "inclisiran",
     "type": "generic",
     "region": "any"
   },
@@ -1563,6 +3429,36 @@
     "text": "Inderal LA",
     "substanceId": "propranolol",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Indocin",
+    "substanceId": "indomethacin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "indometacin",
+    "substanceId": "indomethacin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Indomethacin",
+    "substanceId": "indomethacin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "indomethasin",
+    "substanceId": "indomethacin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "indomethicin",
+    "substanceId": "indomethacin",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -1596,6 +3492,48 @@
     "region": "any"
   },
   {
+    "text": "Invokana",
+    "substanceId": "canagliflozin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "iodinated contrast",
+    "substanceId": "iodinated-contrast-media",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "iodixanol",
+    "substanceId": "iodinated-contrast-media",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "iohexol",
+    "substanceId": "iodinated-contrast-media",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "iopamidol",
+    "substanceId": "iodinated-contrast-media",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "iopromide",
+    "substanceId": "iodinated-contrast-media",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ioversol",
+    "substanceId": "iodinated-contrast-media",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "ipamorelin",
     "substanceId": "ipamorelin-cjc-1295",
     "type": "generic",
@@ -1626,9 +3564,33 @@
     "region": "any"
   },
   {
+    "text": "Isovue",
+    "substanceId": "iodinated-contrast-media",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "IV contrast",
+    "substanceId": "iodinated-contrast-media",
+    "type": "slang",
+    "region": "any"
+  },
+  {
     "text": "IV vitamin C",
     "substanceId": "vitamin-c",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Jantoven",
+    "substanceId": "warfarin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Januvia",
+    "substanceId": "sitagliptin",
+    "type": "brand",
     "region": "any"
   },
   {
@@ -1644,6 +3606,18 @@
     "region": "any"
   },
   {
+    "text": "Jubbonti",
+    "substanceId": "denosumab",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Kadian",
+    "substanceId": "morphine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Kapvay",
     "substanceId": "clonidine",
     "type": "brand",
@@ -1656,8 +3630,62 @@
     "region": "US"
   },
   {
+    "text": "Kayexalate",
+    "substanceId": "sodium-polystyrene-sulfonate",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "kayexelate",
+    "substanceId": "sodium-polystyrene-sulfonate",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Keppra",
+    "substanceId": "levetiracetam",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Keppra XR",
+    "substanceId": "levetiracetam",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "ketoralac",
+    "substanceId": "ketorolac",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Ketorolac",
+    "substanceId": "ketorolac",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ketorolac tromethamine",
+    "substanceId": "ketorolac",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ketorolak",
+    "substanceId": "ketorolac",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Khedezla",
     "substanceId": "desvenlafaxine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Kionex",
+    "substanceId": "sodium-polystyrene-sulfonate",
     "type": "brand",
     "region": "US"
   },
@@ -1668,9 +3696,57 @@
     "region": "US"
   },
   {
+    "text": "Kristalose",
+    "substanceId": "lactulose",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "KSM-66",
     "substanceId": "ashwagandha",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "L-thyroxine",
+    "substanceId": "levothyroxine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "lacasamide",
+    "substanceId": "lacosamide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "lacosamid",
+    "substanceId": "lacosamide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Lacosamide",
+    "substanceId": "lacosamide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "lactulase",
+    "substanceId": "lactulose",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Lactulax",
+    "substanceId": "lactulose",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "lactulose",
+    "substanceId": "lactulose",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -1704,6 +3780,24 @@
     "region": "any"
   },
   {
+    "text": "Lanoxin",
+    "substanceId": "digoxin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "lansoprazol",
+    "substanceId": "lansoprazole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "lansoprazole",
+    "substanceId": "lansoprazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "Largactil",
     "substanceId": "chlorpromazine",
     "type": "brand",
@@ -1722,8 +3816,56 @@
     "region": "any"
   },
   {
+    "text": "LDN",
+    "substanceId": "naltrexone",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Leqvio",
+    "substanceId": "inclisiran",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "letrozole",
     "substanceId": "aromatase-inhibitor",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Levetiracetam",
+    "substanceId": "levetiracetam",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "levetiracetem",
+    "substanceId": "levetiracetam",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "levitiracetam",
+    "substanceId": "levetiracetam",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Levo-T",
+    "substanceId": "levothyroxine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Levodopa-carbidopa",
+    "substanceId": "levodopa-carbidopa",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "levodopa/carbidopa",
+    "substanceId": "levodopa-carbidopa",
     "type": "generic",
     "region": "any"
   },
@@ -1734,10 +3876,34 @@
     "region": "US"
   },
   {
+    "text": "levothroxine",
+    "substanceId": "levothyroxine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "levothyroxin",
+    "substanceId": "levothyroxine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "levothyroxine",
     "substanceId": "thyroid-hormone",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "levothyroxine sodium",
+    "substanceId": "levothyroxine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Levoxyl",
+    "substanceId": "levothyroxine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Lexapro",
@@ -1752,8 +3918,32 @@
     "region": "any"
   },
   {
+    "text": "Lialda",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "Ligandrol",
     "substanceId": "lgd-4033",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "linagliptan",
+    "substanceId": "linagliptin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Linagliptin",
+    "substanceId": "linagliptin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Lioresal",
+    "substanceId": "baclofen",
     "type": "brand",
     "region": "any"
   },
@@ -1762,6 +3952,18 @@
     "substanceId": "thyroid-hormone",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "Lipidil EZ",
+    "substanceId": "fenofibrate",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Lipidil Supra",
+    "substanceId": "fenofibrate",
+    "type": "brand",
+    "region": "CA"
   },
   {
     "text": "lipiter",
@@ -1774,6 +3976,12 @@
     "substanceId": "atorvastatin",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Lipofen",
+    "substanceId": "fenofibrate",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "lisdexamfetamine",
@@ -1836,8 +4044,32 @@
     "region": "any"
   },
   {
+    "text": "Livalo",
+    "substanceId": "pitavastatin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Lixiana",
+    "substanceId": "edoxaban",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Lo Loestrin",
     "substanceId": "combined-oral-contraceptives",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Lodoco",
+    "substanceId": "colchicine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Lofibra",
+    "substanceId": "fenofibrate",
     "type": "brand",
     "region": "US"
   },
@@ -1845,6 +4077,12 @@
     "text": "loop diuretic",
     "substanceId": "furosemide",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Lopid",
+    "substanceId": "gemfibrozil",
+    "type": "brand",
     "region": "any"
   },
   {
@@ -1872,6 +4110,12 @@
     "region": "any"
   },
   {
+    "text": "Lortab",
+    "substanceId": "hydrocodone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "losartan",
     "substanceId": "losartan",
     "type": "generic",
@@ -1896,8 +4140,44 @@
     "region": "CA"
   },
   {
+    "text": "Lovastatin",
+    "substanceId": "lovastatin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "lovastatine",
+    "substanceId": "lovastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "lovastin",
+    "substanceId": "lovastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Lovenox",
+    "substanceId": "enoxaparin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "low dose naltrexone",
+    "substanceId": "naltrexone",
+    "type": "slang",
+    "region": "any"
+  },
+  {
     "text": "low fluid intake",
     "substanceId": "dehydrated",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Low-dose aspirin",
+    "substanceId": "aspirin-low-dose",
     "type": "generic",
     "region": "any"
   },
@@ -1906,6 +4186,12 @@
     "substanceId": "indapamide",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Luminal",
+    "substanceId": "phenobarbital",
+    "type": "brand",
+    "region": "any"
   },
   {
     "text": "lurasidon",
@@ -1918,6 +4204,30 @@
     "substanceId": "lurasidone",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "Lyrica",
+    "substanceId": "pregabalin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Lyrica CR",
+    "substanceId": "pregabalin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Lyvispah",
+    "substanceId": "baclofen",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "M-Eslon",
+    "substanceId": "morphine",
+    "type": "brand",
+    "region": "CA"
   },
   {
     "text": "Marvelon",
@@ -1938,9 +4248,75 @@
     "region": "any"
   },
   {
+    "text": "Maxeran",
+    "substanceId": "metoclopramide",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Medrol",
+    "substanceId": "methylprednisolone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "medroxyprogesteron",
+    "substanceId": "medroxyprogesterone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Medroxyprogesterone",
+    "substanceId": "medroxyprogesterone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "medroxyprogesterone acetate",
+    "substanceId": "medroxyprogesterone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "melanotan",
     "substanceId": "melanotan-ii",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "melaxicam",
+    "substanceId": "meloxicam",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Meloxicam",
+    "substanceId": "meloxicam",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "meloxican",
+    "substanceId": "meloxicam",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "memantene",
+    "substanceId": "memantine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "memantin",
+    "substanceId": "memantine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Memantine",
+    "substanceId": "memantine",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -1950,10 +4326,40 @@
     "region": "any"
   },
   {
+    "text": "mesalamin",
+    "substanceId": "mesalamine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "mesalamine",
+    "substanceId": "mesalamine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "mesalazine",
+    "substanceId": "mesalamine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "metaclopramide",
+    "substanceId": "metoclopramide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Metadate",
     "substanceId": "methylphenidate",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Metadol",
+    "substanceId": "methadone",
+    "type": "brand",
+    "region": "CA"
   },
   {
     "text": "metandienone",
@@ -1986,6 +4392,42 @@
     "region": "any"
   },
   {
+    "text": "methadon",
+    "substanceId": "methadone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Methadone",
+    "substanceId": "methadone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Methadose",
+    "substanceId": "methadone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "methimazol",
+    "substanceId": "methimazole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Methimazole",
+    "substanceId": "methimazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "methodone",
+    "substanceId": "methadone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "methylphenadate",
     "substanceId": "methylphenidate",
     "type": "misspelling",
@@ -2004,6 +4446,36 @@
     "region": "any"
   },
   {
+    "text": "methylpredisolone",
+    "substanceId": "methylprednisolone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Methylprednisolone",
+    "substanceId": "methylprednisolone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "metoclopramide",
+    "substanceId": "metoclopramide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "metoclopramide hydrochloride",
+    "substanceId": "metoclopramide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "metoclopromide",
+    "substanceId": "metoclopramide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "metoprolal",
     "substanceId": "metoprolol",
     "type": "misspelling",
@@ -2016,9 +4488,39 @@
     "region": "any"
   },
   {
+    "text": "Metozolv ODT",
+    "substanceId": "metoclopramide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Mevacor",
+    "substanceId": "lovastatin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Mezavant",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Micardis",
     "substanceId": "telmisartan",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Micronase",
+    "substanceId": "glyburide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "micronized progesterone",
+    "substanceId": "progesterone",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -2032,6 +4534,48 @@
     "substanceId": "amiloride",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Millipred",
+    "substanceId": "prednisolone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Minirin",
+    "substanceId": "desmopressin",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "mirabegon",
+    "substanceId": "mirabegron",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "mirabegron",
+    "substanceId": "mirabegron",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "mirapax",
+    "substanceId": "pramipexole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Mirapex",
+    "substanceId": "pramipexole",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Mirapex ER",
+    "substanceId": "pramipexole",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "mirtazapine",
@@ -2052,6 +4596,12 @@
     "region": "any"
   },
   {
+    "text": "Mitigare",
+    "substanceId": "colchicine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "MK-2866",
     "substanceId": "ostarine",
     "type": "generic",
@@ -2064,6 +4614,18 @@
     "region": "any"
   },
   {
+    "text": "Mobic",
+    "substanceId": "meloxicam",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Mobicox",
+    "substanceId": "meloxicam",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Mod GRF 1-29",
     "substanceId": "ipamorelin-cjc-1295",
     "type": "generic",
@@ -2074,6 +4636,60 @@
     "substanceId": "bisoprolol",
     "type": "brand",
     "region": "CA"
+  },
+  {
+    "text": "montelukast",
+    "substanceId": "montelukast",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "montelukast sodium",
+    "substanceId": "montelukast",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "montelukest",
+    "substanceId": "montelukast",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "morphene",
+    "substanceId": "morphine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "morphien",
+    "substanceId": "morphine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Morphine",
+    "substanceId": "morphine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "morphine sulfate",
+    "substanceId": "morphine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Motpoly XR",
+    "substanceId": "lacosamide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Motrin",
+    "substanceId": "ibuprofen",
+    "type": "brand",
+    "region": "any"
   },
   {
     "text": "MOTSc",
@@ -2094,10 +4710,64 @@
     "region": "any"
   },
   {
+    "text": "MS Contin",
+    "substanceId": "morphine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "MT2",
     "substanceId": "melanotan-ii",
     "type": "slang",
     "region": "any"
+  },
+  {
+    "text": "Multaq",
+    "substanceId": "dronedarone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Myrbetriq",
+    "substanceId": "mirabegron",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "NaHCO3",
+    "substanceId": "sodium-bicarbonate",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "naltrexome",
+    "substanceId": "naltrexone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "naltrexon",
+    "substanceId": "naltrexone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Naltrexone",
+    "substanceId": "naltrexone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Namenda",
+    "substanceId": "memantine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Namenda XR",
+    "substanceId": "memantine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "nandrolone decanoate",
@@ -2112,10 +4782,112 @@
     "region": "any"
   },
   {
+    "text": "Naprelan",
+    "substanceId": "naproxen",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "naprocin",
+    "substanceId": "naproxen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Naprosyn",
+    "substanceId": "naproxen",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Naproxen",
+    "substanceId": "naproxen",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "naproxen sodium",
+    "substanceId": "naproxen",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "naproxin",
+    "substanceId": "naproxen",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Neurontin",
+    "substanceId": "gabapentin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "Nexiclon",
     "substanceId": "clonidine",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Nexium",
+    "substanceId": "esomeprazole",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Nexium 24HR",
+    "substanceId": "esomeprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Nexium I.V.",
+    "substanceId": "esomeprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Nexletol",
+    "substanceId": "bempedoic-acid",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Nexterone",
+    "substanceId": "amiodarone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "nexxium",
+    "substanceId": "esomeprazole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Niacin",
+    "substanceId": "niacin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "niacine",
+    "substanceId": "niacin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Niacor",
+    "substanceId": "niacin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Niaspan",
+    "substanceId": "niacin",
+    "type": "brand",
+    "region": "any"
   },
   {
     "text": "nifedipene",
@@ -2130,6 +4902,30 @@
     "region": "any"
   },
   {
+    "text": "Nikita",
+    "substanceId": "pitavastatin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Nilemri",
+    "substanceId": "bempedoic-acid",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Nocdurna",
+    "substanceId": "desmopressin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Noctiva",
+    "substanceId": "desmopressin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Nolvadex",
     "substanceId": "serm",
     "type": "brand",
@@ -2140,6 +4936,12 @@
     "substanceId": "non-fasting",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "Norco",
+    "substanceId": "hydrocodone",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Norditropin",
@@ -2196,6 +4998,24 @@
     "region": "any"
   },
   {
+    "text": "Oesclim",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "oestradiol",
+    "substanceId": "estradiol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Ofirmev",
+    "substanceId": "acetaminophen",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "olanzapin",
     "substanceId": "olanzapine",
     "type": "misspelling",
@@ -2244,9 +5064,75 @@
     "region": "any"
   },
   {
+    "text": "Omnipaque",
+    "substanceId": "iodinated-contrast-media",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "ondansatron",
+    "substanceId": "ondansetron",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "ondansetran",
+    "substanceId": "ondansetron",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "ondansetron",
+    "substanceId": "ondansetron",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ondansetron hydrochloride",
+    "substanceId": "ondansetron",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Onglyza",
+    "substanceId": "saxagliptin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Optiray",
+    "substanceId": "iodinated-contrast-media",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "oral contraceptive",
     "substanceId": "combined-oral-contraceptives",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Orapred",
+    "substanceId": "prednisolone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Orapred ODT",
+    "substanceId": "prednisolone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "orlistat",
+    "substanceId": "orlistat",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "orlistate",
+    "substanceId": "orlistat",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -2256,10 +5142,100 @@
     "region": "US"
   },
   {
+    "text": "Ortikos",
+    "substanceId": "budesonide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "osta",
     "substanceId": "ostarine",
     "type": "slang",
     "region": "any"
+  },
+  {
+    "text": "Oxaydo",
+    "substanceId": "oxycodone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "oxcarbamazepine",
+    "substanceId": "oxcarbazepine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "oxcarbazapine",
+    "substanceId": "oxcarbazepine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Oxcarbazepine",
+    "substanceId": "oxcarbazepine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "oxicodone",
+    "substanceId": "oxycodone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Oxtellar XR",
+    "substanceId": "oxcarbazepine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "oxybutinin",
+    "substanceId": "oxybutynin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "oxybutynin",
+    "substanceId": "oxybutynin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "oxybutynin chloride",
+    "substanceId": "oxybutynin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "oxycodene",
+    "substanceId": "oxycodone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Oxycodone",
+    "substanceId": "oxycodone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "OxyContin",
+    "substanceId": "oxycodone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "OxyNEO",
+    "substanceId": "oxycodone",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Oxytrol",
+    "substanceId": "oxybutynin",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Ozempic",
@@ -2272,6 +5248,18 @@
     "substanceId": "semaglutide",
     "type": "misspelling",
     "region": "any"
+  },
+  {
+    "text": "Ozobax",
+    "substanceId": "baclofen",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Pacerone",
+    "substanceId": "amiodarone",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "paliperidon",
@@ -2292,6 +5280,60 @@
     "region": "US"
   },
   {
+    "text": "Panadol",
+    "substanceId": "acetaminophen",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "pantaprazole",
+    "substanceId": "pantoprazole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Pantoloc",
+    "substanceId": "pantoprazole",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "pantoprazole",
+    "substanceId": "pantoprazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "pantoprazole sodium",
+    "substanceId": "pantoprazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "paracetamol",
+    "substanceId": "acetaminophen",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Parcopa",
+    "substanceId": "levodopa-carbidopa",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Pariet",
+    "substanceId": "rabeprazole",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Parlodel",
+    "substanceId": "bromocriptine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "paroxetin",
     "substanceId": "paroxetine",
     "type": "misspelling",
@@ -2310,6 +5352,18 @@
     "region": "any"
   },
   {
+    "text": "patiromer",
+    "substanceId": "patiromer",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "patiromir",
+    "substanceId": "patiromer",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Paxil",
     "substanceId": "paroxetine",
     "type": "brand",
@@ -2318,6 +5372,42 @@
   {
     "text": "Paxil CR",
     "substanceId": "paroxetine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Pediapred",
+    "substanceId": "prednisolone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Pennsaid",
+    "substanceId": "diclofenac",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Pentasa",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Pepcid",
+    "substanceId": "famotidine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Pepcid AC",
+    "substanceId": "famotidine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Pepcid Complete",
+    "substanceId": "famotidine",
     "type": "brand",
     "region": "US"
   },
@@ -2346,6 +5436,114 @@
     "region": "US"
   },
   {
+    "text": "phenatoin",
+    "substanceId": "phenytoin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Phenobarbital",
+    "substanceId": "phenobarbital",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "phenobarbitall",
+    "substanceId": "phenobarbital",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "phenobarbitol",
+    "substanceId": "phenobarbital",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "phenobarbitone",
+    "substanceId": "phenobarbital",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Phenytek",
+    "substanceId": "phenytoin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Phenytoin",
+    "substanceId": "phenytoin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "phenytoin sodium",
+    "substanceId": "phenytoin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "phenytoine",
+    "substanceId": "phenytoin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "PhosLo",
+    "substanceId": "calcium-acetate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "phoslow",
+    "substanceId": "calcium-acetate",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Phoslyra",
+    "substanceId": "calcium-acetate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Pioglitazone",
+    "substanceId": "pioglitazone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "pioglitizone",
+    "substanceId": "pioglitazone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Pitavastatin",
+    "substanceId": "pitavastatin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "pitavastatine",
+    "substanceId": "pitavastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "pitavastin",
+    "substanceId": "pitavastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Plavix",
+    "substanceId": "clopidogrel",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "postprandial",
     "substanceId": "non-fasting",
     "type": "generic",
@@ -2364,9 +5562,147 @@
     "region": "any"
   },
   {
+    "text": "Pradaxa",
+    "substanceId": "dabigatran",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Praluent",
+    "substanceId": "alirocumab",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "pramipexol",
+    "substanceId": "pramipexole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Pramipexole",
+    "substanceId": "pramipexole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Prasugrel",
+    "substanceId": "prasugrel",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "prasugril",
+    "substanceId": "prasugrel",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Pravachol",
+    "substanceId": "pravastatin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Pravastatin",
+    "substanceId": "pravastatin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "pravastatine",
+    "substanceId": "pravastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "pravastin",
+    "substanceId": "pravastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Precose",
+    "substanceId": "acarbose",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "predisolone",
+    "substanceId": "prednisolone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "predisone",
+    "substanceId": "prednisone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Prednisolone",
+    "substanceId": "prednisolone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Prednisone",
+    "substanceId": "prednisone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Pregabalin",
+    "substanceId": "pregabalin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "pregabilin",
+    "substanceId": "pregabalin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "pregablin",
+    "substanceId": "pregabalin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Pregnyl",
     "substanceId": "hcg",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Prelone",
+    "substanceId": "prednisolone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Prevacid",
+    "substanceId": "lansoprazole",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Prevacid 24HR",
+    "substanceId": "lansoprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Prevacid SoluTab",
+    "substanceId": "lansoprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "prevacide",
+    "substanceId": "lansoprazole",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -2412,16 +5748,64 @@
     "region": "any"
   },
   {
+    "text": "ProAir HFA",
+    "substanceId": "albuterol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Probalan",
+    "substanceId": "probenecid",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "probenecid",
+    "substanceId": "probenecid",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "probenecide",
+    "substanceId": "probenecid",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Procardia",
     "substanceId": "nifedipine",
     "type": "brand",
     "region": "US"
   },
   {
+    "text": "Progesterone",
+    "substanceId": "progesterone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "progestrone",
+    "substanceId": "progesterone",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "prohormone",
     "substanceId": "prohormone-supplement",
     "type": "slang",
     "region": "any"
+  },
+  {
+    "text": "Prolia",
+    "substanceId": "denosumab",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Prometrium",
+    "substanceId": "progesterone",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "propanolol",
@@ -2448,6 +5832,12 @@
     "region": "any"
   },
   {
+    "text": "Propylthiouracil",
+    "substanceId": "propylthiouracil",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "Proscar",
     "substanceId": "finasteride-dutasteride",
     "type": "brand",
@@ -2464,6 +5854,36 @@
     "substanceId": "omeprazole",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "protonics",
+    "substanceId": "pantoprazole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Protonix",
+    "substanceId": "pantoprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Protonix IV",
+    "substanceId": "pantoprazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Proventil HFA",
+    "substanceId": "albuterol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Provera",
+    "substanceId": "medroxyprogesterone",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Proviron",
@@ -2496,6 +5916,18 @@
     "region": "US"
   },
   {
+    "text": "Qmiiz ODT",
+    "substanceId": "meloxicam",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Qudexy XR",
+    "substanceId": "topiramate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "quetiapine",
     "substanceId": "quetiapine",
     "type": "generic",
@@ -2520,6 +5952,24 @@
     "region": "US"
   },
   {
+    "text": "rabaprazole",
+    "substanceId": "rabeprazole",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "rabeprazole",
+    "substanceId": "rabeprazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "rabeprazole sodium",
+    "substanceId": "rabeprazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "RAD140",
     "substanceId": "rad-140",
     "type": "slang",
@@ -2538,6 +5988,48 @@
     "region": "any"
   },
   {
+    "text": "Ranexa",
+    "substanceId": "ranolazine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Ranolazine",
+    "substanceId": "ranolazine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ranolizine",
+    "substanceId": "ranolazine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "ranolozine",
+    "substanceId": "ranolazine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Rayos",
+    "substanceId": "prednisone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Reclast",
+    "substanceId": "zoledronic-acid",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Reglan",
+    "substanceId": "metoclopramide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Remeron",
     "substanceId": "mirtazapine",
     "type": "brand",
@@ -2548,6 +6040,24 @@
     "substanceId": "mirtazapine",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Renagel",
+    "substanceId": "sevelamer",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Renvela",
+    "substanceId": "sevelamer",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Repatha",
+    "substanceId": "evolocumab",
+    "type": "brand",
+    "region": "any"
   },
   {
     "text": "resistance exercise",
@@ -2565,6 +6075,36 @@
     "text": "reta",
     "substanceId": "retatrutide",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Revatio",
+    "substanceId": "sildenafil",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Revia",
+    "substanceId": "naltrexone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Revonto",
+    "substanceId": "dantrolene",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "rifaxamin",
+    "substanceId": "rifaximin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "rifaximin",
+    "substanceId": "rifaximin",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -2604,6 +6144,24 @@
     "region": "any"
   },
   {
+    "text": "Rivaroxaban",
+    "substanceId": "rivaroxaban",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "rivaroxaben",
+    "substanceId": "rivaroxaban",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "rivaroxiban",
+    "substanceId": "rivaroxaban",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Rivotril",
     "substanceId": "clonazepam",
     "type": "brand",
@@ -2622,10 +6180,46 @@
     "region": "any"
   },
   {
+    "text": "Rosuvastatin",
+    "substanceId": "rosuvastatin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "rosuvastatine",
+    "substanceId": "rosuvastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "rosuvastin",
+    "substanceId": "rosuvastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Roxicodone",
+    "substanceId": "oxycodone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Ryanodex",
+    "substanceId": "dantrolene",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Rybelsus",
     "substanceId": "semaglutide",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Rytary",
+    "substanceId": "levodopa-carbidopa",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "S4",
@@ -2652,10 +6246,52 @@
     "region": "any"
   },
   {
+    "text": "Salazopyrin",
+    "substanceId": "sulfasalazine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Salazopyrin EN",
+    "substanceId": "sulfasalazine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "salbutamol",
+    "substanceId": "albuterol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Salofalk",
+    "substanceId": "mesalamine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Sarafem",
     "substanceId": "fluoxetine",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Savaysa",
+    "substanceId": "edoxaban",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "saxagliptan",
+    "substanceId": "saxagliptin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Saxagliptin",
+    "substanceId": "saxagliptin",
+    "type": "generic",
+    "region": "any"
   },
   {
     "text": "Saxenda",
@@ -2679,6 +6315,12 @@
     "text": "semiglutide",
     "substanceId": "semaglutide",
     "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Sensipar",
+    "substanceId": "cinacalcet",
+    "type": "brand",
     "region": "any"
   },
   {
@@ -2724,8 +6366,110 @@
     "region": "any"
   },
   {
+    "text": "sevalamer",
+    "substanceId": "sevelamer",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "sevelamer",
+    "substanceId": "sevelamer",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sevelamer carbonate",
+    "substanceId": "sevelamer",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sevelamer hydrochloride",
+    "substanceId": "sevelamer",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Sezaby",
+    "substanceId": "phenobarbital",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "SGLT2 inhibitor",
     "substanceId": "empagliflozin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sildenafil",
+    "substanceId": "sildenafil",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sildenafil citrate",
+    "substanceId": "sildenafil",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sildenafill",
+    "substanceId": "sildenafil",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Simvastatin",
+    "substanceId": "simvastatin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "simvastatine",
+    "substanceId": "simvastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "simvistatin",
+    "substanceId": "simvastatin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Sinemet",
+    "substanceId": "levodopa-carbidopa",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Sinemet CR",
+    "substanceId": "levodopa-carbidopa",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Singulair",
+    "substanceId": "montelukast",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "sinimet",
+    "substanceId": "levodopa-carbidopa",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "sitagliptan",
+    "substanceId": "sitagliptin",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Sitagliptin",
+    "substanceId": "sitagliptin",
     "type": "generic",
     "region": "any"
   },
@@ -2736,8 +6480,86 @@
     "region": "any"
   },
   {
+    "text": "Slo-Niacin",
+    "substanceId": "niacin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Soaanz",
     "substanceId": "torsemide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "sodium bicarb",
+    "substanceId": "sodium-bicarbonate",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "sodium bicarbonat",
+    "substanceId": "sodium-bicarbonate",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "sodium bicarbonate",
+    "substanceId": "sodium-bicarbonate",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sodium polystyrene sulfonate",
+    "substanceId": "sodium-polystyrene-sulfonate",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Solu-Cortef",
+    "substanceId": "hydrocortisone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Solu-Medrol",
+    "substanceId": "methylprednisolone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Sorine",
+    "substanceId": "sotalol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Sotacor",
+    "substanceId": "sotalol",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "sotalal",
+    "substanceId": "sotalol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Sotalol",
+    "substanceId": "sotalol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sotolol",
+    "substanceId": "sotalol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Sotylize",
+    "substanceId": "sotalol",
     "type": "brand",
     "region": "US"
   },
@@ -2754,9 +6576,45 @@
     "region": "any"
   },
   {
+    "text": "Spritam",
+    "substanceId": "levetiracetam",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Sprix",
+    "substanceId": "ketorolac",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "SPS",
+    "substanceId": "sodium-polystyrene-sulfonate",
+    "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "SPS suspension",
+    "substanceId": "sodium-polystyrene-sulfonate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Statex",
+    "substanceId": "morphine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "statin",
     "substanceId": "atorvastatin",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Steglatro",
+    "substanceId": "ertugliflozin",
+    "type": "brand",
     "region": "any"
   },
   {
@@ -2766,10 +6624,34 @@
     "region": "any"
   },
   {
+    "text": "Sublimaze",
+    "substanceId": "fentanyl",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Sublinox",
     "substanceId": "zolpidem",
     "type": "brand",
     "region": "CA"
+  },
+  {
+    "text": "Sublocade",
+    "substanceId": "buprenorphine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Suboxone",
+    "substanceId": "buprenorphine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Subutex",
+    "substanceId": "buprenorphine",
+    "type": "brand",
+    "region": "any"
   },
   {
     "text": "sulfamethoxazole-trimethoprim",
@@ -2778,10 +6660,52 @@
     "region": "any"
   },
   {
+    "text": "sulfasalazine",
+    "substanceId": "sulfasalazine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sulfasalizine",
+    "substanceId": "sulfasalazine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "sulphasalazine",
+    "substanceId": "sulfasalazine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "sumatripan",
+    "substanceId": "sumatriptan",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Sumatriptan",
+    "substanceId": "sumatriptan",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "sumatriptin",
+    "substanceId": "sumatriptan",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "Superdrol",
     "substanceId": "methasterone",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Supeudol",
+    "substanceId": "oxycodone",
+    "type": "brand",
+    "region": "CA"
   },
   {
     "text": "sust",
@@ -2820,9 +6744,39 @@
     "region": "any"
   },
   {
+    "text": "tadalafil",
+    "substanceId": "tadalafil",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "tadalafill",
+    "substanceId": "tadalafil",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "tamoxifen",
     "substanceId": "serm",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "tamsulosin",
+    "substanceId": "tamsulosin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "tamsulosin hydrochloride",
+    "substanceId": "tamsulosin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "tamsulsin",
+    "substanceId": "tamsulosin",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -2830,6 +6784,24 @@
     "substanceId": "melanotan-ii",
     "type": "slang",
     "region": "any"
+  },
+  {
+    "text": "Tapazole",
+    "substanceId": "methimazole",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Taro-Warfarin",
+    "substanceId": "warfarin",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Tarpeyo",
+    "substanceId": "budesonide",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "TB500",
@@ -2842,6 +6814,24 @@
     "substanceId": "turinabol",
     "type": "slang",
     "region": "any"
+  },
+  {
+    "text": "Tecta",
+    "substanceId": "pantoprazole",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Tegretol",
+    "substanceId": "carbamazepine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Tegretol XR",
+    "substanceId": "carbamazepine",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "telmasartan",
@@ -2859,6 +6849,24 @@
     "text": "Tenormin",
     "substanceId": "atenolol",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Teril",
+    "substanceId": "carbamazepine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "teriparatid",
+    "substanceId": "teriparatide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Teriparatide",
+    "substanceId": "teriparatide",
+    "type": "generic",
     "region": "any"
   },
   {
@@ -2928,6 +6936,36 @@
     "region": "any"
   },
   {
+    "text": "Theo-24",
+    "substanceId": "theophylline",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Theochron",
+    "substanceId": "theophylline",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "theophyline",
+    "substanceId": "theophylline",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "theophylline",
+    "substanceId": "theophylline",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "thiamazole",
+    "substanceId": "methimazole",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "thiazide",
     "substanceId": "hydrochlorothiazide",
     "type": "generic",
@@ -2952,6 +6990,18 @@
     "region": "any"
   },
   {
+    "text": "Ticagrelor",
+    "substanceId": "ticagrelor",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ticegrelor",
+    "substanceId": "ticagrelor",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
     "text": "tirz",
     "substanceId": "tirzepatide",
     "type": "slang",
@@ -2964,9 +7014,57 @@
     "region": "any"
   },
   {
+    "text": "Tivorbex",
+    "substanceId": "indomethacin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "tizanadine",
+    "substanceId": "tizanidine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "tizanidin",
+    "substanceId": "tizanidine",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Tizanidine",
+    "substanceId": "tizanidine",
+    "type": "generic",
+    "region": "any"
+  },
+  {
     "text": "TMP-SMX",
     "substanceId": "trimethoprim-sulfamethoxazole",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Topamax",
+    "substanceId": "topiramate",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Topiramate",
+    "substanceId": "topiramate",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "topirimate",
+    "substanceId": "topiramate",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "topomax",
+    "substanceId": "topiramate",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -2974,6 +7072,12 @@
     "substanceId": "metoprolol",
     "type": "brand",
     "region": "US"
+  },
+  {
+    "text": "Toradol",
+    "substanceId": "ketorolac",
+    "type": "brand",
+    "region": "any"
   },
   {
     "text": "torasemide",
@@ -2985,6 +7089,42 @@
     "text": "torsemide",
     "substanceId": "torsemide",
     "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Tosymra",
+    "substanceId": "sumatriptan",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Tradjenta",
+    "substanceId": "linagliptin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Trajenta",
+    "substanceId": "linagliptin",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "tramadal",
+    "substanceId": "tramadol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Tramadol",
+    "substanceId": "tramadol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "tramadole",
+    "substanceId": "tramadol",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -3048,15 +7188,51 @@
     "region": "any"
   },
   {
+    "text": "Tricor",
+    "substanceId": "fenofibrate",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Tridural",
+    "substanceId": "tramadol",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Triglide",
+    "substanceId": "fenofibrate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Trileptal",
+    "substanceId": "oxcarbazepine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "triple agonist",
     "substanceId": "retatrutide",
     "type": "slang",
     "region": "any"
   },
   {
+    "text": "Trokendi XR",
+    "substanceId": "topiramate",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "TRT",
     "substanceId": "testosterone",
     "type": "slang",
+    "region": "any"
+  },
+  {
+    "text": "Trulicity",
+    "substanceId": "dulaglutide",
+    "type": "brand",
     "region": "any"
   },
   {
@@ -3070,6 +7246,108 @@
     "substanceId": "ecdysterone",
     "type": "generic",
     "region": "any"
+  },
+  {
+    "text": "Tylenol",
+    "substanceId": "acetaminophen",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Uceris",
+    "substanceId": "budesonide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Uloric",
+    "substanceId": "febuxostat",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Ultram",
+    "substanceId": "tramadol",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Ultravist",
+    "substanceId": "iodinated-contrast-media",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Uniphyl",
+    "substanceId": "theophylline",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Unithroid",
+    "substanceId": "levothyroxine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Uromax",
+    "substanceId": "oxybutynin",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Urso",
+    "substanceId": "ursodiol",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Urso 250",
+    "substanceId": "ursodiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Urso Forte",
+    "substanceId": "ursodiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "ursodeoxycholic acid",
+    "substanceId": "ursodiol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "ursodial",
+    "substanceId": "ursodiol",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "ursodiol",
+    "substanceId": "ursodiol",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Ursofalk",
+    "substanceId": "ursodiol",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
+    "text": "Utrogestan",
+    "substanceId": "progesterone",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Vagifem",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "valproate",
@@ -3108,8 +7386,20 @@
     "region": "any"
   },
   {
+    "text": "Vascepa",
+    "substanceId": "icosapent-ethyl",
+    "type": "brand",
+    "region": "any"
+  },
+  {
     "text": "Vasotec",
     "substanceId": "enalapril",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Veltassa",
+    "substanceId": "patiromer",
     "type": "brand",
     "region": "any"
   },
@@ -3130,6 +7420,18 @@
     "substanceId": "venlafaxine",
     "type": "misspelling",
     "region": "any"
+  },
+  {
+    "text": "Ventolin",
+    "substanceId": "albuterol",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Ventolin HFA",
+    "substanceId": "albuterol",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "verapamil",
@@ -3156,8 +7458,32 @@
     "region": "US"
   },
   {
+    "text": "Viagra",
+    "substanceId": "sildenafil",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Vicodin",
+    "substanceId": "hydrocodone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Victoza",
     "substanceId": "liraglutide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Vimpat",
+    "substanceId": "lacosamide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Visipaque",
+    "substanceId": "iodinated-contrast-media",
     "type": "brand",
     "region": "any"
   },
@@ -3180,6 +7506,36 @@
     "region": "any"
   },
   {
+    "text": "Vivelle-Dot",
+    "substanceId": "estradiol",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Vivitrol",
+    "substanceId": "naltrexone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Vivlodex",
+    "substanceId": "meloxicam",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Voltaren",
+    "substanceId": "diclofenac",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Voltaren Emulgel",
+    "substanceId": "diclofenac",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Vyleesi",
     "substanceId": "bremelanotide",
     "type": "brand",
@@ -3189,6 +7545,18 @@
     "text": "Vyvanse",
     "substanceId": "lisdexamfetamine",
     "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Warfarin",
+    "substanceId": "warfarin",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "warfarine",
+    "substanceId": "warfarin",
+    "type": "misspelling",
     "region": "any"
   },
   {
@@ -3252,6 +7620,42 @@
     "region": "any"
   },
   {
+    "text": "Wyost",
+    "substanceId": "denosumab",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Xarelto",
+    "substanceId": "rivaroxaban",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Xenical",
+    "substanceId": "orlistat",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Xgeva",
+    "substanceId": "denosumab",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Xifaxan",
+    "substanceId": "rifaximin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Xtampza ER",
+    "substanceId": "oxycodone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Yasmin",
     "substanceId": "combined-oral-contraceptives",
     "type": "brand",
@@ -3270,16 +7674,40 @@
     "region": "any"
   },
   {
+    "text": "Zanaflex",
+    "substanceId": "tizanidine",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Zaxine",
+    "substanceId": "rifaximin",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Zebeta",
     "substanceId": "bisoprolol",
     "type": "brand",
     "region": "US"
   },
   {
+    "text": "Zebinix",
+    "substanceId": "eslicarbazepine",
+    "type": "brand",
+    "region": "CA"
+  },
+  {
     "text": "Zeldox",
     "substanceId": "ziprasidone",
     "type": "brand",
     "region": "CA"
+  },
+  {
+    "text": "Zembrace SymTouch",
+    "substanceId": "sumatriptan",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Zepbound",
@@ -3294,6 +7722,12 @@
     "region": "any"
   },
   {
+    "text": "Zetia",
+    "substanceId": "ezetimibe",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "ziprasadone",
     "substanceId": "ziprasidone",
     "type": "misspelling",
@@ -3302,6 +7736,54 @@
   {
     "text": "ziprasidone",
     "substanceId": "ziprasidone",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "Zipsor",
+    "substanceId": "diclofenac",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Zituvio",
+    "substanceId": "sitagliptin",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Zocor",
+    "substanceId": "simvastatin",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Zofran",
+    "substanceId": "ondansetron",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Zofran ODT",
+    "substanceId": "ondansetron",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Zohydro ER",
+    "substanceId": "hydrocodone",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "zoledronate",
+    "substanceId": "zoledronic-acid",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "zoledronic acid",
+    "substanceId": "zoledronic-acid",
     "type": "generic",
     "region": "any"
   },
@@ -3330,10 +7812,76 @@
     "region": "any"
   },
   {
+    "text": "Zometa",
+    "substanceId": "zoledronic-acid",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "zonasamide",
+    "substanceId": "zonisamide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Zonegran",
+    "substanceId": "zonisamide",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Zonisade",
+    "substanceId": "zonisamide",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Zonisamide",
+    "substanceId": "zonisamide",
+    "type": "generic",
+    "region": "any"
+  },
+  {
+    "text": "zonisimide",
+    "substanceId": "zonisamide",
+    "type": "misspelling",
+    "region": "any"
+  },
+  {
+    "text": "Zorvolex",
+    "substanceId": "diclofenac",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Zubsolv",
+    "substanceId": "buprenorphine",
+    "type": "brand",
+    "region": "US"
+  },
+  {
+    "text": "Zuplenz",
+    "substanceId": "ondansetron",
+    "type": "brand",
+    "region": "US"
+  },
+  {
     "text": "Zyban",
     "substanceId": "bupropion",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Zyloprim",
+    "substanceId": "allopurinol",
+    "type": "brand",
+    "region": "any"
+  },
+  {
+    "text": "Zypitamag",
+    "substanceId": "pitavastatin",
+    "type": "brand",
+    "region": "US"
   },
   {
     "text": "Zyprexa",
@@ -3346,5 +7894,11 @@
     "substanceId": "olanzapine",
     "type": "brand",
     "region": "any"
+  },
+  {
+    "text": "Zytram XL",
+    "substanceId": "tramadol",
+    "type": "brand",
+    "region": "CA"
   }
 ]
