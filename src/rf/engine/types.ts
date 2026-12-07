@@ -86,6 +86,14 @@ export interface Effect {
   citationIds: string[];
   askDoctorIf?: string;
   caveats?: string;
+  /** url of one of citationIds; the page evidenceQuote comes from */
+  sourceUrl: string;
+  /** exact excerpt from sourceUrl, < 25 words; FDA/NIH text or CC BY papers only. Omitted = no quotable source. */
+  evidenceQuote?: string;
+  /** set by `npm run verify`, never by hand */
+  autoVerified?: boolean;
+  /** YYYY-MM-DD */
+  autoVerifiedAt?: string;
   reviewed: boolean;
   reviewedBy?: string;
   /** YYYY-MM-DD */

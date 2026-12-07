@@ -72,6 +72,7 @@ function makeValidData(): RangefinderData {
         offset: { minDays: 1, maxDays: 3 },
         evidence: "A",
         citationIds: ["fda-biotin-2019"],
+        sourceUrl: "https://www.fda.gov/medical-devices/safety-communications/update-fda-warns-biotin-may-interfere-lab-tests-fda-safety-communication",
         caveats:
           "Some labs suggest a 48–72h pause in high-dose biotin; confirm with your lab or clinician.",
         reviewed: true,
@@ -91,6 +92,7 @@ function makeValidData(): RangefinderData {
         offset: { minDays: 7, maxDays: 14 },
         evidence: "B",
         citationIds: ["pmid-creatine"],
+        sourceUrl: "https://pubmed.ncbi.nlm.nih.gov/10999421/",
         reviewed: false,
       },
     ],
@@ -227,5 +229,19 @@ describe("validateData", () => {
 
   it.skipIf(!hasRealData)("real data files in src/rf/data pass validateData(loadData())", () => {
     expect(validateData(loadData())).toEqual([]);
+  });
+});
+
+describe("validateData evidence fields", () => {
+  it("rejects a sourceUrl that is not one of the effect's citations", () => {
+    const d = makeValidData();
+    d.effects[1].sourceUrl = "https://example.org/other";
+    expect(validateData(d).some((e) => e.includes("sourceUrl"))).toBe(true);
+  });
+
+  it("rejects an evidenceQuote of 25 or more words", () => {
+    const d = makeValidData();
+    d.effects[1].evidenceQuote = Array(25).fill("word").join(" ");
+    expect(validateData(d).some((e) => e.includes("evidenceQuote"))).toBe(true);
   });
 });

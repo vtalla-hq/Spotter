@@ -330,6 +330,23 @@ export function validateData(d: RangefinderData): string[] {
       errors.push(`${label}: non-analytical effects must not specify assayTypes`);
     }
 
+    const citedUrls = (e.citationIds ?? []).map((cid) => d.citations.find((c) => c.id === cid)?.url);
+    if (typeof e.sourceUrl !== "string" || !citedUrls.includes(e.sourceUrl)) {
+      errors.push(`${label}: sourceUrl must be the url of one of its citations`);
+    }
+    if (e.evidenceQuote !== undefined) {
+      const words = typeof e.evidenceQuote === "string" ? e.evidenceQuote.trim().split(/\s+/).filter(Boolean).length : 0;
+      if (words === 0 || words >= 25) {
+        errors.push(`${label}: evidenceQuote must be 1–24 words (got ${words})`);
+      }
+    }
+    if (e.autoVerified !== undefined && typeof e.autoVerified !== "boolean") {
+      errors.push(`${label}: autoVerified must be a boolean`);
+    }
+    if (e.autoVerifiedAt !== undefined && !isValidIsoDate(e.autoVerifiedAt)) {
+      errors.push(`${label}: autoVerifiedAt must be YYYY-MM-DD`);
+    }
+
     checkWindow(errors, label, "onset", e.onset);
     checkWindow(errors, label, "offset", e.offset);
 

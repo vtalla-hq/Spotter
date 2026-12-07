@@ -21,6 +21,7 @@
       "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
     "reviewed": false
   },
   {
@@ -45,6 +46,7 @@
       "doi-mohideen-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
+    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
     "reviewed": false
   },
   {
@@ -69,6 +71,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -92,6 +95,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -116,6 +120,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -139,6 +144,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -163,6 +169,7 @@
       "pmid-15001605"
     ],
     "askDoctorIf": "Worth discussing with your clinician if estradiol falls below the reference range, particularly during prolonged use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15001605/",
     "reviewed": false
   },
   {
@@ -186,6 +193,7 @@
     "citationIds": [
       "pmid-15001605"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15001605/",
     "reviewed": false
   },
   {
@@ -211,6 +219,7 @@
       "pmid-31991029"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while taking ashwagandha, particularly if itching or yellowing of skin occurs.",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
     "reviewed": false
   },
   {
@@ -236,6 +245,7 @@
       "pmid-31991029"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if AST rises during ashwagandha supplementation.",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
     "reviewed": false
   },
   {
@@ -261,6 +271,7 @@
       "livertox-ashwagandha"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice develops while taking ashwagandha.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31991029/",
     "reviewed": false
   },
   {
@@ -285,6 +296,7 @@
       "pmid-30854916"
     ],
     "caveats": "Evidence is limited to small short-term trials and primarily measured salivary rather than serum testosterone.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30854916/",
     "reviewed": false
   },
   {
@@ -309,6 +321,7 @@
       "dailymed-atorvastatin"
     ],
     "askDoctorIf": "Worth discussing with your clinician if A1c drifts upward near diagnostic thresholds after starting a statin.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
     "reviewed": false
   },
   {
@@ -333,6 +346,7 @@
       "dailymed-atorvastatin"
     ],
     "askDoctorIf": "Worth discussing with your clinician if ALT rises more than 3× the upper limit of normal or occurs alongside fatigue or jaundice.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
     "reviewed": false
   },
   {
@@ -357,6 +371,7 @@
       "dailymed-atorvastatin"
     ],
     "askDoctorIf": "Worth discussing with your clinician if AST is persistently elevated or accompanied by muscle symptoms or jaundice.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
     "reviewed": false
   },
   {
@@ -381,6 +396,7 @@
       "dailymed-atorvastatin"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if elevated CK is accompanied by unexplained muscle pain, tenderness, weakness, or dark urine.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
     "reviewed": false
   },
   {
@@ -405,6 +421,7 @@
       "dailymed-atorvastatin"
     ],
     "askDoctorIf": "Worth discussing with your clinician if fasting glucose climbs consistently after starting atorvastatin.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65",
     "reviewed": false
   },
   {
@@ -433,6 +450,7 @@
       "pmid-42933321"
     ],
     "askDoctorIf": "Worth discussing with your clinician and laboratory whether your free T3 test uses streptavidin-biotin methodology.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
     "reviewed": false
   },
   {
@@ -463,6 +481,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated free T4 does not match your symptoms, as assay interference may explain the reading.",
     "caveats": "Only affects platforms that rely on streptavidin-biotin capture chemistry.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
     "reviewed": false
   },
   {
@@ -491,6 +510,7 @@
       "pmid-31473202"
     ],
     "askDoctorIf": "Worth discussing with your clinician if NT-proBNP appears unexpectedly low alongside heart failure symptoms.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
     "reviewed": false
   },
   {
@@ -520,6 +540,7 @@
     ],
     "askDoctorIf": "Worth informing emergency or clinical staff immediately about any biotin-containing supplements whenever troponin is ordered.",
     "caveats": "Many modern high-sensitivity troponin reagents have been reformulated for higher biotin tolerance, though some platforms remain susceptible.",
+    "sourceUrl": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
     "reviewed": false
   },
   {
@@ -550,6 +571,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician whether your lab platform uses a biotinylated TSH assay and whether a repeat draw after a biotin-free interval is appropriate.",
     "caveats": "Non-biotinylated immunoassay platforms are unaffected; the degree of shift depends on both dose and time since the last dose.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28973622/",
     "reviewed": false
   },
   {
@@ -574,6 +596,7 @@
       "pmid-15155420"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -599,6 +622,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -623,6 +647,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -647,6 +672,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -671,6 +697,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -695,6 +722,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -719,6 +747,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -743,6 +772,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -766,6 +796,7 @@
     "citationIds": [
       "pmid-18024853"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18024853/",
     "reviewed": false
   },
   {
@@ -789,6 +820,7 @@
     "citationIds": [
       "pmid-18024853"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18024853/",
     "reviewed": false
   },
   {
@@ -812,6 +844,7 @@
     "citationIds": [
       "pmid-18024853"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18024853/",
     "reviewed": false
   },
   {
@@ -836,6 +869,7 @@
       "dailymed-ceftriaxone"
     ],
     "askDoctorIf": "Worth discussing with your clinician if liver enzymes rise significantly or fail to trend back down after therapy ends.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
     "reviewed": false
   },
   {
@@ -860,6 +894,7 @@
       "dailymed-ceftriaxone"
     ],
     "askDoctorIf": "Worth discussing with your clinician if AST rises markedly or persists after finishing antibiotics.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
     "reviewed": false
   },
   {
@@ -884,6 +919,7 @@
       "dailymed-ceftriaxone"
     ],
     "askDoctorIf": "Worth discussing with your clinician if bilirubin rises or right-upper-quadrant abdominal pain develops during ceftriaxone therapy.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
     "reviewed": false
   },
   {
@@ -912,6 +948,7 @@
     ],
     "askDoctorIf": "Worth checking with your clinician whether an enzymatic urine glucose dipstick was used.",
     "caveats": "Modern enzymatic glucose-oxidase urine test strips are not affected.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
     "reviewed": false
   },
   {
@@ -936,6 +973,7 @@
       "pmid-23844963"
     ],
     "askDoctorIf": "Worth seeking prompt clinical assessment if elevated CK is accompanied by chest pain, palpitations, or severe muscle cramps.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23844963/",
     "reviewed": false
   },
   {
@@ -960,6 +998,7 @@
       "pmid-23844963"
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated glucose occurs alongside sympathetic symptoms.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23844963/",
     "reviewed": false
   },
   {
@@ -984,6 +1023,7 @@
       "pmid-24580525"
     ],
     "askDoctorIf": "Worth seeking urgent medical care if low potassium occurs with racing heart, tremor, or chest pain.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24580525/",
     "reviewed": false
   },
   {
@@ -1009,6 +1049,7 @@
       "pmid-32219692"
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated SHBG is affecting interpretation of total or free androgen labs.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16982228/",
     "reviewed": false
   },
   {
@@ -1035,6 +1076,7 @@
       "pmid-32219692"
     ],
     "askDoctorIf": "Worth discussing with your clinician if total thyroid hormone results are flagged while free T4 and TSH remain in range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
     "reviewed": false
   },
   {
@@ -1060,6 +1102,7 @@
       "dailymed-levonest"
     ],
     "askDoctorIf": "Worth discussing with your clinician if triglycerides rise substantially, especially with a personal or family history of high triglycerides.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7ea6a60-5a56-4f81-b206-9b27b7e58875",
     "reviewed": false
   },
   {
@@ -1086,6 +1129,7 @@
       "pmid-32219692"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether free T4 and TSH should be used instead of total T4 to assess thyroid status.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be7000f1-5bf1-4de5-a256-e4436c37f0a1",
     "reviewed": false
   },
   {
@@ -1113,6 +1157,7 @@
       "pmid-33557850"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether cystatin C can be checked to evaluate kidney filtration independently of creatine intake.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42507286/",
     "reviewed": false
   },
   {
@@ -1138,6 +1183,7 @@
       "pmid-43050022"
     ],
     "askDoctorIf": "Worth discussing cystatin C-based eGFR with your clinician if creatinine-based eGFR looks lower than expected while taking creatine.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42507286/",
     "reviewed": false
   },
   {
@@ -1163,6 +1209,7 @@
       "pmid-31204514"
     ],
     "askDoctorIf": "Worth discussing with your clinician if creatinine remains elevated after rehydrating or is accompanied by low urine output.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42885829/",
     "reviewed": false
   },
   {
@@ -1188,6 +1235,7 @@
       "pmid-27206642"
     ],
     "askDoctorIf": "Worth discussing a repeat well-hydrated CBC with your clinician if hematocrit is unexpectedly above range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42885829/",
     "reviewed": false
   },
   {
@@ -1214,6 +1262,7 @@
       "pmid-31204514"
     ],
     "askDoctorIf": "Worth discussing hydration status and repeat kidney labs with your clinician if urea is elevated.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42885829/",
     "reviewed": false
   },
   {
@@ -1238,6 +1287,7 @@
       "pmid-15155420"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -1263,6 +1313,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -1287,6 +1338,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1311,6 +1363,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1335,6 +1388,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1359,6 +1413,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1383,6 +1438,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1407,6 +1463,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1431,6 +1488,7 @@
       "dailymed-empagliflozin"
     ],
     "askDoctorIf": "Worth discussing alternative glycemic markers (such as HbA1c or CGM) with your clinician, as 1,5-AG is unreliable on SGLT2 inhibitors.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
     "reviewed": false
   },
   {
@@ -1455,6 +1513,7 @@
       "dailymed-empagliflozin"
     ],
     "askDoctorIf": "Worth reminding clinicians that a positive urine glucose test is an expected pharmacologic effect of empagliflozin rather than uncontrolled blood sugar.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
     "reviewed": false
   },
   {
@@ -1479,6 +1538,7 @@
       "pmid-20807784"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above reference limits due to elevated thrombosis risk.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20807784/",
     "reviewed": false
   },
   {
@@ -1503,6 +1563,7 @@
       "pmid-20807784"
     ],
     "askDoctorIf": "Worth discussing hemoglobin monitoring with your clinician during erythropoietin therapy.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20807784/",
     "reviewed": false
   },
   {
@@ -1527,6 +1588,7 @@
       "hc-finasteride"
     ],
     "askDoctorIf": "Worth confirming with your clinician that PSA results are interpreted using the 5α-reductase inhibitor adjustment (commonly doubling the measured value after 6 months).",
+    "sourceUrl": "https://pdf.hres.ca/dpd_pm/00020979.PDF",
     "reviewed": false
   },
   {
@@ -1551,6 +1613,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -1575,6 +1638,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -1599,6 +1663,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -1623,6 +1688,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -1647,6 +1713,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1671,6 +1738,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -1695,6 +1763,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -1719,6 +1788,7 @@
       "dailymed-furosemide"
     ],
     "askDoctorIf": "Worth discussing with your clinician if creatinine climbs noticeably during furosemide therapy.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
     "reviewed": false
   },
   {
@@ -1743,6 +1813,7 @@
       "dailymed-furosemide"
     ],
     "askDoctorIf": "Worth discussing with your clinician if magnesium is low during loop diuretic use.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
     "reviewed": false
   },
   {
@@ -1767,6 +1838,7 @@
       "dailymed-furosemide"
     ],
     "askDoctorIf": "Worth discussing electrolyte monitoring with your clinician if serum potassium drops below the reference range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
     "reviewed": false
   },
   {
@@ -1791,6 +1863,7 @@
       "dailymed-furosemide"
     ],
     "askDoctorIf": "Worth discussing with your clinician if serum sodium is low or symptoms such as lightheadedness appear.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
     "reviewed": false
   },
   {
@@ -1815,6 +1888,7 @@
       "dailymed-furosemide"
     ],
     "askDoctorIf": "Worth discussing hydration and kidney labs with your clinician if BUN/urea climbs on furosemide.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c9b4d8f-0770-482d-a9e6-9c616a440b1a",
     "reviewed": false
   },
   {
@@ -1840,6 +1914,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while taking green tea extract supplements, especially alongside fatigue, nausea, or jaundice.",
     "caveats": "Associated with concentrated supplement extracts rather than brewed green tea beverages.",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK547925/",
     "reviewed": false
   },
   {
@@ -1864,6 +1939,7 @@
       "livertox-green-tea"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if both AST and ALT are elevated while taking green tea extract.",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK547925/",
     "reviewed": false
   },
   {
@@ -1889,6 +1965,7 @@
       "pmid-10336050"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether checking GGT and repeating liver enzymes after a rest period helps clarify the source.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17764474/",
     "reviewed": false
   },
   {
@@ -1913,6 +1990,7 @@
       "pmid-17764474"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether checking GGT and CK helps distinguish exercise-related AST elevation from liver injury.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17764474/",
     "reviewed": false
   },
   {
@@ -1938,6 +2016,7 @@
       "pmid-10336050"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether repeating labs after 5–7 days without heavy training clarifies muscle vs organ causes, or seeking prompt care if dark urine or severe swelling occurs.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17764474/",
     "reviewed": false
   },
   {
@@ -1962,6 +2041,7 @@
       "pmid-25270786"
     ],
     "askDoctorIf": "Worth discussing a repeat rested creatinine or cystatin C with your clinician if kidney function appears unexpectedly reduced after a hard workout.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25270786/",
     "reviewed": false
   },
   {
@@ -1985,6 +2065,7 @@
     "citationIds": [
       "pmid-15713727"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15713727/",
     "reviewed": false
   },
   {
@@ -2009,6 +2090,7 @@
       "dailymed-hctz"
     ],
     "askDoctorIf": "Worth discussing with your clinician if calcium remains above the upper reference limit, as thiazides can unmask primary hyperparathyroidism.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
     "reviewed": false
   },
   {
@@ -2033,6 +2115,7 @@
       "dailymed-hctz"
     ],
     "askDoctorIf": "Worth discussing with your clinician if fasting glucose trends upward after starting a thiazide diuretic.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
     "reviewed": false
   },
   {
@@ -2057,6 +2140,7 @@
       "dailymed-hctz"
     ],
     "askDoctorIf": "Worth discussing magnesium levels with your clinician, especially if low potassium has been difficult to correct.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
     "reviewed": false
   },
   {
@@ -2082,6 +2166,7 @@
       "pmid-31770156"
     ],
     "askDoctorIf": "Worth discussing with your clinician if serum potassium drops below 3.5 mmol/L or if muscle cramps or palpitations occur.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
     "reviewed": false
   },
   {
@@ -2106,6 +2191,7 @@
       "dailymed-hctz"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if serum sodium falls below the reference range or if dizziness or confusion develops.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
     "reviewed": false
   },
   {
@@ -2130,6 +2216,7 @@
       "dailymed-hctz"
     ],
     "askDoctorIf": "Worth discussing with your clinician if elevated uric acid is accompanied by joint pain or a history of gout.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=578f74ea-53d1-4c44-b872-66033292abe0",
     "reviewed": false
   },
   {
@@ -2154,6 +2241,7 @@
       "pmid-28606865"
     ],
     "askDoctorIf": "Worth seeking prompt medical attention if low blood glucose symptoms such as shakiness, sweating, or confusion occur.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28606865/",
     "reviewed": false
   },
   {
@@ -2178,6 +2266,7 @@
       "pmid-28606865"
     ],
     "askDoctorIf": "Worth discussing any blood glucose readings below 3.9 mmol/L promptly with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28606865/",
     "reviewed": false
   },
   {
@@ -2203,6 +2292,7 @@
       "pmid-16924051"
     ],
     "askDoctorIf": "Worth discussing with your clinician if ALT rises more than 2–3× the upper limit of normal.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "reviewed": false
   },
   {
@@ -2228,6 +2318,7 @@
       "pmid-42660537"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether CK and other liver tests should be checked alongside an elevated AST.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "reviewed": false
   },
   {
@@ -2252,6 +2343,7 @@
       "dailymed-isotretinoin"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if CK is markedly elevated or accompanied by severe muscle aches or dark urine.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "reviewed": false
   },
   {
@@ -2276,6 +2368,7 @@
       "dailymed-isotretinoin"
     ],
     "askDoctorIf": "Worth reviewing your complete lipid profile with your clinician during routine follow-up.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "reviewed": false
   },
   {
@@ -2301,6 +2394,7 @@
       "pmid-16924051"
     ],
     "askDoctorIf": "Worth discussing periodic lipid monitoring with your clinician while taking isotretinoin.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "reviewed": false
   },
   {
@@ -2326,6 +2420,7 @@
       "pmid-16924051"
     ],
     "askDoctorIf": "Worth discussing with your clinician if fasting triglycerides rise substantially during therapy, especially above 5.6 mmol/L (500 mg/dL).",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b524a51-a16b-496e-b764-11c98c479c36",
     "reviewed": false
   },
   {
@@ -2350,6 +2445,7 @@
       "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
     "reviewed": false
   },
   {
@@ -2374,6 +2470,7 @@
       "doi-mohideen-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
+    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
     "reviewed": false
   },
   {
@@ -2398,6 +2495,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -2421,6 +2519,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -2445,6 +2544,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -2468,6 +2568,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -2491,6 +2592,7 @@
     "citationIds": [
       "pmid-26132939"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26132939/",
     "reviewed": false
   },
   {
@@ -2514,6 +2616,7 @@
     "citationIds": [
       "pmid-26132939"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26132939/",
     "reviewed": false
   },
   {
@@ -2539,6 +2642,7 @@
       "dailymed-lithium"
     ],
     "askDoctorIf": "Worth discussing calcium and PTH monitoring with your clinician if serum calcium trends above the reference range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
     "reviewed": false
   },
   {
@@ -2564,6 +2668,7 @@
       "dailymed-lithium"
     ],
     "askDoctorIf": "Worth discussing parathyroid evaluation with your clinician if both PTH and calcium are elevated on lithium.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
     "reviewed": false
   },
   {
@@ -2589,6 +2694,7 @@
       "dailymed-lithium"
     ],
     "askDoctorIf": "Worth discussing routine thyroid function monitoring with your clinician during lithium therapy.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22265699/",
     "reviewed": false
   },
   {
@@ -2613,6 +2719,7 @@
       "pmid-23121206"
     ],
     "askDoctorIf": "Worth seeking urgent clinical care if CK is markedly elevated or accompanied by severe muscle pain or dark urine.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23121206/",
     "reviewed": false
   },
   {
@@ -2637,6 +2744,7 @@
       "pmid-31953620"
     ],
     "askDoctorIf": "Worth seeking urgent medical evaluation if creatinine rises acutely or flank pain develops.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31953620/",
     "reviewed": false
   },
   {
@@ -2661,6 +2769,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -2684,6 +2793,7 @@
     "citationIds": [
       "pmid-33038020"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -2708,6 +2818,7 @@
       "dailymed-metformin"
     ],
     "askDoctorIf": "Worth discussing periodic vitamin B12 monitoring with your clinician during long-term metformin therapy, particularly if anemia or neuropathy symptoms appear.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be023bca-511e-4801-bd2b-e30dd1408772",
     "reviewed": false
   },
   {
@@ -2732,6 +2843,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -2756,6 +2868,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -2780,6 +2893,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -2804,6 +2918,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -2828,6 +2943,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -2852,6 +2968,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above 0.52 L/L.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -2876,6 +2993,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -2900,6 +3018,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -2924,6 +3043,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -2948,6 +3068,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -2972,6 +3093,7 @@
       "pmid-18187367"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18187367/",
     "reviewed": false
   },
   {
@@ -2996,6 +3118,7 @@
       "pmid-33214235"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if creatinine rises alongside elevated bilirubin or jaundice.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33214235/",
     "reviewed": false
   },
   {
@@ -3020,6 +3143,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -3044,6 +3168,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3068,6 +3193,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -3092,6 +3218,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3116,6 +3243,7 @@
       "pmid-15155420"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -3141,6 +3269,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -3165,6 +3294,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3189,6 +3319,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3213,6 +3344,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3237,6 +3369,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3261,6 +3394,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3285,6 +3419,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3309,6 +3444,7 @@
       "doi-nass-2008"
     ],
     "askDoctorIf": "Worth discussing with your clinician if HbA1c trends upward toward prediabetic or diabetic thresholds.",
+    "sourceUrl": "https://doi.org/10.7326/0003-4819-149-9-200811040-00003",
     "reviewed": false
   },
   {
@@ -3333,6 +3469,7 @@
       "doi-nass-2008"
     ],
     "askDoctorIf": "Worth discussing glycemic monitoring with your clinician if fasting glucose climbs above normal.",
+    "sourceUrl": "https://doi.org/10.7326/0003-4819-149-9-200811040-00003",
     "reviewed": false
   },
   {
@@ -3356,6 +3493,7 @@
     "citationIds": [
       "doi-nass-2008"
     ],
+    "sourceUrl": "https://doi.org/10.7326/0003-4819-149-9-200811040-00003",
     "reviewed": false
   },
   {
@@ -3380,6 +3518,7 @@
       "pmid-15155420"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -3405,6 +3544,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -3429,6 +3569,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3453,6 +3594,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3477,6 +3619,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3501,6 +3644,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3525,6 +3669,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3549,6 +3694,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3573,6 +3719,7 @@
       "doi-diabetes-canada-2018"
     ],
     "askDoctorIf": "Worth confirming with your clinician whether a glucose result was evaluated against fasting or random/non-fasting cutoffs.",
+    "sourceUrl": "https://doi.org/10.1016/j.jcjd.2017.10.003",
     "reviewed": false
   },
   {
@@ -3597,6 +3744,7 @@
       "pmid-27122601"
     ],
     "askDoctorIf": "Worth discussing a fasting lipid panel with your clinician if non-fasting triglycerides exceed 4.5–5.0 mmol/L.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27122601/",
     "reviewed": false
   },
   {
@@ -3621,6 +3769,7 @@
       "dailymed-omeprazole"
     ],
     "askDoctorIf": "Worth discussing with your clinician if vitamin B12 trends low after multi-year daily PPI use.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
     "reviewed": false
   },
   {
@@ -3645,6 +3794,7 @@
       "dailymed-omeprazole"
     ],
     "askDoctorIf": "Worth discussing with your clinician before interpreting an elevated chromogranin A result, as labeling notes PPI use can cause false-positive neuroendocrine tumor workups.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
     "reviewed": false
   },
   {
@@ -3669,6 +3819,7 @@
       "dailymed-omeprazole"
     ],
     "askDoctorIf": "Worth discussing with your clinician if magnesium is low during extended PPI use, especially if also taking diuretics.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179",
     "reviewed": false
   },
   {
@@ -3693,6 +3844,7 @@
       "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
     "reviewed": false
   },
   {
@@ -3717,6 +3869,7 @@
       "doi-mohideen-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
+    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
     "reviewed": false
   },
   {
@@ -3741,6 +3894,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -3764,6 +3918,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -3788,6 +3943,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -3811,6 +3967,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -3835,6 +3992,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -3859,6 +4017,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -3883,6 +4042,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -3907,6 +4067,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -3931,6 +4092,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -3955,6 +4117,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -3979,6 +4142,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -4003,6 +4167,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4027,6 +4192,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4051,6 +4217,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4075,6 +4242,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4099,6 +4267,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -4123,6 +4292,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above 0.52 L/L.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -4147,6 +4317,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4171,6 +4342,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -4195,6 +4367,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4219,6 +4392,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4243,6 +4417,7 @@
       "pmid-30934130"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/30934130/",
     "reviewed": false
   },
   {
@@ -4267,6 +4442,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4291,6 +4467,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -4315,6 +4492,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4339,6 +4517,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -4363,6 +4542,7 @@
       "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
     "reviewed": false
   },
   {
@@ -4387,6 +4567,7 @@
       "doi-mohideen-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
+    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
     "reviewed": false
   },
   {
@@ -4411,6 +4592,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -4434,6 +4616,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -4458,6 +4641,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -4481,6 +4665,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -4505,6 +4690,7 @@
       "dailymed-ozempic"
     ],
     "caveats": "Expected therapeutic glycemic effect; magnitude depends on baseline blood sugar and dose.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
     "reviewed": false
   },
   {
@@ -4530,6 +4716,7 @@
       "dailymed-wegovy"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if elevated amylase is accompanied by severe abdominal pain.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
     "reviewed": false
   },
   {
@@ -4555,6 +4742,7 @@
       "dailymed-wegovy"
     ],
     "askDoctorIf": "Worth discussing with your clinician if blood glucose falls below 3.9 mmol/L, especially when combined with insulin or sulfonylureas.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
     "reviewed": false
   },
   {
@@ -4578,6 +4766,7 @@
     "citationIds": [
       "dailymed-wegovy"
     ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
     "reviewed": false
   },
   {
@@ -4601,6 +4790,7 @@
     "citationIds": [
       "dailymed-wegovy"
     ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
     "reviewed": false
   },
   {
@@ -4626,6 +4816,7 @@
       "dailymed-wegovy"
     ],
     "askDoctorIf": "Worth seeking prompt clinical assessment if elevated lipase occurs alongside persistent severe abdominal pain, nausea, or vomiting.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
     "reviewed": false
   },
   {
@@ -4649,6 +4840,7 @@
     "citationIds": [
       "dailymed-wegovy"
     ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b",
     "reviewed": false
   },
   {
@@ -4672,6 +4864,7 @@
     "citationIds": [
       "pmid-25044085"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25044085/",
     "reviewed": false
   },
   {
@@ -4695,6 +4888,7 @@
     "citationIds": [
       "pmid-25044085"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25044085/",
     "reviewed": false
   },
   {
@@ -4718,6 +4912,7 @@
     "citationIds": [
       "pmid-25044085"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25044085/",
     "reviewed": false
   },
   {
@@ -4742,6 +4937,7 @@
       "pmid-24423981"
     ],
     "askDoctorIf": "Worth discussing HbA1c trends with your clinician during growth hormone exposure.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24423981/",
     "reviewed": false
   },
   {
@@ -4766,6 +4962,7 @@
       "pmid-24423981"
     ],
     "askDoctorIf": "Worth discussing glucose monitoring with your clinician if fasting blood sugar trends upward.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24423981/",
     "reviewed": false
   },
   {
@@ -4790,6 +4987,7 @@
       "dailymed-spironolactone"
     ],
     "askDoctorIf": "Worth discussing with your clinician if magnesium is flagged low on routine electrolyte panels.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
     "reviewed": false
   },
   {
@@ -4814,6 +5012,7 @@
       "dailymed-spironolactone"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if serum potassium rises above 5.0 mmol/L.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
     "reviewed": false
   },
   {
@@ -4838,6 +5037,7 @@
       "dailymed-spironolactone"
     ],
     "askDoctorIf": "Worth discussing electrolyte trends with your clinician if sodium falls below the reference range.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc",
     "reviewed": false
   },
   {
@@ -4862,6 +5062,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4886,6 +5087,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4910,6 +5112,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4934,6 +5137,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -4958,6 +5162,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -4982,6 +5187,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -5006,6 +5212,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5030,6 +5237,7 @@
       "pmid-18057338"
     ],
     "askDoctorIf": "Worth discussing periodic IGF-1 monitoring with your clinician during tesamorelin therapy.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18057338/",
     "reviewed": false
   },
   {
@@ -5053,6 +5261,7 @@
     "citationIds": [
       "pmid-18057338"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18057338/",
     "reviewed": false
   },
   {
@@ -5077,6 +5286,7 @@
       "pmid-15155420"
     ],
     "askDoctorIf": "Worth discussing ApoB and overall cardiovascular risk with your clinician if ApoB climbs above desirable targets.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -5103,6 +5313,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel and cardiovascular risk assessment with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
     "reviewed": false
   },
   {
@@ -5130,6 +5341,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit climbs above 0.52–0.54 L/L (52–54%), as clinical guidelines recommend periodic monitoring.",
+    "sourceUrl": "https://doi.org/10.1210/jc.2018-00229",
     "reviewed": false
   },
   {
@@ -5157,6 +5369,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin rises above the upper reference limit during therapy.",
+    "sourceUrl": "https://doi.org/10.1210/jc.2018-00229",
     "reviewed": false
   },
   {
@@ -5181,6 +5394,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing lipid monitoring with your clinician if LDL rises during therapy.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5206,6 +5420,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if low LH appears unexpectedly or if fertility preservation is a goal.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfbb53d4-b868-4a28-8436-f9112eb01c39",
     "reviewed": false
   },
   {
@@ -5230,6 +5445,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets climb above the reference range, especially alongside high hematocrit.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5255,6 +5471,7 @@
       "doi-bhasin-2018"
     ],
     "askDoctorIf": "Worth discussing with your clinician if PSA rises sharply (for example >1.4 µg/L within a year) or exceeds age-specific thresholds.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee",
     "reviewed": false
   },
   {
@@ -5279,6 +5496,7 @@
       "pmid-33869098"
     ],
     "askDoctorIf": "Worth seeking urgent medical care if low potassium occurs with muscle weakness or heart palpitations.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33869098/",
     "reviewed": false
   },
   {
@@ -5302,6 +5520,7 @@
     "citationIds": [
       "dailymed-mounjaro"
     ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
     "reviewed": false
   },
   {
@@ -5327,6 +5546,7 @@
       "dailymed-zepbound"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if elevated amylase occurs with abdominal pain or persistent vomiting.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
     "reviewed": false
   },
   {
@@ -5351,6 +5571,7 @@
       "dailymed-mounjaro"
     ],
     "askDoctorIf": "Worth discussing with your clinician if blood sugar drops below 3.9 mmol/L, especially alongside insulin or sulfonylureas.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
     "reviewed": false
   },
   {
@@ -5374,6 +5595,7 @@
     "citationIds": [
       "dailymed-zepbound"
     ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
     "reviewed": false
   },
   {
@@ -5397,6 +5619,7 @@
     "citationIds": [
       "dailymed-zepbound"
     ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
     "reviewed": false
   },
   {
@@ -5422,6 +5645,7 @@
       "dailymed-zepbound"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if elevated lipase is accompanied by severe, persistent abdominal pain.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0",
     "reviewed": false
   },
   {
@@ -5445,6 +5669,7 @@
     "citationIds": [
       "dailymed-zepbound"
     ],
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b",
     "reviewed": false
   },
   {
@@ -5469,6 +5694,7 @@
       "pmid-15155420"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -5494,6 +5720,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -5518,6 +5745,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5542,6 +5770,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5566,6 +5795,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5590,6 +5820,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5614,6 +5845,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5638,6 +5870,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing hormone panel follow-up with your clinician if endogenous testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5662,6 +5895,7 @@
       "pmid-15155420"
     ],
     "askDoctorIf": "Worth discussing ApoB and cardiovascular risk markers with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -5687,6 +5921,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing lipid and cardiovascular monitoring with your clinician if HDL falls substantially.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/15155420/",
     "reviewed": false
   },
   {
@@ -5711,6 +5946,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hematocrit exceeds 0.52–0.54 L/L due to blood viscosity concerns.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5735,6 +5971,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if hemoglobin climbs above the reference range.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5759,6 +5996,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing a full lipid panel with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5783,6 +6021,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery monitoring with your clinician if LH remains suppressed months after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5807,6 +6046,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing with your clinician if platelets exceed the upper reference limit.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -5834,6 +6074,7 @@
     ],
     "askDoctorIf": "Worth discussing with your clinician whether cystatin C or a post-course repeat creatinine is helpful to distinguish tubular blockade from true kidney injury.",
     "caveats": "FDA labeling also notes that trimethoprim-sulfamethoxazole may cause ~10% positive analytical interference in Jaffé alkaline picrate creatinine assays, and true nephrotoxicity can occasionally occur.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35545234/",
     "reviewed": false
   },
   {
@@ -5859,6 +6100,7 @@
       "pmid-33832848"
     ],
     "askDoctorIf": "Worth discussing with your clinician whether a cystatin C check or repeat lab after finishing the antibiotic course is warranted.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35545234/",
     "reviewed": false
   },
   {
@@ -5884,6 +6126,7 @@
       "pmid-35545234"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if serum potassium rises above the reference range during treatment.",
+    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f59d0c04-9c66-4d53-a0e1-cb55570deb62",
     "reviewed": false
   },
   {
@@ -5908,6 +6151,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises substantially or occurs with fatigue or nausea.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -5932,6 +6176,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing with your clinician alongside GGT and bilirubin to assess liver involvement.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -5956,6 +6201,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises above normal or jaundice or dark urine appears.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -5980,6 +6226,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if GGT rises alongside bilirubin or ALT.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -6004,6 +6251,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing cardiovascular and lipid follow-up with your clinician.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -6028,6 +6276,7 @@
       "pmid-29521706"
     ],
     "askDoctorIf": "Worth discussing lipid testing with your clinician if LDL rises above target.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29521706/",
     "reviewed": false
   },
   {
@@ -6052,6 +6301,7 @@
       "pmid-33038020"
     ],
     "askDoctorIf": "Worth discussing endocrine recovery with your clinician if LH stays suppressed after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/33038020/",
     "reviewed": false
   },
   {
@@ -6077,6 +6327,7 @@
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if liver enzymes rise while taking turmeric or curcumin supplements.",
     "caveats": "Reported with concentrated dietary supplements rather than culinary turmeric spice.",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548561/",
     "reviewed": false
   },
   {
@@ -6101,6 +6352,7 @@
       "livertox-turmeric"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if AST and ALT are elevated during turmeric supplement use.",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK548561/",
     "reviewed": false
   },
   {
@@ -6129,6 +6381,7 @@
     ],
     "askDoctorIf": "Worth mentioning very high-dose vitamin C intake to your clinician or lab if serum creatinine is unexpectedly elevated.",
     "caveats": "Clinically noticeable primarily at very high serum concentrations (such as high-dose IV infusions); susceptibility varies by analyzer.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16259800/",
     "reviewed": false
   },
   {
@@ -6158,6 +6411,7 @@
     ],
     "askDoctorIf": "Worth alerting clinicians whenever high-dose or IV vitamin C is used so venous laboratory hexokinase glucose assays are used instead of fingerstick meters.",
     "caveats": "Standard central-lab venous hexokinase glucose assays are generally unaffected; the main risk is with high-dose IV administration and bedside glucometers.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34307844/",
     "reviewed": false
   },
   {
@@ -6185,6 +6439,7 @@
       "pmid-16259800"
     ],
     "askDoctorIf": "Worth discussing with your clinician if serum uric acid appears unusually low during high-dose vitamin C supplementation or infusions.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16259800/",
     "reviewed": false
   },
   {
@@ -6209,6 +6464,7 @@
       "pmc-sarm-review-2023"
     ],
     "askDoctorIf": "Worth discussing promptly with your clinician if ALT rises while using a SARM.",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204391/",
     "reviewed": false
   },
   {
@@ -6233,6 +6489,7 @@
       "doi-mohideen-2023"
     ],
     "askDoctorIf": "Worth seeking prompt medical evaluation if bilirubin rises or jaundice or itching develops.",
+    "sourceUrl": "https://doi.org/10.14218/JCTH.2022.00207",
     "reviewed": false
   },
   {
@@ -6257,6 +6514,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing a lipid panel with your clinician if HDL drops markedly.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -6280,6 +6538,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -6304,6 +6563,7 @@
       "pmid-22459616"
     ],
     "askDoctorIf": "Worth discussing hormone recovery testing with your clinician if testosterone remains low after ending use.",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   },
   {
@@ -6327,6 +6587,7 @@
     "citationIds": [
       "pmid-22459616"
     ],
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22459616/",
     "reviewed": false
   }
 ]

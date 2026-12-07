@@ -4,3 +4,6 @@ dist
 .env.local
 *.log
 public/ocr
+
+# rangefinder verify cache
+.cache/
