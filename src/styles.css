@@ -87,6 +87,8 @@ a.er:hover,a.er[aria-current="page"]{background:var(--erbg);box-shadow:none;colo
   nav a{padding:0;font-size:clamp(13px,3.7vw,15px)}
 }
 @media (min-width:600px) and (max-width:860px){nav{justify-content:flex-start;gap:32px}.bar{padding-inline:20px}}
+@media (max-width:760px){a.er,.setbtn{min-height:44px}.bar{padding-top:4px}}
+@media (min-width:600px) and (max-width:860px){nav .wide{display:flex}}
 @media (max-width:374px){.brand b{font-size:16px}.brand{gap:4px}a.er{padding:0 10px;font-size:13px}.setbtn{padding:0 8px;font-size:12px}}
 
 /* ---------- layout */
@@ -165,8 +167,9 @@ a.cite:hover{color:var(--ink);text-decoration:underline}
 .ladder li{border-bottom:1px solid var(--line)}
 .ladder li>*{box-sizing:border-box;display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:12px;align-items:center;align-content:center;width:100%;min-height:72px;padding:12px 0;border:0;background:none;text-align:left}
 .ladder button{cursor:pointer}
+.ladder .lr{grid-column:2;margin-top:4px;font-size:14px;line-height:1.4;font-weight:600;color:var(--dangertext)}
 .ladder button:disabled{cursor:default}
-.ladder b{grid-row:1/3;align-self:center;font:800 44px/1 var(--display);font-stretch:112%;letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:var(--c)}
+.ladder b{grid-row:1/span 2;align-self:center;font:800 44px/1 var(--display);font-stretch:112%;letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:var(--c)}
 .ladder .ll{font-weight:700;font-size:17px;line-height:1.25}
 .ladder .ll::first-letter{text-transform:uppercase}
 .ladder .lm{font-size:14px;line-height:1.4;color:var(--muted)}
@@ -232,12 +235,13 @@ a.cite:hover{color:var(--ink);text-decoration:underline}
   .ladder b{font-size:34px}
   .ladder li:first-child:not(.zero) b{font-size:56px}
   .bodycard{padding:16px 12px 8px}
-  .hchips button{min-height:40px}
+  .hchips button{min-height:44px}
 }
 .presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;align-items:center}
 .presets .t{margin-right:4px}
-@media (max-width:760px){.hmap{display:flex;flex-direction:column}.hero2:not(.filled) .presets{order:-1;margin:0 0 14px}.presets .t{width:100%;margin:0 0 4px}.presets button{min-height:44px;flex:1 0 auto}}
+@media (max-width:760px){.hmap{display:flex;flex-direction:column}.hero2:not(.filled) .presets{order:-1;margin:0 0 14px}.presets .t{width:100%;margin:0 0 4px}}
 .presets button{border:1px solid var(--line);background:var(--paper);border-radius:4px;min-height:38px;padding:6px 12px;font:600 13.5px var(--sans);cursor:pointer;color:var(--ink)}
+@media (max-width:760px){.presets button{min-height:44px;flex:1 0 auto}}
 .presets button:hover{border-color:var(--ink)}
 .presets button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
@@ -282,7 +286,7 @@ a.cite:hover{color:var(--ink);text-decoration:underline}
 }
 
 .filled .stackrow{flex-direction:column;align-items:stretch}
-.filled .stackrow .picker>.btn{width:100%}
+.filled .stackrow .picker>.btn{width:100%;background:transparent;color:var(--ink)}
 .filled .pop{left:0;right:auto}
 @media (max-width:760px){.filled .pop{right:0}}
 
@@ -416,6 +420,7 @@ table.fx.draws tr.cur td{background:var(--accent-soft)}
 .row input::placeholder{color:var(--muted);opacity:1;font:13px var(--sans)}
 .row .tag{justify-self:end}
 .sheet{position:sticky;top:88px;max-height:calc(100vh - 104px);overflow:auto}
+.rowred .flagline{margin:0;padding:0 16px 12px}
 .sheet.inrow{position:static;max-height:none;padding:18px 16px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
 @media (max-width:920px){.row:not(.sel){box-shadow:none}}
 @media (max-width:760px){
@@ -734,7 +739,7 @@ table.fx td.acts{text-align:right;white-space:nowrap}
 
 /* ---------- print: doctor sheet only */
 @media print{
-  body>*:not(#docDlg),#root>*:not(#docDlg){display:none!important}
+  body>*:not(#root),#root>*:not(#docDlg){display:none!important}
   #docDlg{position:static;box-shadow:none;max-width:none;width:auto;padding:0;color:#000;background:#fff}
   #docDlg .foot,#docDlg>p{display:none}
   .doc{max-height:none;overflow:visible}

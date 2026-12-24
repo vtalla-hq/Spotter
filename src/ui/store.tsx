@@ -43,7 +43,7 @@ function parseLocation(): Route {
   return { tab, sel: open ? parts[1] : "hematocrit", open };
 }
 
-const pathFor = (r: Route) => (r.tab === "triage" ? "/" : r.tab === "bloodwork" ? `/bloodwork/${r.sel}` : `/${r.tab}`);
+const pathFor = (r: Route) => (r.tab === "triage" ? "/" : r.tab === "bloodwork" && r.open ? `/bloodwork/${r.sel}` : `/${r.tab}`);
 
 interface Store {
   s: State;

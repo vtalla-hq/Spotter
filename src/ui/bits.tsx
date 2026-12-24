@@ -55,13 +55,13 @@ export function Go({ tab, sel, className, style, children }: { tab: Tab; sel?: s
   );
 }
 
-/** Close a popover on Escape or a click outside it. Escape puts focus back on the button. */
+/** Close a popover on Escape, a click outside it, or when focus moves out of it. Escape puts focus back on the button. */
 export function useDismiss(open: boolean, wrap: RefObject<HTMLElement>, btn: RefObject<HTMLElement>, close: () => void) {
   const cb = useRef(close);
   cb.current = close;
   useEffect(() => {
     if (!open) return;
-    const click = (e: MouseEvent) => {
+    const click = (e: Event) => {
       if (!e.composedPath().includes(wrap.current as EventTarget)) cb.current();
     };
     const key = (e: KeyboardEvent) => {
@@ -70,9 +70,11 @@ export function useDismiss(open: boolean, wrap: RefObject<HTMLElement>, btn: Ref
       btn.current?.focus();
     };
     document.addEventListener("click", click);
+    document.addEventListener("focusin", click);
     document.addEventListener("keydown", key);
     return () => {
       document.removeEventListener("click", click);
+      document.removeEventListener("focusin", click);
       document.removeEventListener("keydown", key);
     };
   }, [open, wrap, btn]);

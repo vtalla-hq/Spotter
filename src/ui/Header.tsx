@@ -119,6 +119,15 @@ export function Header() {
               )}
             </button>
             {link("sources", "Sources", "setlink")}
+            <button
+              className="setlink"
+              onClick={() => {
+                setMenu(false);
+                openDialog("feedback");
+              }}
+            >
+              Feedback
+            </button>
           </div>
         </div>
       </div>

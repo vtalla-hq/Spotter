@@ -166,7 +166,7 @@ export function TriageTab() {
                   key={n}
                   aria-pressed={ids.split(",").sort().join(",") === cur}
                   onClick={() => {
-                    setTimeout(() => reveal("loadmap"), 30);
+                    revealMap();
                     set((x) => {
                       const stack = ids.split(",");
                       const cyc = stack.some((id) => ["inj", "oral", "sarm"].includes(BYC[id]?.cls)) ? x.cyc : { ...x.cyc, ph: "on" as const };
@@ -324,6 +324,14 @@ export function TriageTab() {
   );
 }
 
+/** Bring the map into view after loading a stack, but stay put if most of it already shows */
+function revealMap() {
+  const r = document.getElementById("map")?.getBoundingClientRect();
+  if (!r) return;
+  const seen = Math.min(r.bottom, innerHeight) - Math.max(r.top, 0);
+  if (seen < r.height * 0.7) setTimeout(() => reveal("loadmap"), 30);
+}
+
 function Picker() {
   const { s, set } = useStore();
   const [open, setOpen] = useState(false);
@@ -471,7 +479,7 @@ function Summary({ B, sample }: { B: ReturnType<typeof buckets>; sample?: boolea
   ];
   return (
     <div className="hcopy sum">
-      <h1>{sample ? "Sample triage" : "Your triage"}</h1>
+      <h1>{sample ? "Sample triage" : "Triage"}</h1>
       <ul className="ladder">
         {rows.map((r) => (
           <li key={r.id} className={r.list.length ? undefined : "zero"} style={vars({ "--c": r.c })}>
@@ -479,6 +487,14 @@ function Summary({ B, sample }: { B: ReturnType<typeof buckets>; sample?: boolea
               <b>{r.list.length}</b>
               <span className="ll">{r.l}</span>
               {r.list.length > 0 && <span className="lm">{r.list.map((t) => t.m.name).join(", ")}</span>}
+              {/* the citations are on the card this row jumps to */}
+              {r.id === "g-act" &&
+                r.list.map((t) => (
+                  <span className="lr" key={t.m.id}>
+                    {r.list.length > 1 && t.m.name + ": "}
+                    {t.red.map((x) => x.txt.replace(/\s*\[P\d+\]/g, "")).join(" ")}
+                  </span>
+                ))}
             </button>
           </li>
         ))}

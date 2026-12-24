@@ -82,7 +82,8 @@ function Row({ m, narrow }: { m: Marker; narrow: boolean }) {
   const st = rowStatus(ctx, m);
   const shown = narrow && route.open && route.sel === m.id;
   const select = (open: boolean) => {
-    if (route.sel !== m.id) history.replaceState(null, "", "/bloodwork/" + m.id);
+    // browsing markers swaps the address instead of filling up the back button
+    history.replaceState(null, "", open ? "/bloodwork/" + m.id : "/bloodwork");
     go("bloodwork", m.id, open);
     if (narrow && open) setTimeout(() => reveal("row-" + m.id, "start"), 30);
   };
@@ -105,6 +106,7 @@ function Row({ m, narrow }: { m: Marker; narrow: boolean }) {
     }
     const si = toSI(m, s.units, v);
     if (si !== x) set((s) => ({ ...s, vals: { ...s.vals, [m.id]: si }, example: false }));
+    if (narrow && redFlags(ctx, m, si).length) setTimeout(() => reveal("red-" + m.id), 30);
   };
   return (
     <>
@@ -145,6 +147,17 @@ function Row({ m, narrow }: { m: Marker; narrow: boolean }) {
       />
       {st ? <Tag c={st.c}>{st.label}</Tag> : <span className="tag none">–</span>}
     </div>
+    {narrow && (
+      <div role="status" className="rowred" id={"red-" + m.id}>
+        {!shown &&
+          x != null &&
+          redFlags(ctx, m, x).map((r, i) => (
+            <p key={i} className="flagline">
+              <Cite text={r.txt} />
+            </p>
+          ))}
+      </div>
+    )}
     {shown && (
       <div className="sheet inrow">
         <Sheet m={m} />

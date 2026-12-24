@@ -96,6 +96,8 @@ export function BodyMap({ onSpot }: { onSpot: (id: string) => void }) {
               style={vars({ "--c": CLS[c.cls].c })}
               onPointerEnter={(e) => e.pointerType === "mouse" && setHover(c.id)}
               onPointerLeave={() => setHover(null)}
+              onFocus={(e) => e.currentTarget.matches(":focus-visible") && setHover(c.id)}
+              onBlur={() => setHover(null)}
               onClick={() => setPin(pin === c.id ? null : c.id)}
             >
               {shortName(c)}
@@ -110,7 +112,7 @@ export function BodyMap({ onSpot }: { onSpot: (id: string) => void }) {
           </span>
         </div>
       ) : (
-        <p className="hchips hint">Load a stack to light it up.</p>
+        !loaded && <p className="hchips hint">Load a stack to light it up.</p>
       )}
       <div id="map" ref={box} className={[lit ? "dim" : "", loaded ? "loaded" : ""].filter(Boolean).join(" ") || undefined}>
         <svg viewBox={`${CX - W / 2} 0 ${W} ${H}`} role="group" aria-label="Body map showing strain on each organ system" style={vars({ "--f": f })}>
