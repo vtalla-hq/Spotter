@@ -561,7 +561,7 @@ dialog .iopts label{display:inline-flex;align-items:center;gap:10px}
 dialog .iopts.col label{flex-wrap:wrap}
 @media (max-width:560px){
   dialog{padding:18px 16px;width:calc(100% - 20px)}
-  .doc table{font-size:12px}.doc td,.doc th{padding:6px 5px 6px 0}.doc th{font-size:11px}
+  #docDlg .doc table{font-size:12px}#docDlg .doc td,#docDlg .doc th{padding:6px 5px 6px 0}#docDlg .doc th{font-size:11px;letter-spacing:0}
   dialog .foot{flex-wrap:wrap}
   dialog .foot>span,dialog .foot>.switch{width:100%}
   dialog .foot>span:empty{display:none}
