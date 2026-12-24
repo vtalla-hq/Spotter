@@ -16,7 +16,7 @@ import {
 } from "../../engine/health";
 import type { MeKey } from "../../engine/types";
 import { Cite } from "../Cite";
-import { vars } from "../bits";
+import { Empty, Go, vars } from "../bits";
 import { useStore } from "../store";
 
 export function HealthTab() {
@@ -35,6 +35,19 @@ export function HealthTab() {
         <h1>Stay healthy on your stack</h1>
         <p>What you're missing, what clashes, and what's actually worth adding.</p>
       </div>
+
+      {!s.stack.length && (
+        <Empty
+          title="Nothing on the bar"
+          action={
+            <Go tab="triage" className="btn primary">
+              Add your stack
+            </Go>
+          }
+        >
+          Add your stack on the Triage tab to see what you should be checking, and to check for risky combos.
+        </Empty>
+      )}
 
       {ctx.onCycleStack && (
         <div className="panel">
@@ -137,65 +150,62 @@ export function HealthTab() {
         </div>
       </div>
 
-      <div className="two">
-        <div className="panel">
-          <p className="eyebrow">Stack gap check</p>
-          {!s.stack.length ? (
-            <p className="empty">Add your stack on the Triage tab to see what you should be checking.</p>
-          ) : !G.length ? (
-            <p className="empty">Nothing extra to monitor for this stack beyond routine bloodwork.</p>
-          ) : (
-            <>
-              <div className="gapscore">
-                <b>
-                  {done}/{G.length}
-                </b>
-                <span>covered</span>
-              </div>
-              <div className="gapbar">
-                <i style={{ width: (done / G.length) * 100 + "%" }} />
-              </div>
-              <ul className="gaps">
-                {G.map((g) => (
-                  <li key={g.t} className={g.done ? "ok" : "miss"}>
-                    <span className="ic">{g.done ? "✓" : "!"}</span>
+      {s.stack.length > 0 && (
+        <>
+          <div className="panel">
+            <p className="eyebrow">Combo warnings</p>
+            <ul className="combos">
+              {C.length ? (
+                C.map((c) => (
+                  <li key={c.t} style={vars({ "--c": c.c })}>
+                    <strong>{c.t}</strong>
                     <span>
-                      <strong>{g.t}</strong>
-                      <small>
-                        <Cite text={g.why} />
-                      </small>
+                      <Cite text={c.d} />
                     </span>
                   </li>
-                ))}
-              </ul>
-            </>
-          )}
-        </div>
-        <div className="panel">
-          <p className="eyebrow">Combo warnings</p>
-          <ul className="combos">
-            {!s.stack.length ? (
-              <li className="empty" style={{ background: "none", border: 0, padding: 0 }}>
-                Add your stack to check for risky combos.
-              </li>
-            ) : C.length ? (
-              C.map((c) => (
-                <li key={c.t} style={vars({ "--c": c.c })}>
-                  <strong>{c.t}</strong>
-                  <span>
-                    <Cite text={c.d} />
-                  </span>
+                ))
+              ) : (
+                <li style={vars({ "--c": "var(--ok)" })}>
+                  <strong>No risky combos found</strong>
+                  <span>Nothing in your stack doubles up on the same harm.</span>
                 </li>
-              ))
+              )}
+            </ul>
+          </div>
+
+          <div className="panel">
+            <p className="eyebrow">Stack gap check</p>
+            {!G.length ? (
+              <p className="empty">Nothing extra to monitor for this stack beyond routine bloodwork.</p>
             ) : (
-              <li style={vars({ "--c": "var(--ok)" })}>
-                <strong>No risky combos found</strong>
-                <span>Nothing in your stack doubles up on the same harm.</span>
-              </li>
+              <>
+                <div className="gapscore">
+                  <b>
+                    {done}/{G.length}
+                  </b>
+                  <span>covered</span>
+                </div>
+                <div className="gapbar">
+                  <i style={{ width: (done / G.length) * 100 + "%" }} />
+                </div>
+                <ul className="gaps">
+                  {G.map((g) => (
+                    <li key={g.t} className={g.done ? "ok" : "miss"}>
+                      <span className="ic">{g.done ? "✓" : "!"}</span>
+                      <span>
+                        <strong>{g.t}</strong>
+                        <small>
+                          <Cite text={g.why} />
+                        </small>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </>
             )}
-          </ul>
-        </div>
-      </div>
+          </div>
+        </>
+      )}
 
       <div className="panel">
         <p className="eyebrow">Worth adding? Rated by evidence</p>
@@ -206,6 +216,7 @@ export function HealthTab() {
                 <i />
                 {GRADE[g].n}
               </h3>
+              <div className="sitems">
               {items.map((x) => (
                 <div className="sitem" key={x.n}>
                   <strong>{x.n}</strong>
@@ -220,6 +231,7 @@ export function HealthTab() {
                   )}
                 </div>
               ))}
+              </div>
             </div>
           ))}
         </div>

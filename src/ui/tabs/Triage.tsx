@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { useOpenDialog } from "../../App";
 import { shortName } from "../../engine/ctx";
 import { ACT } from "../../engine/data/actions";
@@ -11,7 +11,7 @@ import { buckets, checklist, KTAG, untested, type Flag } from "../../engine/tria
 import { fmt, unitLabel } from "../../engine/units";
 import type { ClassId } from "../../engine/types";
 import { Cite } from "../Cite";
-import { Go, Seg, Tag, uniq, vars } from "../bits";
+import { Empty, Go, reveal, Seg, Tag, uniq, useDismiss, vars } from "../bits";
 import { useStore } from "../store";
 import { BodyMap } from "./BodyMap";
 import { StrainPanel } from "./Strain";
@@ -35,45 +35,126 @@ export function TriageTab() {
   };
   const openSpot = (id: string) => {
     setOpenSys((o) => new Set(o).add(id));
-    setTimeout(() => document.getElementById("sys-" + id)?.scrollIntoView({ behavior: "smooth", block: "center" }), 30);
+    setTimeout(() => reveal("sys-" + id, "center"), 30);
   };
   const anything = s.stack.length || s.train || hasVals || Object.keys(s.me).length;
 
+  // sits under the counts once there are results, across the page before that
+  const stackPanel = (
+    <div className="panel stackp">
+      <div className="stackrow">
+        <div className="stackchips">
+          {s.stack.length ? (
+            s.stack.map((id) => {
+              const c = BYC[id];
+              return (
+                <span className="schip" key={id} style={vars({ "--c": CLS[c.cls].c })}>
+                  <span className="cn">
+                    {c.name} <small>{CLS[c.cls].n}</small>
+                  </span>
+                  <button aria-label={"Remove " + c.name} onClick={() => set((x) => ({ ...x, stack: x.stack.filter((y) => y !== id), example: false }))}>
+                    ×
+                  </button>
+                </span>
+              );
+            })
+          ) : (
+            <span className="empty">Nothing added yet. Add creatine, TRT, a cycle, peptides, anything.</span>
+          )}
+        </div>
+        <Picker />
+      </div>
+      <div className="stackfoot">
+        <label className="switch">
+          <input type="checkbox" checked={s.train} onChange={(e) => set((x) => ({ ...x, train: e.target.checked, example: false }))} /> Trained
+          hard in the 7 days before the draw
+        </label>
+        <span className="btnrow">
+          {hasVals && (
+            <>
+              <button className="btn" onClick={() => open("import")}>
+                Import results
+              </button>
+              <Go tab="bloodwork" className="btn">
+                Edit results
+              </Go>
+            </>
+          )}
+          {!!anything && (
+            <button className="btn ghost" onClick={clear}>
+              Clear all
+            </button>
+          )}
+        </span>
+      </div>
+      {ctx.onCycleStack && (
+        <div className="cycrow">
+          <span>When was this blood drawn?</span>
+          <Seg
+            label="Cycle phase"
+            value={s.cyc.ph}
+            options={[["pre", "Before starting"], ["on", "On cycle"], ["off", "Off cycle"]]}
+            onChange={(ph) => set((x) => ({ ...x, cyc: { ...x.cyc, ph }, example: false }))}
+          />
+          {s.cyc.ph !== "pre" && (
+            <label>
+              <input
+                className="wkin"
+                inputMode="numeric"
+                aria-label="Weeks"
+                value={s.cyc.wk}
+                onChange={(e) => {
+                  const wk = e.target.value.replace(/\D/g, "").slice(0, 3);
+                  set((x) => ({ ...x, cyc: { ...x.cyc, wk } }));
+                }}
+              />{" "}
+              <span>{s.cyc.ph === "off" ? "weeks since stopping" : "weeks in"}</span>
+            </label>
+          )}
+        </div>
+      )}
+    </div>
+  );
+
   return (
     <section data-tab="triage" className="on">
-      <div className="hero2">
-        <div className="hcopy">
-          <p className="kick">
-            <i />
-            Bloodwork triage for lifters
-          </p>
-          <h1>
-            <span>Know your stack.</span> <span className="b">Know your blood.</span>
-          </h1>
-          <p>
-            Lab reports flag lifters for everything. Spotter shows which organs your stack is loading, sorts every flag into ignore, fix or act
-            now, and links the study behind each call.
-          </p>
-          <div className="btnrow">
-            <button className="btn primary big" onClick={sample}>
-              Try a sample cycle
-            </button>
-            <button className="btn big" onClick={() => open("import")}>
-              Upload my lab report
-            </button>
+      <div className={"hero2" + (hasVals ? " filled" : "")}>
+        {hasVals ? (
+          <Summary B={B} sample={s.example} />
+        ) : (
+          <div className="hcopy">
+            <p className="kick">
+              <i />
+              Bloodwork triage for lifters
+            </p>
+            <h1>
+              <span>Know your stack.</span> <span className="b">Know your blood.</span>
+            </h1>
+            <p>
+              Lab reports flag lifters for everything. Spotter shows which organs your stack is loading, sorts every flag into ignore, fix or act
+              now, and links the study behind each call.
+            </p>
+            <div className="btnrow">
+              <button className="btn primary big" onClick={sample}>
+                Try a sample cycle
+              </button>
+              <button className="btn big" onClick={() => open("import")}>
+                Upload my lab report
+              </button>
+            </div>
+            <ol className="steps">
+              <li className={hasStack ? "done" : ""}>
+                <b>1</b>Add your stack
+              </li>
+              <li className={hasVals ? "done" : ""}>
+                <b>2</b>Enter your results
+              </li>
+              <li className={hasVals && hasStack ? "done" : ""}>
+                <b>3</b>Read your triage
+              </li>
+            </ol>
           </div>
-          <ol className="steps">
-            <li className={hasStack ? "done" : ""}>
-              <b>1</b>Add your stack
-            </li>
-            <li className={hasVals ? "done" : ""}>
-              <b>2</b>Enter your results
-            </li>
-            <li className={hasVals && hasStack ? "done" : ""}>
-              <b>3</b>Read your triage
-            </li>
-          </ol>
-        </div>
+        )}
         <div className="hmap">
           <BodyMap onSpot={openSpot} />
           <div className="presets" aria-label="Quick stacks">
@@ -84,13 +165,14 @@ export function TriageTab() {
                 <button
                   key={n}
                   aria-pressed={ids.split(",").sort().join(",") === cur}
-                  onClick={() =>
+                  onClick={() => {
+                    setTimeout(() => reveal("loadmap"), 30);
                     set((x) => {
                       const stack = ids.split(",");
                       const cyc = stack.some((id) => ["inj", "oral", "sarm"].includes(BYC[id]?.cls)) ? x.cyc : { ...x.cyc, ph: "on" as const };
                       return { ...x, stack, cyc, example: false };
-                    })
-                  }
+                    });
+                  }}
                 >
                   {n}
                 </button>
@@ -98,75 +180,10 @@ export function TriageTab() {
             })}
           </div>
         </div>
+        {hasVals && stackPanel}
       </div>
 
-      <div className="panel stackp">
-        <div className="stackrow">
-          <div className="stackchips">
-            {s.stack.length ? (
-              s.stack.map((id) => {
-                const c = BYC[id];
-                return (
-                  <span className="schip" key={id} style={vars({ "--c": CLS[c.cls].c })}>
-                    {c.name} <small>{CLS[c.cls].n}</small>
-                    <button aria-label={"Remove " + c.name} onClick={() => set((x) => ({ ...x, stack: x.stack.filter((y) => y !== id), example: false }))}>
-                      ×
-                    </button>
-                  </span>
-                );
-              })
-            ) : (
-              <span className="empty">Nothing added yet. Add creatine, TRT, a cycle, peptides, anything.</span>
-            )}
-          </div>
-          <Picker />
-        </div>
-        <div className="stackfoot">
-          <label className="switch">
-            <input type="checkbox" checked={s.train} onChange={(e) => set((x) => ({ ...x, train: e.target.checked, example: false }))} /> Trained
-            hard in the 7 days before the draw
-          </label>
-          <span className="btnrow">
-            <button className="btn" onClick={() => open("import")}>
-              {hasVals ? "Import results" : "Upload or paste report"}
-            </button>
-            <Go tab="bloodwork" className="btn">
-              {hasVals ? "Edit results" : "Type in results"}
-            </Go>
-            {!!anything && (
-              <button className="btn ghost" onClick={clear}>
-                Clear all
-              </button>
-            )}
-          </span>
-        </div>
-        {ctx.onCycleStack && (
-          <div className="cycrow">
-            <span>When was this blood drawn?</span>
-            <Seg
-              label="Cycle phase"
-              value={s.cyc.ph}
-              options={[["pre", "Before starting"], ["on", "On cycle"], ["off", "Off cycle"]]}
-              onChange={(ph) => set((x) => ({ ...x, cyc: { ...x.cyc, ph }, example: false }))}
-            />
-            {s.cyc.ph !== "pre" && (
-              <label>
-                <input
-                  className="wkin"
-                  inputMode="numeric"
-                  aria-label="Weeks"
-                  value={s.cyc.wk}
-                  onChange={(e) => {
-                    const wk = e.target.value.replace(/\D/g, "").slice(0, 3);
-                    set((x) => ({ ...x, cyc: { ...x.cyc, wk } }));
-                  }}
-                />{" "}
-                <span>{s.cyc.ph === "off" ? "weeks since stopping" : "weeks in"}</span>
-              </label>
-            )}
-          </div>
-        )}
-      </div>
+      {!hasVals && stackPanel}
 
       {s.example && (
         <div className="notice">
@@ -181,58 +198,41 @@ export function TriageTab() {
         </div>
       )}
 
-      <div className="verdict">
-        {!hasVals ? (
-          <p className="vline">Add your results to see your triage.</p>
-        ) : (
-          <>
-            <div className="vbig">
-              {(
-                [
-                  [B.act.length, "act now", "var(--danger)"],
-                  [B.fix.length, "fix or ask about", "var(--risk)"],
-                  [B.exp.length, "expected from your stack", "var(--calm)"],
-                  [B.fine, "in range", "var(--ok)"],
-                ] as const
-              ).map(([n, l, c]) => (
-                <span key={l} className={n ? undefined : "zero"} style={vars({ "--c": c })}>
-                  <b>{n}</b>
-                  {l}
-                </span>
-              ))}
-            </div>
-            <span className="btnrow">
-              <button className="btn" onClick={() => open("save")}>
-                Save draw
+      {!hasVals && (
+        <Empty
+          title="No results in yet"
+          action={
+            <>
+              <button className="btn primary" onClick={() => open("import")}>
+                Upload or paste report
               </button>
-              <button className="btn" onClick={() => open("doc")}>
-                Doctor sheet
-              </button>
-              <button className="btn" onClick={() => open("share")}>
-                Share
-              </button>
-            </span>
-          </>
-        )}
-      </div>
+              <Go tab="bloodwork" className="btn">
+                Type in results
+              </Go>
+            </>
+          }
+        >
+          Add your results to see your triage.
+        </Empty>
+      )}
 
       <div className="groups">
         {B.act.length > 0 && (
-          <div className="group">
+          <div className="group" id="g-act">
             <h2 style={vars({ "--c": "var(--danger)" })}>
               <i />
               Act now
             </h2>
             <p>Past a threshold that matters whatever caused it.</p>
-            <div className="cards">
+            <div className="cards acts">
               {B.act.map((t) => (
-                <FlagCard key={t.m.id} t={t} c="var(--danger)" />
+                <FlagCard key={t.m.id} t={t} c="var(--danger)" act />
               ))}
             </div>
           </div>
         )}
         {B.fix.length > 0 && (
-          <div className="group">
+          <div className="group" id="g-fix">
             <h2 style={vars({ "--c": "var(--risk)" })}>
               <i />
               Fix or ask about
@@ -246,7 +246,7 @@ export function TriageTab() {
           </div>
         )}
         {B.exp.length > 0 && (
-          <div className="group">
+          <div className="group" id="g-exp">
             <h2 style={vars({ "--c": "var(--calm)" })}>
               <i />
               Expected from your stack
@@ -330,24 +330,7 @@ function Picker() {
   const [q, setQ] = useState("");
   const ref = useRef<HTMLDivElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
-  useEffect(() => {
-    if (!open) return;
-    const click = (e: MouseEvent) => {
-      if (!ref.current?.contains(e.target as Node)) setOpen(false);
-    };
-    const key = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setOpen(false);
-        btn.current?.focus();
-      }
-    };
-    document.addEventListener("click", click);
-    document.addEventListener("keydown", key);
-    return () => {
-      document.removeEventListener("click", click);
-      document.removeEventListener("keydown", key);
-    };
-  }, [open]);
+  useDismiss(open, ref, btn, () => setOpen(false));
   const query = q.trim().toLowerCase();
   const groups = (Object.keys(CLS) as ClassId[])
     .map((k) => ({ k, list: COMP.filter((c) => c.cls === k && (!query || (c.name + " " + c.aka).toLowerCase().includes(query))) }))
@@ -401,24 +384,24 @@ function Picker() {
   );
 }
 
-function FlagCard({ t, c }: { t: Flag; c: string }) {
+function FlagCard({ t, c, act }: { t: Flag; c: string; act?: boolean }) {
   const { s, ctx } = useStore();
   const [lo, hi] = ctx.ri(t.m);
   const acts = ACT[t.m.id]?.[t.d] ?? [];
   const cycleCauses = t.cs.some((z) => ["inj", "oral", "sarm"].includes(z.c.cls));
   const goneNames = uniq(t.gone.map(shortName)).join(", ");
   return (
-    <article className="card" style={vars({ "--c": c })}>
+    <article className={"card" + (act ? " act" : "")} style={vars({ "--c": c })}>
       <div className="top">
         <h3>
           {t.m.name} <span className="dir">{t.d === "up" ? "high" : "low"}</span>
         </h3>
-        <span className="val">
-          {fmt(t.m, s.units, t.x)} <small>{unitLabel(t.m, s.units)}</small>
-        </span>
-      </div>
-      <div className="rng">
-        Typical {fmt(t.m, s.units, lo)}–{fmt(t.m, s.units, hi)}
+        <div className="val">
+          <b>{fmt(t.m, s.units, t.x)}</b> <small>{unitLabel(t.m, s.units)}</small>
+          <div className="rng">
+            Typical {fmt(t.m, s.units, lo)}–{fmt(t.m, s.units, hi)}
+          </div>
+        </div>
       </div>
       {t.red.map((r, i) => (
         <p className="flagline" key={i}>
@@ -463,7 +446,7 @@ function FlagCard({ t, c }: { t: Flag; c: string }) {
         )}
       </ul>
       {acts.length > 0 && (
-        <details className="todo">
+        <details className="todo" open={act}>
           <summary>What to do</summary>
           <ul>
             {acts.map((a, i) => (
@@ -475,6 +458,49 @@ function FlagCard({ t, c }: { t: Flag; c: string }) {
         </details>
       )}
     </article>
+  );
+}
+
+/** The triage at a glance: how many, how urgent, which markers. Each row jumps to its list. */
+function Summary({ B, sample }: { B: ReturnType<typeof buckets>; sample?: boolean }) {
+  const open = useOpenDialog();
+  const rows = [
+    { id: "g-act", l: "act now", c: "var(--danger)", list: B.act },
+    { id: "g-fix", l: "fix or ask about", c: "var(--risk)", list: B.fix },
+    { id: "g-exp", l: "expected from your stack", c: "var(--calm)", list: B.exp },
+  ];
+  return (
+    <div className="hcopy sum">
+      <h1>{sample ? "Sample triage" : "Your triage"}</h1>
+      <ul className="ladder">
+        {rows.map((r) => (
+          <li key={r.id} className={r.list.length ? undefined : "zero"} style={vars({ "--c": r.c })}>
+            <button disabled={!r.list.length} onClick={() => reveal(r.id, "start")}>
+              <b>{r.list.length}</b>
+              <span className="ll">{r.l}</span>
+              {r.list.length > 0 && <span className="lm">{r.list.map((t) => t.m.name).join(", ")}</span>}
+            </button>
+          </li>
+        ))}
+        <li className={B.fine ? undefined : "zero"} style={vars({ "--c": "var(--ok)" })}>
+          <div>
+            <b>{B.fine}</b>
+            <span className="ll">in range</span>
+          </div>
+        </li>
+      </ul>
+      <div className="btnrow">
+        <button className="btn primary" onClick={() => open("save")}>
+          Save draw
+        </button>
+        <button className="btn" onClick={() => open("doc")}>
+          Doctor sheet
+        </button>
+        <button className="btn" onClick={() => open("share")}>
+          Share
+        </button>
+      </div>
+    </div>
   );
 }
 

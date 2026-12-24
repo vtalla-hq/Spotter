@@ -8,7 +8,7 @@ import { KTAG, offDir, redFlags, rowStatus } from "../../engine/triage";
 import { factor, fmt, fmtInput, toSI, unitLabel } from "../../engine/units";
 import type { Marker } from "../../engine/types";
 import { Cite } from "../Cite";
-import { Tag } from "../bits";
+import { reveal, Tag, useMedia } from "../bits";
 import { useStore } from "../store";
 
 export function BloodworkTab() {
@@ -21,8 +21,18 @@ export function BloodworkTab() {
     list: M.filter((m) => m.panel === i && (!query || (m.name + " " + m.abbr + " " + m.al.join(" ")).toLowerCase().includes(query))),
   })).filter((g) => g.list.length);
   const m = BYID[route.sel] || M[0];
+  // phones show a marker's details right under its row; wide screens show them alongside
+  const narrow = useMedia("(max-width: 920px)");
+  const [jumped] = useState(route.open);
+  useEffect(() => {
+    if (jumped && narrow) setTimeout(() => document.getElementById("row-" + m.id)?.scrollIntoView({ block: "start" }), 30);
+    // only when arriving from a link to a marker
+  }, []);
   return (
     <section data-tab="bloodwork" className="on">
+      <div className="hhero">
+        <h1>Your bloodwork</h1>
+      </div>
       <div className="split">
         <div className="panel list">
           <div className="listhead">
@@ -42,7 +52,7 @@ export function BloodworkTab() {
                 <div key={g.p}>
                   <div className="ph">{g.p}</div>
                   {g.list.map((x) => (
-                    <Row key={x.id + s.units} m={x} />
+                    <Row key={x.id + s.units} m={x} narrow={narrow} />
                   ))}
                 </div>
               ))
@@ -53,25 +63,30 @@ export function BloodworkTab() {
             )}
           </div>
         </div>
-        <aside className="panel sheet" aria-live="polite">
-          <Sheet m={m} />
-        </aside>
+        {!narrow && (
+          <aside className="panel sheet" aria-live="polite">
+            <Sheet m={m} />
+          </aside>
+        )}
       </div>
     </section>
   );
 }
 
-function Row({ m }: { m: Marker }) {
+function Row({ m, narrow }: { m: Marker; narrow: boolean }) {
   const { s, ctx, set, route, go } = useStore();
   const x = s.vals[m.id];
   const [draft, setDraft] = useState(fmtInput(m, s.units, x));
   useEffect(() => setDraft(fmtInput(m, s.units, x)), [x, m, s.units]);
   const fxd = ctx.active.filter((c) => c.fx.some((z) => z.m === m.id));
   const st = rowStatus(ctx, m);
-  const select = () => {
+  const shown = narrow && route.open && route.sel === m.id;
+  const select = (open: boolean) => {
     if (route.sel !== m.id) history.replaceState(null, "", "/bloodwork/" + m.id);
-    go("bloodwork", m.id);
+    go("bloodwork", m.id, open);
+    if (narrow && open) setTimeout(() => reveal("row-" + m.id, "start"), 30);
   };
+  const press = () => select(!shown);
   const commit = () => {
     const raw = draft.replace(/,/g, "").trim();
     if (raw === "") {
@@ -92,16 +107,19 @@ function Row({ m }: { m: Marker }) {
     if (si !== x) set((s) => ({ ...s, vals: { ...s.vals, [m.id]: si }, example: false }));
   };
   return (
+    <>
     <div
+      id={"row-" + m.id}
       className={"row" + (route.sel === m.id ? " sel" : "")}
+      aria-expanded={narrow ? shown : undefined}
       role="button"
       tabIndex={0}
       aria-label={m.name}
-      onClick={select}
+      onClick={press}
       onKeyDown={(e) => {
         if (e.target === e.currentTarget && (e.key === "Enter" || e.key === " ")) {
           e.preventDefault();
-          select();
+          press();
         }
       }}
     >
@@ -115,15 +133,24 @@ function Row({ m }: { m: Marker }) {
         aria-label={`Your ${m.name} in ${unitLabel(m, s.units)}`}
         placeholder="add"
         value={draft}
-        onFocus={select}
+        onClick={(e) => e.stopPropagation()}
+        onFocus={() => {
+          if (!narrow) select(true);
+        }}
         onChange={(e) => setDraft(e.target.value)}
         onBlur={commit}
         onKeyDown={(e) => {
           if (e.key === "Enter") (e.target as HTMLInputElement).blur();
         }}
       />
-      {st ? <Tag c={st.c}>{st.label}</Tag> : <Tag c="var(--muted)">–</Tag>}
+      {st ? <Tag c={st.c}>{st.label}</Tag> : <span className="tag none">–</span>}
     </div>
+    {shown && (
+      <div className="sheet inrow">
+        <Sheet m={m} />
+      </div>
+    )}
+    </>
   );
 }
 
@@ -199,7 +226,9 @@ function Sheet({ m }: { m: Marker }) {
 /** Distribution curve with the typical range shaded and your value marked */
 export function Curve({ m, x }: { m: Marker; x: number | undefined }) {
   const { s, ctx } = useStore();
-  const W = 520,
+  // drawn at close to real size so the axis stays readable on phones
+  const small = useMedia("(max-width: 760px)");
+  const W = small ? 340 : 520,
     H = 170,
     pl = 8,
     pr = 8,
@@ -240,7 +269,7 @@ export function Curve({ m, x }: { m: Marker; x: number | undefined }) {
     : "";
   const by = Y(0) + 18;
   const f = factor(m, s.units);
-  const st = niceStep(((b - a) * f) / 5) / f;
+  const st = niceStep(((b - a) * f) / (small ? 3 : 5)) / f;
   const ticks: number[] = [];
   for (let t = Math.ceil(a / st) * st; t <= b; t += st) if (![lo, hi].some((k) => Math.abs(X(k) - X(t)) < 34)) ticks.push(t);
   const d = x != null ? offDir(ctx, m, x) : null;

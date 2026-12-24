@@ -151,7 +151,7 @@ export function AskTab() {
             ) : (
               <span />
             )}
-            <span className="cnt">{q.length}/2000</span>
+            <span className="cnt">{q.length > 0 && `${q.length}/2000`}</span>
             <button className="btn primary" disabled={!!busy || q.trim().length < 4}>
               {busy ? "Working…" : "Ask"}
             </button>
@@ -165,11 +165,11 @@ export function AskTab() {
         )}
         {err && <p className="askerr">{err}</p>}
         {!hist.length && !busy && (
-          <div className="chips2 asksug">
+          <div className="asksug">
             {EXAMPLES.map((x) => (
               <button
                 key={x}
-                className="cchip"
+                className="qrow"
                 onClick={() => {
                   setQ(x);
                   submit(x);

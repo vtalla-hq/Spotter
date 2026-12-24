@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from "react";
+import { useEffect, useRef, useSyncExternalStore, type CSSProperties, type ReactNode, type RefObject } from "react";
 import { useStore, type Tab } from "./store";
 
 /** Segmented control */
@@ -52,6 +52,70 @@ export function Go({ tab, sel, className, style, children }: { tab: Tab; sel?: s
     >
       {children}
     </a>
+  );
+}
+
+/** Close a popover on Escape or a click outside it. Escape puts focus back on the button. */
+export function useDismiss(open: boolean, wrap: RefObject<HTMLElement>, btn: RefObject<HTMLElement>, close: () => void) {
+  const cb = useRef(close);
+  cb.current = close;
+  useEffect(() => {
+    if (!open) return;
+    const click = (e: MouseEvent) => {
+      if (!e.composedPath().includes(wrap.current as EventTarget)) cb.current();
+    };
+    const key = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      cb.current();
+      btn.current?.focus();
+    };
+    document.addEventListener("click", click);
+    document.addEventListener("keydown", key);
+    return () => {
+      document.removeEventListener("click", click);
+      document.removeEventListener("keydown", key);
+    };
+  }, [open, wrap, btn]);
+}
+
+export function useMedia(query: string): boolean {
+  return useSyncExternalStore(
+    (cb) => {
+      const m = matchMedia(query);
+      m.addEventListener("change", cb);
+      return () => m.removeEventListener("change", cb);
+    },
+    () => matchMedia(query).matches,
+  );
+}
+
+/** scrollIntoView that doesn't animate for people who asked for less motion */
+export function reveal(id: string, block: ScrollLogicalPosition = "nearest") {
+  const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  document.getElementById(id)?.scrollIntoView({ behavior, block });
+}
+
+/** Empty state: an unloaded bar, what's missing, and the way to fill it */
+export function Empty({ title, children, action }: { title: string; children?: ReactNode; action?: ReactNode }) {
+  return (
+    <div className="panel emptybox">
+      <svg viewBox="0 0 120 56" width="120" height="56" aria-hidden="true">
+        <rect x="2" y="26" width="116" height="4" rx="2" fill="currentColor" />
+        <rect x="33" y="20" width="4" height="16" rx="1.5" fill="currentColor" />
+        <rect x="83" y="20" width="4" height="16" rx="1.5" fill="currentColor" />
+        <g fill="none" stroke="currentColor" strokeWidth="1.5" strokeDasharray="3 3">
+          <rect x="20" y="4" width="10" height="48" rx="3" />
+          <rect x="90" y="4" width="10" height="48" rx="3" />
+          <rect x="9" y="12" width="8" height="32" rx="3" />
+          <rect x="103" y="12" width="8" height="32" rx="3" />
+        </g>
+      </svg>
+      <div>
+        <h2>{title}</h2>
+        {children && <p>{children}</p>}
+        {action && <div className="btnrow">{action}</div>}
+      </div>
+    </div>
   );
 }
 

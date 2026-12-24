@@ -25,6 +25,8 @@ export type Tab = (typeof TABS)[number];
 interface Route {
   tab: Tab;
   sel: string;
+  /** a marker was asked for by name, so phones open its details in the list */
+  open: boolean;
 }
 
 function parseLocation(): Route {
@@ -33,12 +35,12 @@ function parseLocation(): Route {
   // old hash links: /#bloodwork, /#hematocrit
   const h = location.hash.slice(1);
   if (!parts.length && h) {
-    if (BYID[h]) return { tab: "bloodwork", sel: h };
-    if ((TABS as readonly string[]).includes(h)) return { tab: h as Tab, sel: "hematocrit" };
+    if (BYID[h]) return { tab: "bloodwork", sel: h, open: true };
+    if ((TABS as readonly string[]).includes(h)) return { tab: h as Tab, sel: "hematocrit", open: false };
   }
   const tab = (TABS as readonly string[]).includes(parts[0]) ? (parts[0] as Tab) : "triage";
-  const sel = tab === "bloodwork" && parts[1] && BYID[parts[1]] ? parts[1] : "hematocrit";
-  return { tab, sel };
+  const open = tab === "bloodwork" && !!BYID[parts[1]];
+  return { tab, sel: open ? parts[1] : "hematocrit", open };
 }
 
 const pathFor = (r: Route) => (r.tab === "triage" ? "/" : r.tab === "bloodwork" ? `/bloodwork/${r.sel}` : `/${r.tab}`);
@@ -52,7 +54,7 @@ interface Store {
   /** load a whole state without marking it as a new edit (used after syncing) */
   replace: (s: State) => void;
   route: Route;
-  go: (tab: Tab, sel?: string) => void;
+  go: (tab: Tab, sel?: string, open?: boolean) => void;
   /** jump to a source on the Sources tab and flash it */
   cite: (id: string) => void;
   flash: string | null;
@@ -94,9 +96,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const replace = useCallback((next: State) => setS(next), []);
 
-  const go = useCallback((tab: Tab, sel?: string) => {
+  const go = useCallback((tab: Tab, sel?: string, open = !!sel) => {
     setRoute((r) => {
-      const next = { tab, sel: sel ?? r.sel };
+      const next = { tab, sel: sel ?? r.sel, open };
       const p = pathFor(next);
       if (location.pathname !== p) history.pushState(null, "", p);
       return next;

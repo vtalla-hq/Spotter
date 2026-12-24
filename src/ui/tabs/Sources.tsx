@@ -29,12 +29,15 @@ export function SourcesTab() {
   const used = useMemo(usage, []);
   return (
     <section data-tab="sources" className="on">
-      <div className="panel prose">
-        <p className="eyebrow">Sources</p>
+      <div className="hhero">
+        <h1>Sources</h1>
         <p>
           Each effect, cutoff and action links to one of these. Where Spotter says something without a citation, it's standard lab physiology or a
           common-sense step, not a research finding.
         </p>
+      </div>
+      <div className="srcgrid">
+      <div className="panel">
         <ol className="srclist">
           {SRC_ORDER.map((id) => (
             <li key={id} id={"src-" + id} className={flash === id ? "flash" : undefined}>
@@ -52,7 +55,9 @@ export function SourcesTab() {
           ))}
         </ol>
         <AskLibrary />
-        <p style={{ marginTop: 16 }}>
+      </div>
+      <div className="panel prose method">
+        <p>
           <strong>How triage works.</strong> A marker is flagged when it's outside its typical adult range, or far from its guideline target for
           lipids and glucose. Spotter then checks your stack and your training for anything known to push that marker the same way. If something
           does and the effect is a lab artifact, it's filed as explained. If the effect is real harm, it's filed as a real risk. If nothing explains
@@ -71,6 +76,7 @@ export function SourcesTab() {
           <strong>Privacy.</strong> Everything runs in your browser. Reports you upload are read on your device, never sent anywhere. If you sign
           in, your data is encrypted with your password before it leaves the browser, so the server only ever stores scrambled bytes.
         </p>
+      </div>
       </div>
     </section>
   );

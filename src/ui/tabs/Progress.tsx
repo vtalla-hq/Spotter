@@ -9,7 +9,7 @@ import { factor, fmt, unitLabel } from "../../engine/units";
 import type { Draw, Marker, Units } from "../../engine/types";
 import { useAccount } from "../account";
 import { Spark, TrendChart } from "../charts";
-import { vars } from "../bits";
+import { Empty, reveal, vars } from "../bits";
 import { useStore } from "../store";
 
 const PH: Record<Draw["ph"], string> = { pre: "Baseline", on: "On cycle", off: "Off cycle" };
@@ -71,7 +71,7 @@ export function TrendsTab() {
   const cur = sel && tracked.some((x) => x.m.id === sel) ? sel : (tracked[0]?.m.id ?? null);
   const pick = (id: string) => {
     setSel(id);
-    setTimeout(() => document.getElementById("detail")?.scrollIntoView({ behavior: "smooth", block: "nearest" }), 20);
+    setTimeout(() => reveal("detail"), 20);
   };
 
   if (!draws.length)
@@ -81,14 +81,10 @@ export function TrendsTab() {
           <h1>Your progress</h1>
           <p>Save each draw and Spotter charts every marker, projects when one will cross a line, and shows how far you've recovered after a cycle.</p>
         </div>
-        <AccountBar />
-        <div className="panel">
-          <p className="eyebrow">No saved draws yet</p>
-          <p className="sub">
-            Upload or enter your results, then hit "Save this draw" with the date it was taken. Two draws a week or more apart are enough for a trend.
-            Mark one as "Before starting" to measure recovery against your own baseline.
-          </p>
-          <div className="btnrow">
+        <Empty
+          title="No saved draws yet"
+          action={
+            <>
             {Object.keys(s.vals).length > 0 ? (
               <button className="btn primary" onClick={() => open("save")}>
                 Save my current results
@@ -107,8 +103,13 @@ export function TrendsTab() {
             >
               See a sample history
             </button>
-          </div>
-        </div>
+            </>
+          }
+        >
+          Upload or enter your results, then hit "Save this draw" with the date it was taken. Two draws a week or more apart are enough for a trend.
+          Mark one as "Before starting" to measure recovery against your own baseline.
+        </Empty>
+        <AccountBar />
       </section>
     );
 
@@ -208,7 +209,7 @@ export function TrendsTab() {
         <div className="panel">
           <p className="eyebrow">Since your last draw</p>
           <div className="fxwrap">
-            <table className="fx">
+            <table className="fx since">
               <thead>
                 <tr>
                   <th>Marker</th>
@@ -225,7 +226,7 @@ export function TrendsTab() {
                       <td>{m.name}</td>
                       <td className="num">{fmt(m, s.units, c.from)}</td>
                       <td className="num">
-                        {fmt(m, s.units, c.to)} {unitLabel(m, s.units)}
+                        {fmt(m, s.units, c.to)} <small>{unitLabel(m, s.units)}</small>
                       </td>
                       <td className="num">
                         {c.delta > 0 ? "↑" : c.delta < 0 ? "↓" : "→"} {Math.abs(Math.round(c.pct))}%
@@ -258,8 +259,11 @@ export function TrendsTab() {
                   <td>
                     {d.ph === "pre" || d.stack.some((id) => CYCLE_CLASSES.has(BYC[id]?.cls)) ? PH[d.ph] + (d.wk && d.ph !== "pre" ? `, wk ${d.wk}` : "") : "–"}
                   </td>
-                  <td className="num">{Object.keys(d.vals).length}</td>
-                  <td style={{ textAlign: "right", whiteSpace: "nowrap" }}>
+                  <td className="num">
+                    {Object.keys(d.vals).length}
+                    <span className="only-phone"> markers</span>
+                  </td>
+                  <td className="acts">
                     <button
                       className="btn"
                       onClick={() => {
@@ -337,11 +341,22 @@ function Detail({ id }: { id: string }) {
           <h2>{m.name}</h2>
         </div>
         <span className="leg3">
-          <i className="b" />
-          typical range <i className="h" />
-          on cycle <i className="o" />
-          out of range <i className="p" />
-          projected
+          <span>
+            <i className="b" />
+            typical range
+          </span>
+          <span>
+            <i className="h" />
+            on cycle
+          </span>
+          <span>
+            <i className="o" />
+            out of range
+          </span>
+          <span>
+            <i className="p" />
+            projected
+          </span>
         </span>
       </div>
       <TrendChart m={m} u={s.units} r={r} pts={pts} proj={proj} lines={lines} />

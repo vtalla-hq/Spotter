@@ -23,7 +23,7 @@ const DialogCtx = createContext<(d: DialogName) => void>(() => {});
 export const useOpenDialog = () => useContext(DialogCtx);
 
 export default function App() {
-  const { route, s, T, ctx } = useStore();
+  const { route, s, T, ctx, go } = useStore();
   const [dlg, setDlg] = useState<DialogName | null>(null);
   const close = () => setDlg(null);
 
@@ -49,7 +49,6 @@ export default function App() {
     }
   }, []);
 
-
   return (
     <DialogCtx.Provider value={setDlg}>
       <Header />
@@ -68,10 +67,22 @@ export default function App() {
           illegal to sell for human use, or veterinary products with little human data. If you have chest pain, yellow eyes or skin, dark urine
           with muscle pain, or sudden swelling or shortness of breath, get urgent care.
         </p>
+        <div className="flinks">
+          <a
+            href="/sources"
+            onClick={(e) => {
+              e.preventDefault();
+              go("sources");
+              scrollTo(0, 0);
+            }}
+          >
+            Sources
+          </a>
+          <button className="btn fbtn" aria-haspopup="dialog" onClick={() => setDlg("feedback")}>
+            Feedback
+          </button>
+        </div>
       </footer>
-      <button className="fbtn" aria-haspopup="dialog" onClick={() => setDlg("feedback")}>
-        Feedback
-      </button>
       <ImportDialog open={dlg === "import"} onClose={close} />
       <DoctorDialog open={dlg === "doc"} onClose={close} />
       <FeedbackDialog open={dlg === "feedback"} onClose={close} />

@@ -26,9 +26,14 @@ export function StrainPanel({ open, setOpen }: { open: Set<string>; setOpen: (fn
           <h2>Where your stack is hitting you</h2>
         </div>
         <span className="leg2">
-          <i className="c" />
-          confirmed by your bloodwork <i className="p" />
-          expected from your stack
+          <span>
+            <i className="c" />
+            confirmed by your bloodwork
+          </span>
+          <span>
+            <i className="p" />
+            expected from your stack
+          </span>
         </span>
       </div>
       <div className="srows">
@@ -47,7 +52,7 @@ export function StrainPanel({ open, setOpen }: { open: Set<string>; setOpen: (fn
                 </span>
                 <span className="lv">{x.lv.n}</span>
                 <span className="sc">{x.tot}</span>
-                <span className="chev">⌄</span>
+                <span className="chev" aria-hidden="true" />
                 <span className="trk">
                   <i className="c" style={{ width: x.conf + "%" }} />
                   <i className="p" style={{ width: x.tot - x.conf + "%" }} />
